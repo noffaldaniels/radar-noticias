@@ -1965,7 +1965,7 @@
   "palabras": "Registraduría Nacional del Estado Civil, Antioquia, Consulta popular",
   "lead": "La jornada se concentrará en ocho municipios en donde deberá participar al menos el 5 % de la población.",
   "seccion": "politica",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -1976,7 +1976,7 @@
   "palabras": "Podcast, Programas completos",
   "lead": "La pasión por el mundo de los vehículos en Autos y Motos del 28 de noviembre de 2026.",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -1987,7 +1987,7 @@
   "palabras": "",
   "lead": "La intervención permitió ubicar 11 sitios de interés forense. En el departamento, 1.762 personas continúan desaparecidas.",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -1997,6 +1997,149 @@
   "fecha": "2026-11-28T13:15:59-05:00",
   "palabras": "",
   "lead": "El Programa Mundial de Alimentos (PMA) alerta que más de seis millones de haitianos sufrirán inseguridad alimentaria entre marzo y junio de 2027 debido a la violencia y el fenómeno de El Niño.",
+  "seccion": "otras",
+  "nueva": false,
+  "tambien": []
+ },
+ {
+  "medio": "Blu Radio",
+  "titulo": "Se acerca diciembre y Santander ya registra detonaciones de pólvora: dos municipios la prohíben",
+  "enlace": "https://www.bluradio.com/regiones/santanderes/se-acerca-diciembre-y-santander-ya-registra-detonaciones-de-polvora-dos-municipios-la-prohiben-rg10",
+  "fecha": "2026-11-28T13:42:22-05:00",
+  "palabras": "Santander, Quemados con pólvora, Diciembre",
+  "lead": "Barichara y Curití ya expidieron decretos para prohibir el uso de pólvora, ante el inicio de la temporada decembrina. En Santander, 53 personas resultaron lesionadas durante las celebraciones de fin de año 2025-2026, 18 de ellas menores de edad.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Blu Radio",
+  "titulo": "¿La IA reemplazará a los médicos? Así funciona la tecnología que detectaría lo que el doctor no ve",
+  "enlace": "https://www.bluradio.com/salud/la-ia-reemplazara-a-los-medicos-asi-funciona-la-tecnologia-que-detectaria-lo-que-el-doctor-no-ve-so35",
+  "fecha": "2026-11-28T13:47:43-05:00",
+  "palabras": "Tecnología, Inteligencia Artificial",
+  "lead": "La tecnología ya no solo transcribe consultas: también identifica posibles omisiones y genera alertas mientras el médico atiende al paciente.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "Argentina pierde primera batalla en TIDM contra Reino Unido por Malvinas, pero promete luchar",
+  "enlace": "https://caracol.com.co/2026/11/28/argentina-pierde-primera-batalla-en-tidm-contra-reino-unido-por-malvinas-pero-promete-luchar/",
+  "fecha": "2026-11-28T13:51:47-05:00",
+  "palabras": "",
+  "lead": "El Tribunal Internacional del Derecho del Mar rechazó frenar la explotación petrolera en las Malvinas por involucrar soberanía; Londres celebró el fallo, pero Argentina prometió seguir litigando.",
+  "seccion": "internacional",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "¿Cómo puede retirar el giro del Ingreso Mínimo Garantizado de noviembre 2026? Estas son las formas",
+  "enlace": "https://caracol.com.co/2026/11/28/como-puede-retirar-el-giro-del-ingreso-minimo-garantizado-de-noviembre-2026-estas-son-las-formas/",
+  "fecha": "2026-11-28T13:43:17-05:00",
+  "palabras": "",
+  "lead": "Conozca los operarios disponibles para recibir y retirar su giro del Ingreso Mínimo Garantizado.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "Un hombre fue capturado luego de ser sorprendido abusando de un niño de cinco años en Medellín",
+  "enlace": "https://caracol.com.co/2026/11/28/un-hombre-fue-capturado-luego-de-ser-sorprendido-abusando-de-un-nino-de-cinco-anos-en-medellin/",
+  "fecha": "2026-11-28T13:39:48-05:00",
+  "palabras": "",
+  "lead": "El judicializado fue enviado a la cárcel por el presunto delito de acceso carnal abusivo con menor de 14 años.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "Tres personas fallecieron en hechos violentos registrados en Bucaramanga, Santander",
+  "enlace": "https://caracol.com.co/2026/11/28/tres-personas-fallecieron-en-hechos-violentos-registrados-en-bucaramanga-santander/",
+  "fecha": "2026-11-28T13:33:48-05:00",
+  "palabras": "",
+  "lead": "El secretario del Interior de Bucaramanga, indicó que dos de los casos estarían relacionados con posibles ajustes de cuentas. Los hechos están bajo investigación por parte de las autoridades.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "🔴 EN VIVO Estudiantes vs Palmeiras HOY, final de Copa Libertadores: transmisión y minuto a minuto",
+  "enlace": "https://caracol.com.co/2026/11/28/en-vivo-estudiantes-vs-palmeiras-hoy-final-de-copa-libertadores-transmision-y-minuto-a-minuto/",
+  "fecha": "2026-11-28T13:37:35-05:00",
+  "palabras": "",
+  "lead": "El equipo de Jhon Arias y el conjunto argentino disputan este sábado la final de la Libertadores. Tres colombianos estarán presentes en la definición.",
+  "seccion": "deportes",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "Relatora de la ONU viajó a México tras prohibición de visita a Costa Rica",
+  "enlace": "https://caracol.com.co/2026/11/28/relatora-de-la-onu-viajo-a-mexico-tras-prohibicion-de-visita-a-costa-rica/",
+  "fecha": "2026-11-28T13:33:32-05:00",
+  "palabras": "",
+  "lead": "La relatora de la ONU Francesca Albanese viajó a México tras ser retenida en Costa Rica por una supuesta alerta antiterrorista, pese a recibir un título honoris causa de la UCR por videollamada.",
+  "seccion": "internacional",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "Este lunes 30 de noviembre entran en funcionamiento nuevos buses de Transcaribe",
+  "enlace": "https://caracol.com.co/2026/11/28/este-lunes-30-de-noviembre-entran-en-funcionamiento-nuevos-buses-de-transcaribe/",
+  "fecha": "2026-11-28T13:27:22-05:00",
+  "palabras": "",
+  "lead": "El alcalde Dumek Turbay, regalará 200 tarjetas cargadas",
+  "seccion": "politica",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "La FM",
+  "titulo": "Golpe a Mordisco en Nariño: reportan cinco capturados",
+  "enlace": "https://www.lafm.com.co/orden-publico/capturados-cinco-disidentes-mordisco-narino-drones-impresoras-explosivos-colombia-418605",
+  "fecha": "2026-11-28T13:35:00-05:00",
+  "palabras": "Orden Público,Policía Nacional,Pasto,Nariño,disidencias,Abelardo de la Espriella,Incautación de explosivos,Granada,Drones",
+  "lead": "Entre los capturados está alias Gafitas, señalado de participar en el atentado con dron contra la Policía Metropolitana de Pasto el 7 de agosto.",
+  "seccion": "politica",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "La FM",
+  "titulo": "Barranquilla se postula para final de Libertadores 2027: estos son sus rivales",
+  "enlace": "https://www.lafm.com.co/deportes/barranquilla-infantino-copa-libertadores-2027-conmebol-418608",
+  "fecha": "2026-11-28T13:31:00-05:00",
+  "palabras": "Deportes,Barranquilla,Copa Libertadores,Estadio Metropolitano,Copa Sudamericana,Atlético Junior,Alcaldía de Barranquilla,Estadio Atanasio Girardot,Medellín, Colombia,Boca Juniors",
+  "lead": "Alejandro Char está en Montevideo para la final de Copa Libertadores 2026 e ilusiona con más eventos grandes en Barranquilla.",
+  "seccion": "deportes",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "La FM",
+  "titulo": "Vivienda nueva en Bogotá alcanzará récord de ventas en 2026",
+  "enlace": "https://www.lafm.com.co/economia/ventas-vivienda-nueva-bogota-record-historico-2026-proyecciones-2027-418607",
+  "fecha": "2026-11-28T13:29:00-05:00",
+  "palabras": "Economía,Camacol,Bogotá,Vivienda de interés social,venta de vivienda,vivienda,Cundinamarca,Alcaldía de Bogotá,Plan de Desarrollo,Fontibón",
+  "lead": "La inversión de los hogares en vivienda nueva alcanzaría los $18,2 billones, un crecimiento del 10% frente a 2025.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "La FM",
+  "titulo": "Pereira: millonaria suma que costará la Implosión del edificio INVICO",
+  "enlace": "https://www.lafm.com.co/sociedad/implosion-edificio-invico-pereira-terremoto-cuanto-costara-418603",
+  "fecha": "2026-11-28T11:47:00-05:00",
+  "palabras": "Sociedad,Eje Cafetero,Risaralda,Pereira,terremoto,Edificio,damnificados",
+  "lead": "Este domingo 29 de noviembre será implosionado uno de los edificios más emblemáticos de la capital risaraldense.",
   "seccion": "otras",
   "nueva": true,
   "tambien": []
