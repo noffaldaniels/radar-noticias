@@ -95,7 +95,7 @@
   "palabras": "Noticias de hoy, Turismo, Medellín",
   "lead": "Con este nombramiento, Medellín vuelve a figurar en el panorama del turismo internacional.",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -106,7 +106,7 @@
   "palabras": "Lotería de Medellín, Resultado de loterías de hoy",
   "lead": "Consulte aquí el resultado del último sorteo de la Lotería de Medellín, jugado el viernes 27 de noviembre de 2026. Conozca el número ganador del premio mayor, la serie y los secos.",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -117,7 +117,7 @@
   "palabras": "Lotería de Santander, Resultado de loterías de hoy",
   "lead": "El sorteo 5098 de la Lotería de Santander jugó un premio mayor de $6.500 millones y otros premios. Conozca los resultados completos.",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -128,7 +128,7 @@
   "palabras": "Lotería de Risaralda, Resultado de loterías de hoy",
   "lead": "Consulte los resultados completos y el premio mayor del sorteo 2977 de la Lotería de Risaralda.",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -139,7 +139,7 @@
   "palabras": "MiLoto",
   "lead": "Un solo apostador acertó las cinco balotas ganadoras del sorteo #649 y se llevó el premio mayor de $120 millones de pesos. Revise aquí el plan de premios completo y el nuevo acumulado que se jugará en la próxima jornada.",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -150,7 +150,7 @@
   "palabras": "Gas natural, EPM, Antioquia, Noticias de hoy",
   "lead": "Expertos sostienen que es atribuido en gran medida al Fenómeno de El Niño. Se recomienda a residentes y comerciantes mantener cerradas las válvulas para evitar emergencias.",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -161,7 +161,7 @@
   "palabras": "Millonarios, América de Cali, racismo",
   "lead": "Lo ocurrido en El Campín durante la tercera fecha de los cuadrangulares semifinales provocó el pronunciamiento de ambos equipos y un llamado a las autoridades.",
   "seccion": "deportes",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -172,7 +172,7 @@
   "palabras": "Cali, Quemados con pólvora",
   "lead": "Según las cifras, la comuna 15 en Cali, fue una de las zonas más afectadas, con siete casos en 2025 y el 7 de diciembre se registró el mayor número de lesionados, con 13 personas.",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -183,7 +183,7 @@
   "palabras": "Agencia Nacional de Minería, Antioquia, Noticias de hoy",
   "lead": "Continúan las labores de rescate para esta última persona, las cuales se adelantan de manera coordinada entre las autoridades locales, la Agencia Nacional de Minería y los equipos de Salvamento Minero.",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -194,7 +194,7 @@
   "palabras": "Noticias de hoy, Blu Radio, Santander, Policía Nacional",
   "lead": "Juvenal Díaz lamentó la muerte de Óscar Mauricio Díaz, asesinado durante un ataque contra la Policía Nacional en Arenal, sur de Bolívar. El mandatario expresó su solidaridad con la familia del uniformado y condenó la violencia contra los integrantes de la Fuerza Pública.",
   "seccion": "politica",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -205,7 +205,7 @@
   "palabras": "Podcast, Programas completos",
   "lead": "En Noticias de la Mañana del sábado, 28 de noviembre de 2026. Conozca los hechos que son noticia en Colombia y el mundo con el servicio informativo de Blu Radio.",
   "seccion": "internacional",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -216,7 +216,7 @@
   "palabras": "Noticias de hoy, Barranquilla, Puerto Colombia, Atlántico, Ideam",
   "lead": "El Ideam también advierte el riesgo de incendios forestales en la mayoría de municipios del departamento, así como en Sitionuevo, Magdalena, debido a las altas temperaturas.",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -227,7 +227,7 @@
   "palabras": "España, Colombia",
   "lead": "El resultado podría influir en la migración, el comercio, el empleo y los vínculos diplomáticos entre ambos países.",
   "seccion": "politica",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -238,7 +238,7 @@
   "palabras": "Cúcuta, Abelardo De La Espriella, Policía Nacional",
   "lead": "El ataque se registró en el corregimiento de Agua Clara y dejó daños materiales. El primer mandatario ordenó fortalecer las operaciones para dar con los responsables.",
   "seccion": "alto",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -249,7 +249,7 @@
   "palabras": "Noticias de hoy, Blu Radio, Santander, Incendio, Racionamiento de agua, Río Magdalena",
   "lead": "Diecinueve municipios están en riesgo de incendios forestales y en otros 17 se reporta disminución del caudal de las fuentes hídricas. La situación también afecta el suministro de agua en poblaciones turísticas como Barichara, en medio de la temporada de altas temperaturas y falta de lluvias.",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -260,7 +260,7 @@
   "palabras": "Corte Suprema de Justicia, Gustavo Petro, María José Pizarro",
   "lead": "La indagación tiene relación con las denuncias de Deicy Jiménez según las cuales le habrían entregado contratos a cambio de favores políticos para el expresidente Petro",
   "seccion": "politica",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -271,7 +271,7 @@
   "palabras": "WhatsApp, eSIM, Viajes, Viral",
   "lead": "La aplicación de mensajería prepara una herramienta que facilitará la conexión de los viajeros en el extranjero. Su implementación comenzará próximamente en algunos países.",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -282,7 +282,7 @@
   "palabras": "Abelardo De La Espriella, Inmigración",
   "lead": "El presidente Abelardo De La Espriella explicó que estas personas habrían tenido comportamientos contrarios a la seguridad en Santander.",
   "seccion": "politica",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -293,7 +293,7 @@
   "palabras": "Navidad, Ministerio de Salud, Quemados con pólvora",
   "lead": "Según el ministerio durante las últimas cuatro temporadas navideñas, 1.701 niños y adolescentes resultaron lesionados por pólvora en Colombia",
   "seccion": "politica",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -304,7 +304,7 @@
   "palabras": "Ejército Nacional, Clan del Golfo, Antioquia",
   "lead": "Alias Pinky, señalado cabecilla de esta subestructura, utilizaba este sitio para comunicarse con sus redes criminales y logísticas e impartir instrucciones para la ejecución de actividades ilícitas.",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -315,7 +315,7 @@
   "palabras": "Estados Unidos, Florida, Uber, Robos, Viral, Uber, robo",
   "lead": "El conductor recibió varios disparos mientras estaba en su vehículo. El sospechoso fue capturado tras huir a pie de la escena.",
   "seccion": "internacional",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -326,7 +326,7 @@
   "palabras": "Barranquilla, Homicidios, Rama Judicial, Fiscalía General de la Nación",
   "lead": "La madre del joven asesinado en medio de un atraco en noviembre de 2023, manifestó sentirse aliviada por la decisión del juez.",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -337,7 +337,7 @@
   "palabras": "Blu Radio, Santander, Policía Nacional, Asesinatos",
   "lead": "Daniel Miranda fue atacado a tiros cuando se encontraba en un taller mecánico, cerca del parque infantil. El joven era aficionado a las válidas de motovelocidad y solía agradecer a Dios, a sus padres y a quienes lo apoyaban para competir.",
   "seccion": "alto",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -348,7 +348,7 @@
   "palabras": "Fiscalía General de la Nación, Antioquia, Cirugía estética, Medellín",
   "lead": "Los procesados son señalados de ofrecer procedimientos en establecimientos que funcionaban como spa, sin formación médica ni autorización. Se les imputó la muerte de una mujer de 54 años.",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -359,7 +359,7 @@
   "palabras": "Violencia Contra la mujer, Cali, Feminicidio",
   "lead": "Según información preliminar, la víctima se encontraba en un automóvil de servicio público cuando fue abordada por dos hombres que se desplazaban en una motocicleta.",
   "seccion": "alto",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -370,7 +370,7 @@
   "palabras": "impresión 3D, Carros eléctricos, Carros",
   "lead": "Un estadounidense aprovechó la impresión 3D y componentes de otros vehículos para fabricar su propio carro eléctrico, un proyecto que le tomó cerca de tres años.",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -381,7 +381,7 @@
   "palabras": "Resultados del chance, Chances y Loterías, Dorado Mañana",
   "lead": "Consulte el resultado del último sorteo de Dorado Mañana de este sábado 28 de noviembre de 2026. Aquí podrá conocer el número ganador, las últimas cifras, la quinta balota y el plan de premios de este popular juego de chance en Colombia.",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -392,7 +392,7 @@
   "palabras": "Antioquia, Quemados con pólvora, Noticias de hoy, Policía Nacional",
   "lead": "La Policía le pidió a la comunidad prevención ante estos artefactos que pueden generar graves secuelas en niños y adultos.",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -403,7 +403,7 @@
   "palabras": "Blu Radio, Santander, Policía de Tránsito",
   "lead": "El Ejército y la Policía intensificaron los controles en peajes y corredores viales del departamento. Las autoridades buscan prevenir hechos que afecten la seguridad y brindar tranquilidad a quienes se movilizan por las carreteras.",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -414,7 +414,7 @@
   "palabras": "Medicina, Estilo de vida",
   "lead": "Rosa Helena Bustos explicó cuáles son los usos médicos de los péptidos, los riesgos de adquirirlos por internet y qué se sabe sobre sus efectos secundarios.",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -425,7 +425,7 @@
   "palabras": "Inglaterra, Viral",
   "lead": "Los médicos encontraron una extraña condición que puede provocar alteraciones de la memoria.",
   "seccion": "internacional",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -436,7 +436,7 @@
   "palabras": "Copa Libertadores, Barranquilla, Montevideo, Alejandro Char, FIFA",
   "lead": "El mandatario viajó a Montevideo donde se reunió con Gianni Infantino, presidente de la Fifa, y otros dirigentes del fútbol mundial. Dijo que la ciudad y el ‘Supermetro’ están listos para más glorias.",
   "seccion": "deportes",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -447,7 +447,7 @@
   "palabras": "Angie Rodríguez, Gustavo Petro",
   "lead": "Nelfy Melo respondió asegurando que cursó y aprobó los tres programas académicos mencionados. Además, dijo que hizo los pagos correspondientes y presentó las evaluaciones requeridas.",
   "seccion": "politica",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -458,7 +458,7 @@
   "palabras": "Podcast, Programas completos",
   "lead": "En Blu Jeans del sábado, 28 de noviembre de 2026, encuentre información, noticias, música, entretenimiento y mucho más.",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -469,7 +469,7 @@
   "palabras": "Vía panamericana, Atraco",
   "lead": "Durante el hecho, los delincuentes al parecer hurtaron camionetas de alta gama y un vehículo de carga.",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -480,7 +480,7 @@
   "palabras": "Licor adulterado, Cali",
   "lead": "Entre lo incautado se encuentran 1.400 sachets de diferentes sabores y 80 botellas de licor y alcohol desnaturalizado, elementos cuyo valor comercial se estima en cerca de 20 millones de pesos.",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -491,7 +491,7 @@
   "palabras": "Podcast, Programas completos",
   "lead": "Haga de su casa un hogar en Casa Blu este sábado, 28 de noviembre de 2026.",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -502,7 +502,7 @@
   "palabras": "Viral",
   "lead": "Una extraña enfermedad o un experimento genético estarían detrás de los inquietantes cambios que enfrentaría la humanidad.",
   "seccion": "internacional",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -513,7 +513,7 @@
   "palabras": "Blu Radio, Santander, Alcaldía de Bucaramanga, Bandas criminales",
   "lead": "Después de cerca de 15 años de solicitudes de la comunidad por mayor presencia policial, Bucaramanga puso en funcionamiento el Fuerte Norte de Carabineros. La medida busca enfrentar los problemas de inseguridad que preocupan a los habitantes de las veredas, entre ellos hurtos y consumo de drogas.",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -524,7 +524,7 @@
   "palabras": "Estafas, Internet",
   "lead": "Juan Diego Jaramillo explicó cómo los delincuentes utilizan la inteligencia artificial para crear páginas falsas y qué deben revisar los usuarios antes de pagar por internet.",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -535,7 +535,7 @@
   "palabras": "Robos, Unidad Nacional de Protección UNP",
   "lead": "Los hechos ocurrieron hacia la 1:40 de la madrugada en inmediaciones del conjunto residencial Niza VIII, cerca del centro comercial Niza. Otras dos personas fueron capturadas.",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -546,7 +546,7 @@
   "palabras": "Paraguay",
   "lead": "Fernández ha sido acusado de autorizar la colocación de millonarios fondos públicos en el intervenido Ueno bank, una entidad a la que fue vinculado Peña.",
   "seccion": "internacional",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -557,7 +557,7 @@
   "palabras": "Resultados del chance, Chances y Loterías, Chontico Día",
   "lead": "El chance Chontico Día realiza sus sorteos todos los días a la 1:00 p. m. y es uno de los juegos más populares del Valle del Cauca. Consulte aquí el resultado de este sábado 28 de noviembre de 2026 y verifique las cifras ganadoras de la jornada.",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -568,7 +568,7 @@
   "palabras": "Chapecoense, Accidente Chapecoense, Antioquia",
   "lead": "Con un homenaje a las 71 víctimas, la participación de delegaciones de Brasil, Atlético Nacional y la Fuerza Aérea, recordaron el accidente que dejó seis sobrevivientes y fortaleció los lazos entre Colombia y Brasil.",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -579,7 +579,7 @@
   "palabras": "Resultados del chance, Chances y Loterías, Paisita día",
   "lead": "El chance Paisita Día es uno de los juegos de azar más populares en Antioquia y cuenta con participación de apostadores en diferentes regiones de Colombia. Consulte aquí el resultado del sorteo de este sábado 28 de noviembre de 2026 y conozca las cifras ganadoras de la jornada.",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -590,7 +590,7 @@
   "palabras": "Seguridad en Bogotá, Diciembre, Vacaciones",
   "lead": "Revisar accesos, conexiones, dispositivos y permisos de ingreso hace parte de los preparativos antes de salir de viaje.",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -601,7 +601,7 @@
   "palabras": "",
   "lead": "Hay tasas de interés preferenciales y plazos de financiación para capital de trabajo e inversión.",
   "seccion": "alto",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -612,7 +612,7 @@
   "palabras": "",
   "lead": "La entidad alertó sobre el recrudecimiento de la violencia entre grupos armados ilegales en zonas rurales de la región, hecho que ya deja más de 11.000 personas afectadas este año.",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -623,7 +623,7 @@
   "palabras": "",
   "lead": "El Gobierno nacional busca frenar las lesiones por pólvora durante las fiestas de fin de año. Entre las víctimas de los últimos cuatro años hay 1.701 menores de edad, cerca de 470 personas con amputaciones y alrededor de 350 con lesiones oculares.",
   "seccion": "politica",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -634,7 +634,7 @@
   "palabras": "",
   "lead": "Dos goleadas por 4-0 y un empate, es el saldo de Mauricio Pochettino en sus primeros tres partidos con los Diablos Rojos.",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -645,7 +645,7 @@
   "palabras": "",
   "lead": "Cada recibirá 22 salarios mínimos para obtener sus vivienda nueva",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -656,7 +656,7 @@
   "palabras": "",
   "lead": "El evento estará en Vive Claro Distrito Cultural hasta el 11 de enero de 2027. Tendrá 19 estaciones temáticas, figuras luminosas y experiencias interactivas inspiradas en la biodiversidad.",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -667,7 +667,7 @@
   "palabras": "",
   "lead": "Radicado en Los Ángeles, el músico forma parte de Bleeding Fingers, compañía dedicada a la composición musical para producciones audiovisuales, en la que también trabajan otros dos colombianos.",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -678,7 +678,7 @@
   "palabras": "",
   "lead": "La Alcaldía Mayor de Bogotá anunció una nueva convocatoria de Talento Capital Formación 10.1 para el desarrollo de habilidades digitales. Le contamos todos los detalles aquí.",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -689,7 +689,7 @@
   "palabras": "",
   "lead": "26 mil habitantes de las dos poblaciones tendrán el servicio",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -700,7 +700,7 @@
   "palabras": "",
   "lead": "A sus 14 años, la joven artista participa en la Convención Internacional de Tatuadores, que se realiza este fin de semana en Usme, al sur de Bogotá.",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -711,7 +711,7 @@
   "palabras": "",
   "lead": "El homicidio del uniformado representa el tercer atentado contra integrantes de la institución policial en ese municipio durante 2026",
   "seccion": "alto",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -722,7 +722,7 @@
   "palabras": "",
   "lead": "El proyecto contempla además la creación de servicios de garantía y atención posventa.",
   "seccion": "internacional",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -733,7 +733,7 @@
   "palabras": "",
   "lead": "Las causas de la conflagración son materia de investigación.",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -744,7 +744,7 @@
   "palabras": "",
   "lead": "La oferta llega después de que Eisenkot se comprometiera este viernes a formar un nuevo Gobierno en un plazo de ocho días",
   "seccion": "politica",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -755,7 +755,7 @@
   "palabras": "",
   "lead": "A través de la Fundación Wayuuda, el ingeniero mecatrónico lidera proyectos de bombeo automatizado con energía solar y promueve iniciativas educativas en beneficio de las comunidades indígenas wayúu.",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -766,7 +766,7 @@
   "palabras": "",
   "lead": "Equipos de rescate y bomberos acudieron al lugar para auxiliar a los heridos y recuperar a las víctimas.",
   "seccion": "alto",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -777,7 +777,7 @@
   "palabras": "",
   "lead": "Nueve días después de su asesinato, se cumplió la ceremonia de graduación en el colegio de Freddy Santiago Barrios. Su padre tuvo que recibir su diploma.",
   "seccion": "alto",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -788,7 +788,7 @@
   "palabras": "",
   "lead": "El conjunto alemán volvió a ceder puntos, esta vez en Bundesliga, tras la derrota entre semana por Champions League.",
   "seccion": "deportes",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -799,7 +799,7 @@
   "palabras": "",
   "lead": "El país completa meses de movilizaciones que exigen la renuncia del primer ministro, Edi Rama.",
   "seccion": "politica",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -810,7 +810,7 @@
   "palabras": "",
   "lead": "Así lo reveló el fiscal del caso, durante la imputación a los dos capturados",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -821,7 +821,7 @@
   "palabras": "",
   "lead": "En diálogo con autoridades municipales de Pivijay, Magdalena, Air-e Intervenida dio a conocer las causas técnicas detrás de las novedades registradas recientemente en el suministro eléctrico de la población.",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -832,7 +832,7 @@
   "palabras": "",
   "lead": "Tras permanecer seis años en Estados Unidos, Jorge Iván del Valle regresa al país para realizar un doble cruce del embalse el próximo 22 de diciembre.",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -843,7 +843,7 @@
   "palabras": "",
   "lead": "Solo uno de los ocho municipios decidió imponer ley seca durante la jornada electoral de este domingo 29 de septiembre.",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -854,7 +854,7 @@
   "palabras": "",
   "lead": "El delantero marcó por duplicado en el empate 2-2 y volvió a demostrar su importancia en el ataque del conjunto italiano.",
   "seccion": "deportes",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -865,7 +865,7 @@
   "palabras": "",
   "lead": "La iniciativa reúne 24 cafés especiales de 14 municipios del departamento para descubrir cada día nuevos sabores e historias de la tradición cafetera santandereana.",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -876,7 +876,7 @@
   "palabras": "",
   "lead": "La asesora de la UTL de la congresista Claudia Romero aseguró que cursó y aprobó tres programas académicos en la Fundación Universitaria San José, cuyos títulos han sido objeto de cuestionamientos.",
   "seccion": "politica",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -887,7 +887,7 @@
   "palabras": "",
   "lead": "Cinco personas presuntamente pertenecientes al Estado Mayor Central de las FARC fueron capturadas",
   "seccion": "alto",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -898,7 +898,7 @@
   "palabras": "",
   "lead": "Las dos mujeres presentan heridas con armas blancas y se recuperan en centros asistenciales.",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -909,7 +909,7 @@
   "palabras": "",
   "lead": "Indepaz reportó este hecho como la masacre número 110 en Colombia durante 2026",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -920,7 +920,7 @@
   "palabras": "",
   "lead": "La Ley 675 de 2001, también conocida como ley de propiedad horizontal, reglamenta si se le pueden hacer modificaciones o no a la fachada.",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -931,7 +931,7 @@
   "palabras": "",
   "lead": "El dúo “Andrés 1, 2,3” de Andrés Salguero, Nidia Góngora y Axelófono suman sus talentos en la canción “La mágica marimba” como homenaje al instrumento con raíces en África y en las Américas",
   "seccion": "internacional",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -942,7 +942,7 @@
   "palabras": "",
   "lead": "De acuerdo con información preliminar, los extranjeros registraban comportamientos relacionados con riñas, porte de armas cortopunzantes y distribución de sustancias psicoactivas.",
   "seccion": "politica",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -953,7 +953,7 @@
   "palabras": "",
   "lead": "La décima Feria ‘Mejora Tu Casa’, dirigida exclusivamente a mujeres cabeza de hogar, se realizará este domingo 29 de noviembre en el CEFE El Tunal.",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -964,7 +964,7 @@
   "palabras": "",
   "lead": "El Ministerio Público también solicitó su prisión preventiva.",
   "seccion": "politica",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -975,7 +975,7 @@
   "palabras": "",
   "lead": "El alcalde de Santa Marta reaccionó a la captura del exgobernador del Magdalena, Carlos Caicedo Omar, en medio de las investigaciones por un presunto caso de abuso sexual contra una menor de edad.",
   "seccion": "politica",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -986,7 +986,7 @@
   "palabras": "",
   "lead": "El mandatario reconoció que fue un error y prometió no repetirlo, luego de las críticas de la fundación del expresidente, de 95 años.",
   "seccion": "internacional",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -997,7 +997,7 @@
   "palabras": "",
   "lead": "El escolta que reaccionó ante los hechos resulto herido y se encuentra recuperándose en un centro asistencial.",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -1008,7 +1008,7 @@
   "palabras": "",
   "lead": "El colombiano se mantiene como el máximo goleador de la Liga de Brasil.",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -1019,7 +1019,7 @@
   "palabras": "",
   "lead": "La jornada comenzó con una presentación de la cantante británica Raye y reúne a artistas, bandas y agrupaciones de todo Estados Unidos.",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -1030,7 +1030,7 @@
   "palabras": "",
   "lead": "Propietarios, empresas y entidades públicas podrán ofrecer inmuebles nuevos y sin habitar para la reconstrucción tras el sismo del 10 de agosto. Las postulaciones estarán abiertas hasta el 10 de diciembre de 2026.",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -1041,7 +1041,7 @@
   "palabras": "",
   "lead": "El racismo en Colombia puede constituir delito. La Ley 1482 de 2011, modificada por la Ley 1752 de 2015, sanciona penalmente los actos de racismo, discriminación y hostigamiento.",
   "seccion": "politica",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -1052,7 +1052,7 @@
   "palabras": "",
   "lead": "Las familias que necesiten cambiar a sus hijos de institución educativa podrán realizar el trámite entre el 1 y el 3 de diciembre. La aprobación dependerá de la disponibilidad de cupos en el colegio de destino.",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -1063,7 +1063,7 @@
   "palabras": "",
   "lead": "Los trabajadores de la Policía Nacional recibirán este beneficio en los próximos días conforme la ley. Le contamos todos los detalles aquí.",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -1074,7 +1074,7 @@
   "palabras": "",
   "lead": "La Aeronáutica Civil contempla inversiones entre 40.000 y 50.000 millones de pesos para reactivar el aeropuerto de Tunja",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -1085,7 +1085,7 @@
   "palabras": "",
   "lead": "Un informe oficial reveló que en septiembre había apenas ocho detenidos y que la capacidad máxima del centro era de 399.",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -1096,7 +1096,7 @@
   "palabras": "",
   "lead": "El incidente no dejó heridos y ocurrió en medio del tráfico aéreo récord por el festivo de Acción de Gracias",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -1107,7 +1107,7 @@
   "palabras": "",
   "lead": "Óscar Mauricio Díaz murió durante un ataque con explosivos contra la estación de Policía de Arenal. El mandatario departamental expresó su solidaridad con la familia y la institución.",
   "seccion": "alto",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -1118,7 +1118,7 @@
   "palabras": "",
   "lead": "“Exigimos que se rindan cuentas”, agregó MSF, que trasladó sus condolencias a las familias de los dos trabajadores fallecidos.",
   "seccion": "internacional",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -1129,7 +1129,7 @@
   "palabras": "",
   "lead": "De acuerdo con los hallazgos de la compañía, en algunos medidores fueron encontradas tarjetas electrónicas que presuntamente modificaban la medición de la energía.",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -1140,7 +1140,7 @@
   "palabras": "",
   "lead": "El técnico del América analizó el empate sin goles frente a Millonarios, que consideró un partidazo, y defendió a su portero.",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -1151,7 +1151,7 @@
   "palabras": "",
   "lead": "Sergio Castillo respaldó los incentivos comerciales, pero advirtió que no resuelven los problemas estructurales de la región.",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -1162,7 +1162,7 @@
   "palabras": "",
   "lead": "Se prepara una hoja de ruta con las autoridades para atender las preocupaciones del sector empresarial.",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -1173,7 +1173,7 @@
   "palabras": "",
   "lead": "La sede está ubicada en la vía Bucaramanga–Matanza y tendrá presencia permanente de uniformados para fortalecer la vigilancia en los corregimientos y veredas del norte de la ciudad.",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -1184,7 +1184,7 @@
   "palabras": "",
   "lead": "La Fiscalía los acusa de someter a las víctimas a amenazas, restricciones de movilidad y deudas económicas.",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -1195,7 +1195,7 @@
   "palabras": "",
   "lead": "La víctima fue identificada como como Naslly Dayana Campo, quien fue atacada con arma de fuego por dos hombres que se movilizaban en moto.",
   "seccion": "alto",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -1206,7 +1206,7 @@
   "palabras": "",
   "lead": "La jornada para los colombianos será de 8:00 a.m. a 5:00 p.m.",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -1217,7 +1217,7 @@
   "palabras": "",
   "lead": "La falla se registró en el sector La Pesa y afecta el suministro en al menos 12 sectores del municipio.",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -1228,7 +1228,7 @@
   "palabras": "",
   "lead": "Las visitas se realizan de manera prioritaria en varios sectores",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -1239,7 +1239,7 @@
   "palabras": "",
   "lead": "Durante la operación militar se recuperó a una menor de 17 años que había sido reclutada por el grupo ilegal. También se incautaron varios fusiles y pistolas.",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -1250,7 +1250,7 @@
   "palabras": "",
   "lead": "Esta atención se complementa con el suministro de alimentos a los 30 Centros de Vida",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -1261,7 +1261,7 @@
   "palabras": "",
   "lead": "Estará abierta al público hasta el 15 de diciembre",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -1272,7 +1272,7 @@
   "palabras": "",
   "lead": "Los investigadores sospechan que habría recibido los documentos filtrados al partido.",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -1283,7 +1283,7 @@
   "palabras": "",
   "lead": "El acuerdo representa un incremento del 6,14 % frente a la vigencia 2026",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -1294,7 +1294,7 @@
   "palabras": "",
   "lead": "El Juzgado Quince Administrativo de Cúcuta amparó el debido proceso de José Leonardo Sánchez Quintero.",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -1305,7 +1305,7 @@
   "palabras": "",
   "lead": "Representantes y senadores anunciaron posibles acciones jurídicas para que vuelva a ubicarse en la galería de expresidentes.",
   "seccion": "politica",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -1316,7 +1316,7 @@
   "palabras": "",
   "lead": "Después de 20 años y de varios intentos el proyecto será estudiado por la corporación",
   "seccion": "politica",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -1327,7 +1327,7 @@
   "palabras": "",
   "lead": "Conozca qué ha dicho la Alcaldía de Bogotá con respecto al pico y placa para los días 24 y 31, en donde se celebra Navidad y nochevieja.",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -1338,7 +1338,7 @@
   "palabras": "",
   "lead": "Las autoridades aclararon que la medida no impedirá el transporte de mercancías ni las actividades comerciales.",
   "seccion": "internacional",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -1349,7 +1349,7 @@
   "palabras": "",
   "lead": "Hinchas del Deportes Quindío se mostraron optimistas para la final del Torneo BetPlay, las autoridades llaman a la mesura y el respeto sea cual sea el resultado",
   "seccion": "deportes",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -1360,7 +1360,7 @@
   "palabras": "",
   "lead": "Miliband y Reeves señalan que Argentina intentó impedir que los habitantes de las islas Malvinas tomaran sus propias decisiones soberanas, pero “fracasó en su intento”.",
   "seccion": "internacional",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -1371,7 +1371,7 @@
   "palabras": "",
   "lead": "La actividad incluyó fumigación domiciliaria",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -1382,7 +1382,7 @@
   "palabras": "",
   "lead": "Un explosivo fue lanzado contra la subestación de Agua Clara y otro ataque con dron se registró en Otaré.",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -1393,7 +1393,7 @@
   "palabras": "",
   "lead": "Londres celebró el fallo y aseguró que respalda su posición jurídica.",
   "seccion": "internacional",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -1404,7 +1404,7 @@
   "palabras": "",
   "lead": "El tradicional cerro de Bogotá encenderá su alumbrado este 27 de noviembre con una experiencia inspirada en la cordillera de los Andes. La programación incluye espectáculos de danza, comparsas y personajes luminosos hasta enero de 2027.",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -1415,7 +1415,7 @@
   "palabras": "",
   "lead": "Tras las inconformidades de las comunidades de la Provincia García Rovira, la autoridad ambiental anunció que no continuará con la declaratoria del Distrito Regional de Manejo Integrado.",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -1426,7 +1426,7 @@
   "palabras": "",
   "lead": "La Guardia Revolucionaria aseguró que mantiene el control de las aguas desde el este del estrecho hasta el norte del océano Índico, en medio de las tensiones con Estados Unidos",
   "seccion": "internacional",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -1437,7 +1437,7 @@
   "palabras": "",
   "lead": "El técnico se refirió al ambiente en las tribunas tras el empate frente a Bucaramanga y le hizo un pedido a los hinchas para lo que viene.",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -1448,7 +1448,7 @@
   "palabras": "",
   "lead": "El técnico de Millonarios también se refirió a la pérdida de tiempo en el empate ante América.",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -1459,7 +1459,7 @@
   "palabras": "",
   "lead": "El incidente se produjo en un almacén de explosivos perteneciente a empresas mineras y, según el Ministerio del Interior, habría sido consecuencia de negligencia y falta de medidas de precaución.",
   "seccion": "alto",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -1470,7 +1470,7 @@
   "palabras": "",
   "lead": "A través de sus redes sociales, el mandatario compartió un video en el que aparece junto a Alejandro Domínguez, presidente de la CONMEBOL, y Ramón Jesurún.",
   "seccion": "deportes",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -1481,7 +1481,7 @@
   "palabras": "",
   "lead": "El aviso se produce después de que el país centroamericano negara inicialmente la entrada, donde iba a recibir un doctorado honoris causa.",
   "seccion": "internacional",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -1492,7 +1492,7 @@
   "palabras": "",
   "lead": "Se estima que a las 9:00 a.m. ya opere con normalidad",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -1503,7 +1503,7 @@
   "palabras": "",
   "lead": "La Gobernación reforzará los controles a la venta y manipulación de estos elementos. Las autoridades podrán incautar la pólvora que sea comercializada o utilizada de manera ilegal.",
   "seccion": "politica",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -1514,7 +1514,7 @@
   "palabras": "",
   "lead": "España vive este sábado la jornada de reflexión, antes de las elecciones generales en las que se definirá el futuro del Congreso.",
   "seccion": "politica",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -1525,7 +1525,7 @@
   "palabras": "",
   "lead": "El vicepresidente José Manuel Restrepo resaltó el compromiso del Gobierno distrital, con la infraestructura y la calidad educativa",
   "seccion": "politica",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -1536,7 +1536,7 @@
   "palabras": "",
   "lead": "María Lucía Villalba advirtió que la medida afectaría a los hogares de menores ingresos y podría profundizar la brecha digital.",
   "seccion": "politica",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -1547,7 +1547,7 @@
   "palabras": "",
   "lead": "Las víctimas fueron lesionadas con cuchillo",
   "seccion": "alto",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -1558,7 +1558,7 @@
   "palabras": "",
   "lead": "Los comerciantes señalaron que el posible incremento tributario llegaría en un momento en el que los pequeños negocios ya enfrentan dificultades para cubrir sus gastos de funcionamiento.",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -1569,7 +1569,7 @@
   "palabras": "",
   "lead": "‘Pipe’ inspiró la creación de Inclusivo Fundación",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -1580,7 +1580,7 @@
   "palabras": "",
   "lead": "Los organismos de socorro avanzan en el censo y la entrega de ayudas a las familias damnificadas.",
   "seccion": "tolima",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -1591,7 +1591,7 @@
   "palabras": "",
   "lead": "Al momento de salir expulsado, el futbolista del equipo vallecaucano recibió gestos racistas y un escupitajo de un hincha de Millonarios.",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -1602,7 +1602,7 @@
   "palabras": "",
   "lead": "El espectáculo de luces estará para el disfrute de los propios y turistas hasta el 11 de enero y serán 28 espacios, entre ellos los acostumbrados de la Av. La Playa y El Paseo del Río.",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -1613,7 +1613,7 @@
   "palabras": "",
   "lead": "Según la policía metropolitana, el fallecido tenía antecedentes por hurto y abuso de confianza",
   "seccion": "alto",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -1624,7 +1624,7 @@
   "palabras": "",
   "lead": "El gremio de la construcción en el Quindío solicitó lineamientos claros del Gobierno Nacional ante el anuncio de un nuevo programa llamado “Mi Casa Milagro” en zonas afectadas por el terremoto",
   "seccion": "politica",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -1635,7 +1635,7 @@
   "palabras": "Deportes,Cartagena,Eventos deportivos,Eventos presenciales,Escenarios deportivos,Cierres viales,Canal RCN,Deporte,Ciclismo,Actividad física",
   "lead": "Cartagena recibe este domingo 29 de noviembre el IRONMAN 70.3, una exigente prueba de natación, ciclismo y atletismo. Conozca la hora de salida y dónde ver...",
   "seccion": "deportes",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -1646,7 +1646,7 @@
   "palabras": "Orden Público,Policía Nacional,Minería,Grupos Armados Organizados,Medio ambiente,Campesinos",
   "lead": "En estos 20 años han desarrollado capacidades para proteger recursos naturales, preservar la biodiversidad y brindar seguridad a comunidades rurales.",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -1657,7 +1657,7 @@
   "palabras": "Deportes,Chapecoense,Incidente aéreo,Accidente,aviación,Aviones,Sobreviviente,Jugador lesionado,Periodista,Eventos deportivos,Volcamiento de un bus",
   "lead": "Este sábado se conmemoran 10 años de la tragedia aérea en Antioquia. Cinco de los seis sobrevivientes rehacen sus vidas tras el siniestro.",
   "seccion": "deportes",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -1668,7 +1668,7 @@
   "palabras": "Internacional,Papa Francisco,Vaticano,Iglesia Católica,Religión,Reflexión",
   "lead": "¿El papa Francisco vio al diablo? Un padre jesuita explica qué significan sus experiencias y cómo entenderlas desde la fe.",
   "seccion": "internacional",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -1679,7 +1679,7 @@
   "palabras": "Orden Público,Armada Nacional,Infantes de Marina,Cartagena,Fuerzas Militares,Abelardo de la Espriella,Ministerio de Defensa",
   "lead": "Después de navegar más de 20.000 millas náuticas, visitar 13 países y 17 puertos, el Buque Escuela ARC Gloria atracó nuevamente en Colombia.",
   "seccion": "politica",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -1690,7 +1690,7 @@
   "palabras": "Sociedad,Salud,VIH,pruebas,Vigilancia",
   "lead": "VIH en Colombia: dos de cada tres casos se detectan tarde. Infectóloga explica cómo prevenirlo y acceder a pruebas rápidas.",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -1701,7 +1701,7 @@
   "palabras": "Economía,Dólar en Colombia,Dólar,Banco de la República,Sistema de Reserva Federal,Tasas de interés,sector financiero,inversionistas",
   "lead": "El peso colombiano acumulaba una depreciación del 12% en noviembre, en medio de la incertidumbre local e internacional.",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -1712,7 +1712,7 @@
   "palabras": "Sociedad,Ideam,mal clima,noviembre,Temperatura,Lluvias,Región Caribe",
   "lead": "En el caso de Bogotá, se espera un clima estable, pero el Instituto Distrital de Gestión de Riesgos y Cambio Climático (IDIGER) entrega recomiendaciones a ...",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -1723,7 +1723,7 @@
   "palabras": "Orden Público,Tiroteo,hurto,Bogotá,Suba,Policía Nacional,Robo,Secretaría de Movilidad,Capturados",
   "lead": "Las autoridades confirmaron a La FM que avanzan en las investigaciones para establecer si los delincuentes pertenecen a alguna banda en particular.",
   "seccion": "alto",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -1734,7 +1734,7 @@
   "palabras": "Sociedad,Racionamiento de energía,Corte de energía,Electricidad apagón,Nivel de embalses en el país,Embalses,Sequía,Comisión de Regulación de Energía y Gas,Ministerio de Minas y Energía,Generación de energía,Desabastecimiento de gas natural",
   "lead": "Los aportes hídricos están al 46,08 % del promedio de noviembre y las térmicas solo cumplieron la meta en 17 de 81 días.",
   "seccion": "politica",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -1745,7 +1745,7 @@
   "palabras": "Orden Público,Fallo judicial,Asesinato,Procesos judiciales,Actividad judicial,Abogados,Víctimas,Homicidios,Asesinado,actos violentos",
   "lead": "50 años de cárcel para uno de los asesinos de Jack Ramírez, joven baleado durante un atraco en Barranquilla, en hechos ocurridos en noviembre de 2023.",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -1756,7 +1756,7 @@
   "palabras": "Deportes,Ataque racista,América de Cali,Millonarios,El Campín,Estadio Pascual Guerrero,Tarjeta roja,Árbitros,polémica,actos violentos",
   "lead": "El defensor 'escarlata' fue víctima de reprochables actos racistas en El Campín. Piden sanciones ejemplares a Millonarios para castigar al agresor.",
   "seccion": "deportes",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -1767,7 +1767,7 @@
   "palabras": "Actualidad,General Juvenal Díaz Mateus,Gobernación de Santander,ataque a fuerza pública,Ataque a uniformados,Asesinado,Sur de Bolívar,Gobernación de Bolívar,Días de luto",
   "lead": "El uniformado, oriundo de Rionegro, fue asesinado durante un ataque contra la Policía Nacional en Arenal, sur de Bolívar.",
   "seccion": "politica",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -1778,7 +1778,7 @@
   "palabras": "Orden Público,Policía Nacional,Asesinato,Ministerio de Defensa,disidencias,ELN,Norte de Santander,Catatumbo,Bolívar,Chocó,Cauca",
   "lead": "Estos ataques atentados terroristas de las disidencias y el ELN dejan cuatro uniformados muertos, cuatro heridos y daños en las estaciones de Policía.",
   "seccion": "alto",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -1789,7 +1789,7 @@
   "palabras": "Actualidad,hipopótamos,Magdalena Medio,Medio ambiente",
   "lead": "Gobierno busca zoológicos o bioparques para reubicar hipopótamos del Magdalena Medio: así sería el proyecto",
   "seccion": "politica",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -1800,7 +1800,7 @@
   "palabras": "Actualidad,Quemados por pólvora,Cali, Colombia,Venta de pólvora,uso de la pólvora,Valle del Cauca",
   "lead": "Las autoridades se encontrarán desplegadas para evitar la quema de pólvora en Cali y el Valle durante la temporada decembrina.",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -1811,7 +1811,7 @@
   "palabras": "Orden Público,Cartagena,Bolívar,Gobierno,Abelardo de la Espriella,Policía Nacional",
   "lead": "63 personas fueron capturadas por medio de la operación Muralla de Acero, destinada contra estructuras criminales en Cartagena y el resto de Bolívar.",
   "seccion": "politica",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -1822,7 +1822,7 @@
   "palabras": "Economía,Salario Mínimo,Aumento salarial,Negociación,Ministerio del Trabajo,productividad,Banco de la República,Censo Dane,Mercado laboral,Desempleo,Pensión en Colombia",
   "lead": "Las propuestas de aumento se conocerán el 10 de diciembre. Si no hay consenso, el Gobierno fijará el ajuste por decreto.",
   "seccion": "politica",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -1833,7 +1833,7 @@
   "palabras": "Orden Público,Inseguridad,atracos,Homicidios,Alerta de seguridad,Grupos delincuenciales",
   "lead": "Siguen registrándose hechos de inseguridad en la vía panamericana en el Cauca, en Cajibío murió un conductor de un automotor por evadir un atraco",
   "seccion": "alto",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -1844,7 +1844,7 @@
   "palabras": "Orden Público,Feminicidio,Violencia de género,Infanticidio,Feministas,Homicidios,Víctimas,Asesinado,Barranquilla,violencia intrafamiliar,actos violentos",
   "lead": "a cifra de mujeres asesinadas en el Atlántico asciende a 83. Andrea Vargas, representante a la Cámara, reclama recursos para la prevención.",
   "seccion": "politica",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -1855,7 +1855,7 @@
   "palabras": "Actualidad,Minería,Emergencia,Antioquia",
   "lead": "Rescatan con vida a tres de los cuatro mineros atrapados en un socavón de Remedios, Antioquia: esto se sabe",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -1866,7 +1866,7 @@
   "palabras": "Actualidad,incendios forestales,Departamento de Santander,Temperatura,Sequía,Temporada seca,Gobernación de Santander,Barrancabermeja",
   "lead": "Las altas temperaturas y la disminución de los caudales mantienen en alerta a las autoridades de Santander. Según el IDEAM, 10 municipios están en alerta n...",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -1877,7 +1877,7 @@
   "palabras": "Sociedad,Cali, Colombia,Diciembre,Terremoto en Colombia",
   "lead": "La Feria de Cali tendrá una serie de novedades para todos sus asistentes en la versión 2026, tras el terremoto.",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -1888,7 +1888,7 @@
   "palabras": "Deportes,Lucha libre,Lesiones,Días de luto,Velorio,Deporte",
   "lead": "La WWE confirmó la muerte de Bronson Reed a los 38 años. Esto se sabe sobre las complicaciones médicas y sus últimas lesiones.",
   "seccion": "alto",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -1899,7 +1899,7 @@
   "palabras": "Orden Público,Sur de Bolívar,Toque de queda,Ataque a la fuerza publica",
   "lead": "Arenal del Sur, en Bolívar inició toque de queda tras ataque armado. La medida restringe la circulación y permanencia de personas en las vías públicas",
   "seccion": "alto",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -1910,7 +1910,7 @@
   "palabras": "Economía,Contenido patrocinado,banca digital,Transformación digital,Digitalización,economía digital,inversión,Tasas de interés,rentabilidad,productos financieros,Servicios financieros,Tarjeta débito",
   "lead": "Contenido patrocinado.",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -1921,7 +1921,7 @@
   "palabras": "Orden Público,Antioquia,Amenazas,Grupos Armados Organizados",
   "lead": "Alcalde de Jericó, Antioquia, denunció intimidaciones y señalamientos en medio de graves hechos de seguridad",
   "seccion": "politica",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -1932,7 +1932,7 @@
   "palabras": "Orden Público,Ocaña,Cúcuta,Policía Nacional,ataque explosivo,explosión",
   "lead": "Los ataques contra la institución en Ocaña y Cúcuta no dejaron uniformados lesionados; solo causaron daños materiales.",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -1943,7 +1943,7 @@
   "palabras": "Internacional,Argentina,Reino Unido,Soberanía,Conflicto diplomático,Fallos judiciales,Acuerdos internacionales",
   "lead": "Las disposiciones de la Convención de las Naciones Unidas sobre el Derecho del Mar invocadas por Argentina no ofrecen una base suficiente para resolver la ...",
   "seccion": "internacional",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -1953,6 +1953,50 @@
   "fecha": "2026-11-28T07:03:00-05:00",
   "palabras": "Actualidad,Clan del Golfo,Antioquia,combates entre grupos armados",
   "lead": "Ejército desmanteló central de comunicaciones del Clan del Golfo en el nordeste antioqueño: esto se sabe",
+  "seccion": "otras",
+  "nueva": false,
+  "tambien": []
+ },
+ {
+  "medio": "Blu Radio",
+  "titulo": "Todo listo: cerca de 400.000 ciudadanos habilitados para votar en consulta popular del Oriente",
+  "enlace": "https://www.bluradio.com/regiones/antioquia/todo-listo-cerca-de-400-000-ciudadanos-habilitados-para-votar-en-consulta-popular-del-oriente-rg10",
+  "fecha": "2026-11-28T13:18:51-05:00",
+  "palabras": "Registraduría Nacional del Estado Civil, Antioquia, Consulta popular",
+  "lead": "La jornada se concentrará en ocho municipios en donde deberá participar al menos el 5 % de la población.",
+  "seccion": "politica",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Blu Radio",
+  "titulo": "Marc Márquez se retira tras su décimo título: Autos y Motos, 28 de noviembre de 2026",
+  "enlace": "https://www.bluradio.com/autos-y-motos/marc-marquez-se-retira-tras-su-decimo-titulo-autos-y-motos-28-de-noviembre-de-2026-pr30",
+  "fecha": "2026-11-28T13:28:20-05:00",
+  "palabras": "Podcast, Programas completos",
+  "lead": "La pasión por el mundo de los vehículos en Autos y Motos del 28 de noviembre de 2026.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "UBPD recuperó 18 cuerpos en el cementerio de Baraya, Huila",
+  "enlace": "https://caracol.com.co/2026/11/28/ubpd-recupero-18-cuerpos-en-el-cementerio-de-baraya-huila/",
+  "fecha": "2026-11-28T13:24:52-05:00",
+  "palabras": "",
+  "lead": "La intervención permitió ubicar 11 sitios de interés forense. En el departamento, 1.762 personas continúan desaparecidas.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "Haití tiene altos niveles de hambre a causa de la violencia y el fenómeno de El Niño",
+  "enlace": "https://caracol.com.co/2026/11/28/haiti-tiene-altos-niveles-de-hambre-a-causa-de-la-violencia-y-el-fenomeno-de-el-nino/",
+  "fecha": "2026-11-28T13:15:59-05:00",
+  "palabras": "",
+  "lead": "El Programa Mundial de Alimentos (PMA) alerta que más de seis millones de haitianos sufrirán inseguridad alimentaria entre marzo y junio de 2027 debido a la violencia y el fenómeno de El Niño.",
   "seccion": "otras",
   "nueva": true,
   "tambien": []
