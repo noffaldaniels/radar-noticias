@@ -1910,7 +1910,7 @@
   "palabras": "Sinuano día, Resultados del chance, Chances y Loterías",
   "lead": "El chance Sinuano Día juega todos los días a las 2:30 p. m. Consulte aquí el número ganador de hoy, domingo 29 de noviembre de 2026.",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -1921,7 +1921,7 @@
   "palabras": "Caribeña día, Resultados del chance, Chances y Loterías",
   "lead": "El chance Caribeña Día juega de lunes a sábado a las 4:00 p. m. Consulte aquí el número ganador del último sorteo.",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -1932,7 +1932,7 @@
   "palabras": "Fiscalía General de la Nación, Disidencias Farc, Antioquia, Noticias de hoy",
   "lead": "Según las autoridades, alias 'Camilo' tendría cerca de 6 años de trayectoria criminal dentro de esta organización y presuntamente, era el encargado de adquirir y distribuir armamento, gestionar la compra de explosivos y conseguir elementos para su fabricación.",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -1943,7 +1943,7 @@
   "palabras": "Fiscalía General de la Nación, Medellín, Policía Nacional, Noticias de hoy",
   "lead": "Los gritos de la víctima alertaron a sus familiares. El supuesto agresor ingresó sin permiso a la vivienda del menor de edad y lo accedió carnalmente.",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -1954,7 +1954,7 @@
   "palabras": "Ministerio de Salud, Superintendencia de Salud, Antioquia, Salud",
   "lead": "Denuncia llevar seis meses sin tratamiento y quince días hospitalizado en un centro asistencial de Ciudad Bolívar sin recibir atención efectiva, pese a contar con un fallo de tutela a su favor.",
   "seccion": "politica",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -1965,7 +1965,7 @@
   "palabras": "",
   "lead": "La muerte del motociclista provocó momentos de tensión en el sector.",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -1976,7 +1976,7 @@
   "palabras": "",
   "lead": "El juego contó con grandes polémicas a lo largo de los 90 minutos.",
   "seccion": "deportes",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -1987,7 +1987,7 @@
   "palabras": "",
   "lead": "Los señalamientos se dan tras el anuncio de una nueva ruta de formalización minera en Soto Norte, en la que participaron el Gobierno Nacional, la Gobernación de Santander y representantes de Aris Mining.",
   "seccion": "politica",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -1998,7 +1998,7 @@
   "palabras": "Orden Público,Homicidios,Tiroteo,Sicarios,Grupo Delincuencial Organizado,estructuras criminales,organizaciones criminales,Heridos,Víctimas,atentado",
   "lead": "Dos personas, entre ellas, una menor de 17 años resultó herida durante una celebración que se desarrollaba en Malambo, Atlántico.",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -2009,7 +2009,7 @@
   "palabras": "Deportes,Premier League,Premier League de Inglaterra,Arsenal,Manchester City,tabla de posiciones,polémica,Árbitros,Penaltis",
   "lead": "Los Gunners salvaron la igualdad sobre la hora con un controversial gol de Timber y mantienen los 6 puntos de diferencia en el liderato de la Premier.",
   "seccion": "deportes",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -2020,7 +2020,7 @@
   "palabras": "Política,Proyecto de ley,Abelardo de la Espriella,Jesús Armando Arias Cabrales,JurisdicciónEspecialParalaPaz,Justicia transicional,Fuerzas Militares,Militares retirados,Procesos judiciales,Fallo judicial,Impunidad",
   "lead": "Abelardo De La Espriella anunció un proyecto de ley para buscar alternativas jurídicas para militares y policías investigados o condenados. Esto se sabe de...",
   "seccion": "politica",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -2031,7 +2031,7 @@
   "palabras": "Actualidad,Incautación de explosivos,Juegos pirotécnicos,Venta de pólvora,uso de la pólvora,Ley de Seguridad Ciudadana,Policía Nacional,bienes incautados,almacenes,Alcaldía de Bogotá,Cuerpo de Bomberos",
   "lead": "Policía incautó 650 kg de pirotecnia en La Favorita (Los Mártires, Bogotá) sin permisos; suspendieron 10 días. Denuncias al 123.",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -2042,6 +2042,424 @@
   "palabras": "Actualidad,Minería,Ministerio de Minas y Energía,Gobernación de Santander,Departamento de Santander,Sostenibilidad,Proyectos ambientales,Proyectos sostenibles,Ingeniería Ambiental",
   "lead": "El Gobierno anunció inversiones para Santander y proyecta instalar gerencias minero-energéticas regionales durante 2027.",
   "seccion": "politica",
+  "nueva": false,
+  "tambien": []
+ },
+ {
+  "medio": "Blu Radio",
+  "titulo": "En medio de tensiones en Jericó por las protestas, alcalde anunció denuncias por supuesta difamación",
+  "enlace": "https://www.bluradio.com/regiones/antioquia/en-medio-de-tensiones-en-jerico-por-las-protestas-alcalde-anuncio-denuncias-por-supuesta-difamacion-rg10",
+  "fecha": "2026-11-29T14:32:25-05:00",
+  "palabras": "Jericó, Antioquia, Minería",
+  "lead": "El mandatario Sebastián Garcés aseguró que algunos medios han hecho, al parecer, señalamientos y malos tratos en su contra, lo que lo pone en estado de vulnerabilidad debido a la preocupante situación de orden público en el municipio.",
+  "seccion": "politica",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Blu Radio",
+  "titulo": "La evolución de los agentes de IA en Colombia: 29 de noviembre de 2026 - Blu 4.0, programa completo",
+  "enlace": "https://www.bluradio.com/blu-4-0/la-evolucion-de-los-agentes-de-ia-en-colombia-29-de-noviembre-de-2026-blu-4-0-programa-completo-so35",
+  "fecha": "2026-11-29T14:23:27-05:00",
+  "palabras": "Programas completos, Podcast",
+  "lead": "La inteligencia artificial redefine el empleo, los negocios y la vida diaria, mientras expertos explican cómo adaptarse a esta transformación tecnológica global.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Blu Radio",
+  "titulo": "Resultados de las elecciones en España EN DIRECTO: cierran colegios electorales",
+  "enlace": "https://www.bluradio.com/mundo/resultados-de-las-elecciones-en-espana-en-directo-cierran-colegios-electorales-so35",
+  "fecha": "2026-11-29T14:37:43-05:00",
+  "palabras": "España",
+  "lead": "Encuesta de TVE proyecta una ventaja del PP, mientras la participación electoral superó registros de anteriores comicios.",
+  "seccion": "internacional",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Blu Radio",
+  "titulo": "Encuentran una extraña huella en Marte: imagen de la NASA desconcertó a los científicos",
+  "enlace": "https://www.bluradio.com/tecnologia/encuentran-una-extrana-huella-en-marte-imagen-de-la-nasa-desconcerto-a-los-cientificos-so35",
+  "fecha": "2026-11-29T15:18:53-05:00",
+  "palabras": "Ciencia, Marte, NASA",
+  "lead": "Las líneas curvas se extienden por kilómetros en una meseta marciana y todavía la Nasa no tiene una explicación clara sobre el fenómeno.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Blu Radio",
+  "titulo": "¿Cambiará la edad para pensionarse en Colombia? Esto advierte expresidente de Colpensiones",
+  "enlace": "https://www.bluradio.com/economia/cambiara-la-edad-para-pensionarse-en-colombia-esto-advierte-expresidente-de-colpensiones-pr30",
+  "fecha": "2026-11-29T15:18:32-05:00",
+  "palabras": "Pensiones, Reforma pensional, Colpensiones",
+  "lead": "El envejecimiento de la población y las dificultades financieras del sistema ponen sobre la mesa nuevos ajustes. El exfuncionario explicó qué tendría que pasar antes de tomar decisiones.",
+  "seccion": "politica",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Blu Radio",
+  "titulo": "Nuevo sismo se sintió en varias partes de Colombia este domingo",
+  "enlace": "https://www.bluradio.com/nacion/nuevo-sismo-se-sintio-en-varias-partes-de-colombia-este-domingo-so35",
+  "fecha": "2026-11-29T15:22:08-05:00",
+  "palabras": "Sismo hoy, Temblor hoy",
+  "lead": "Chaparral, Tolima, registró un nuevo sismo en la tarde de este domingo 29 de noviembre, con magnitudes de hasta 3,7. El movimiento se sintió en otras zonas de Colombia.",
+  "seccion": "alto",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Blu Radio",
+  "titulo": "\"Viene una violencia mucho peor\": la advertencia de Francisco Santos tras escalada terrorista",
+  "enlace": "https://www.bluradio.com/nacion/viene-una-violencia-mucho-peor-la-advertencia-de-francisco-santos-tras-escalada-terrorista-so35",
+  "fecha": "2026-11-29T15:50:00-05:00",
+  "palabras": "Francisco Santos, Disidencias Farc, Abelardo De La Espriella, atentado terrorista",
+  "lead": "El exvicepresidente llamó a la ciudadanía a respaldar las acciones del Estado y rechazar el terrorismo, mientras el analista Pedro Viveros advirtió sobre las dificultades para construir una convocatoria nacional en medio de la polarización.",
+  "seccion": "politica",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Blu Radio",
+  "titulo": "Fan de Harry Styles cayó desde un balcón durante su concierto: este es el video",
+  "enlace": "https://www.bluradio.com/sociedad/fan-de-harry-styles-cayo-desde-un-balcon-durante-su-concierto-este-es-el-video-rs15",
+  "fecha": "2026-11-29T16:18:16-05:00",
+  "palabras": "Viral, Concierto, Harry Styles, Australia",
+  "lead": "La mujer trasladada a un centro médico en donde es tratada por la gravedad de las heridas, pues presenta lesiones en la parte superior e inferior del cuerpo.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Blu Radio",
+  "titulo": "Hallados 73 kilos de pasta base de coca en la caleta de una camioneta en el Meta",
+  "enlace": "https://www.bluradio.com/nacion/hallados-73-kilos-de-pasta-base-de-coca-en-la-caleta-de-una-camioneta-en-el-meta-rg10",
+  "fecha": "2026-11-29T16:04:37-05:00",
+  "palabras": "Meta, Tráfico de drogas, Cocaína",
+  "lead": "Tras trece días de una operación realizada por la Infantería de Marina en coordinación con unidades de la SIJIN y la Dirección de Antinarcóticos de la Policía Nacional, una nueva inspección reveló que el vehículo incautado registró 73 kilogramos adicionales escondidos en su carrocería.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Blu Radio",
+  "titulo": "Partido Popular gana las elecciones en España y podrá gobernar junto a Vox",
+  "enlace": "https://www.bluradio.com/mundo/partido-popular-gana-las-elecciones-en-espana-y-podrian-gobernar-junto-a-vox-cb20",
+  "fecha": "2026-11-29T16:12:19-05:00",
+  "palabras": "España, Pedro Sánchez",
+  "lead": "Estos comicios se convocaron anticipadamente, después de que el Congreso rechazara varios decretos del Gobierno del socialista Pedro Sánchez relacionados con la crisis de la vivienda en el país, debido a la falta de apoyos parlamentarios.",
+  "seccion": "internacional",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "Bananas será homenajeada en la Noche de Guacherna del Carnaval de Barranquilla 2027",
+  "enlace": "https://caracol.com.co/2026/11/29/bananas-sera-homenajeada-en-la-noche-de-guacherna-del-carnaval-de-barranquilla-2027/",
+  "fecha": "2026-11-29T16:18:47-05:00",
+  "palabras": "",
+  "lead": "La Guacherna se realizará el próximo 29 de enero de 2027.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "Elecciones España 2026 | Con el 50% escrutado, PP y VOX suman mayoría con 185 escaños",
+  "enlace": "https://caracol.com.co/2026/11/29/elecciones-espana-2027-con-el-50-escrutado-pp-y-vox-suman-mayoria-con-185-escanos/",
+  "fecha": "2026-11-29T16:03:29-05:00",
+  "palabras": "",
+  "lead": "El conservador Partido Popular y el partido de ultraderecha Vox afianzan su mayoría absoluta con más del 50 % del voto escrutado al superar juntos, con 185 escaños, los 176 necesarios para poder formar Gobierno.",
+  "seccion": "internacional",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "Entrenador denuncia maltrato y pérdida de sus pertenencias tras ser liberado en éxito Cartagena",
+  "enlace": "https://caracol.com.co/2026/11/29/entrenador-denuncia-maltrato-y-perdida-de-sus-pertenencias-tras-ser-liberado-en-exito-cartagena/",
+  "fecha": "2026-11-29T16:11:13-05:00",
+  "palabras": "",
+  "lead": "El joven asegura una pulsera de oro que tenía nunca apareció",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "En el aeropuerto de Rionegro capturaron a un pastor religioso acusado de abuso sexual en Panamá",
+  "enlace": "https://caracol.com.co/2026/11/29/en-el-aeropuerto-de-rionegro-capturaron-a-un-pastor-religioso-acusado-de-abuso-sexual-en-panama/",
+  "fecha": "2026-11-29T15:58:36-05:00",
+  "palabras": "",
+  "lead": "El hombre está señalado de presentante de abusar de una joven de 23 años en ese país, por lo que tenía circular roja de la Interpol, la cual se hizo efectiva en esa terminal aérea de Antioquia.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "Cotelco Caldas advierte que si eliminan o restringen temporada taurina habrá pérdidas económicas",
+  "enlace": "https://caracol.com.co/2026/11/29/cotelco-caldas-advierte-que-si-eliminan-o-restringen-temporada-taurina-habra-perdidas-economicas/",
+  "fecha": "2026-11-29T15:59:28-05:00",
+  "palabras": "",
+  "lead": "Habría afectaciones en el sector comercial, hotelero y gastronómico en la Feria de Manizales.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "Cierran los colegios electorales en España para las legislativas anticipadas",
+  "enlace": "https://caracol.com.co/2026/11/29/cierran-los-colegios-electorales-en-espana-para-las-legislativas-anticipadas/",
+  "fecha": "2026-11-29T14:18:27-05:00",
+  "palabras": "",
+  "lead": "Más de 16,2 millones de ciudadanos habían votado a las 18:00, con una participación superior al 68 %, más de 15 puntos por encima de la registrada en 2023.",
+  "seccion": "internacional",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "Conservadores ganarían en España y podrían gobernar con ultraderecha con 23,19 % escrutado",
+  "enlace": "https://caracol.com.co/2026/11/29/conservadores-ganarian-en-espana-y-podrian-gobernar-con-ultraderecha-con-2319-escrutado/",
+  "fecha": "2026-11-29T15:37:24-05:00",
+  "palabras": "",
+  "lead": "El Partido Popular se sitúa en cabeza con el 30,78 % de los votos y 128 escaños, que podrían elevarse a 130 con sus aliados de UPN en Navarra.",
+  "seccion": "internacional",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "Presidente Abelardo De La Espriella condenó atentado contra dragoneante del INPEC en Barranquilla",
+  "enlace": "https://caracol.com.co/2026/11/29/presidente-abelardo-de-la-espriella-condena-atentado-contra-dragoneante-del-inpec-en-barranquilla/",
+  "fecha": "2026-11-29T15:09:56-05:00",
+  "palabras": "",
+  "lead": "El mandatario aseguró que las autoridades trabajarán para identificar y capturar a los responsables.",
+  "seccion": "alto",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "Nace el Instituto Colombiano de Estudios Antárticos: tendrá sede en oficina del CIOH Cartagena",
+  "enlace": "https://caracol.com.co/2026/11/29/nace-el-instituto-colombiano-de-estudios-antarticos-tendra-sede-en-oficina-del-cioh-cartagena/",
+  "fecha": "2026-11-29T15:23:07-05:00",
+  "palabras": "",
+  "lead": "Entre sus principales funciones, estará promover la formulación y ejecución de proyectos de investigación científica",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "Combates entre ilegales dejan cuatro muertos y cinco casas destruidas entre Bolívar y Antioquia",
+  "enlace": "https://caracol.com.co/2026/11/29/combates-entre-ilegales-dejan-cuatro-muertos-y-cinco-casas-destruidas-entre-bolivar-y-antioquia/",
+  "fecha": "2026-11-29T15:19:05-05:00",
+  "palabras": "",
+  "lead": "La situación de violencia se reporta desde el pasado viernes en la vereda La Brujas en la región de Guamocó, entre las poblaciones de El Bagre, Santa Rosa del Sur y Montecristo.",
+  "seccion": "alto",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "Delgado Management impulsa una nueva visión del desarrollo artístico en Cartagena",
+  "enlace": "https://caracol.com.co/2026/11/29/delgado-management-impulsa-una-nueva-vision-del-desarrollo-artistico-en-cartagena/",
+  "fecha": "2026-11-29T15:15:42-05:00",
+  "palabras": "",
+  "lead": "A lo largo de su carrera ha participado en procesos de promoción, relaciones públicas y desarrollo estratégico para proyectos",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "Diana Obando gana el Premio Biblioteca de Narrativa Colombiana 2026 por su novela Noche, noche,noche",
+  "enlace": "https://caracol.com.co/2026/11/29/diana-obando-gana-el-premio-biblioteca-de-narrativa-colombiana-2026-por-su-novela-nochenoche-noche/",
+  "fecha": "2026-11-29T15:13:54-05:00",
+  "palabras": "",
+  "lead": "La escritora colombiana fue reconocida por una obra que explora el universo de los sueños, la memoria y el sufrimiento a través de tres personajes que emprenden un viaje hacia sus ancestros humanos y no humanos.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "Banda marcial de Facatativá representará a Colombia en el Desfile de las Rosas de Pasadena",
+  "enlace": "https://caracol.com.co/2026/11/29/banda-marcial-de-facatativa-representara-a-colombia-en-el-desfile-de-las-rosas-de-pasadena/",
+  "fecha": "2026-11-29T15:01:41-05:00",
+  "palabras": "",
+  "lead": "La agrupación del Instituto Técnico Industrial de Facatativá fue seleccionada para participar en el tradicional desfile, que se realizará el 1 de enero de 2028 en California, Estados Unidos, con una propuesta que une la música y la tradición floricultora de la Sabana de Bogotá.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "Este lunes continuará audiencia contra señalados de secuestro en el éxito de Cartagena",
+  "enlace": "https://caracol.com.co/2026/11/29/este-lunes-continuara-audiencia-contra-los-dos-senalados-de-secuestro-en-el-exito-de-cartagena/",
+  "fecha": "2026-11-29T14:59:22-05:00",
+  "palabras": "",
+  "lead": "La diligencia estará a cargo Ingrid Elena Reyes Palmera, Jueza 21 Penal Municipal con Funciones de Control de Garantías de la capital bolivarense",
+  "seccion": "alto",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "La perra, novela de Pilar Quintana, llega a los cines de Colombia",
+  "enlace": "https://caracol.com.co/2026/11/29/la-perra-novela-de-pilar-quintana-llega-a-los-cines-de-colombia/",
+  "fecha": "2026-11-29T15:05:42-05:00",
+  "palabras": "",
+  "lead": "La adaptación, dirigida por la chilena Dominga Sotomayor, se estrenó el pasado 26 de noviembre. En A Vivir que son dos días, la escritora colombiana habló sobre el origen de la historia, el proceso de adaptación y los cambios que tuvo la obra al pasar del libro a la pantalla.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "Amenazas por ciberataques en Colombia crecen con incorporación de inteligencia artificial",
+  "enlace": "https://caracol.com.co/2026/11/29/amenazas-por-ciberataques-en-colombia-crecen-con-incorporacion-de-inteligencia-artificial/",
+  "fecha": "2026-11-29T15:09:37-05:00",
+  "palabras": "",
+  "lead": "El movimiento lateral más rápido observado por los investigadores fue de apenas 27 segundos",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "El colombiano que emprendió con un negocio de lavado de carros a domicilio en Suiza",
+  "enlace": "https://caracol.com.co/2026/11/29/el-colombiano-que-emprendio-con-un-negocio-de-lavado-de-carros-a-domicilio-en-suiza/",
+  "fecha": "2026-11-29T15:00:05-05:00",
+  "palabras": "",
+  "lead": "Fraydan Stiven Marín creó FS Mobile Car Wash, una empresa que ofrece servicios de limpieza detallada de vehículos en Zúrich y que ha atendido carros de marcas como Ferrari, Porsche y Lamborghini.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "ANT propone cambios para agilizar la entrega de tierras a campesinos en Colombia",
+  "enlace": "https://caracol.com.co/2026/11/29/ant-propone-cambios-para-agilizar-la-entrega-de-tierras-a-campesinos-en-colombia/",
+  "fecha": "2026-11-29T14:57:11-05:00",
+  "palabras": "",
+  "lead": "La Agencia Nacional de Tierras presentó cuatro iniciativas que buscan reducir las barreras para acceder a predios rurales, modificar los requisitos patrimoniales y acelerar los procesos de titulación, especialmente en la Orinoquía.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "Los conservadores del PP podrían gobernar con la ultraderecha en España, según sondeo",
+  "enlace": "https://caracol.com.co/2026/11/29/los-conservadores-del-pp-podrian-gobernar-con-la-ultraderecha-en-espana-segun-sondeo/",
+  "fecha": "2026-11-29T14:53:24-05:00",
+  "palabras": "",
+  "lead": "Esta encuesta se ha realizado con un estudio continuado entre el 12 y 28 de noviembre con 19.500 entrevistas.",
+  "seccion": "internacional",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "Polémica por fallo que ordena recuperar el Parque de Mejoras Públicas en Bucaramanga, Santander",
+  "enlace": "https://caracol.com.co/2026/11/29/polemica-por-fallo-que-ordena-recuperar-el-parque-de-mejoras-publicas-en-bucaramanga-santander/",
+  "fecha": "2026-11-29T14:50:44-05:00",
+  "palabras": "",
+  "lead": "La Sociedad de Mejoras Públicas cuestiona la decisión judicial que ordena entregar el predio al municipio y asegura que tiene escrituras públicas desde hace 87 años. El alcalde defendió el fallo y anunció la recuperación y transformación del parque.",
+  "seccion": "politica",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "Golpe a las finanzas del Tren de Aragua y balance operativo de la Fuerza Pública en varias regiones",
+  "enlace": "https://caracol.com.co/2026/11/29/golpe-a-las-finanzas-del-tren-de-aragua-y-balance-operativo-de-la-fuerza-publica-en-varias-regiones/",
+  "fecha": "2026-11-29T14:49:30-05:00",
+  "palabras": "",
+  "lead": "En una operación conjunta entre la Policía Nacional, la Fiscalía y la DEA, las autoridades sometieron a extinción de dominio 34 bienes del Tren de Aragua ligados a alias ‘Flypper’.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "El Banco, Magdalena  fue escenario de la primera edición del Festival de Historia y Cultura del Río",
+  "enlace": "https://caracol.com.co/2026/11/29/el-banco-magdalena-fue-escenario-de-la-primera-edicion-del-festival-de-historia-y-cultura-del-rio/",
+  "fecha": "2026-11-29T14:22:45-05:00",
+  "palabras": "",
+  "lead": "El encuentro reunió a propios y visitantes alrededor de la historia, las tradiciones y las expresiones culturales de los pueblos ribereños, con un homenaje especial al maestro José Barros Palomino.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "La FM",
+  "titulo": "¿Quién es Alberto Núñez Feijóo y por qué podría gobernar España?",
+  "enlace": "https://www.lafm.com.co/internacional/alberto-nunez-feijoo-quien-es-el-lider-que-podria-gobernar-espana-418680",
+  "fecha": "2026-11-29T15:45:00-05:00",
+  "palabras": "Internacional,Elecciones en el exterior,España,Elecciones presidenciales,Pedro Sánchez",
+  "lead": "El candidato del Partido Popular encabeza las proyecciones electorales en España. Su recorrido político, sus años al frente de Galicia y su vida familiar m...",
+  "seccion": "internacional",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "La FM",
+  "titulo": "Peajes Bogotá-Girardot subirán de precio desde diciembre",
+  "enlace": "https://www.lafm.com.co/sociedad/via-bogota-girardot-tendra-peajes-mas-caros-desde-diciembre-418676",
+  "fecha": "2026-11-29T15:42:00-05:00",
+  "palabras": "Sociedad,Peajes,tarifa de peajes,pago de peajes,vehículos,Transporte de carga pesada,Transporte de pasajeros",
+  "lead": "El ajuste llega justo en vísperas de la temporada de vacaciones de fin de año para uno de los tramos más transitados en épocas navideñas.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "La FM",
+  "titulo": "Elecciones generales de España 2026: ganador tras el cierre de las urnas",
+  "enlace": "https://www.lafm.com.co/internacional/elecciones-generales-espana-2026-ganador-cierre-urnas-418679",
+  "fecha": "2026-11-29T15:01:00-05:00",
+  "palabras": "Internacional,España,Partido Popular,PSOE,Pedro Sánchez,Votaciones,conteo de votos,Recuento de votos,ultraderecha,Diputados,jornada electoral,Escrutinio",
+  "lead": "El primer sondeo de RTVE tras la jornada electoral proyecta una victoria del Partido Popular, de Alberto Núñez Feijó.",
+  "seccion": "internacional",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "La FM",
+  "titulo": "De la Espriella rechaza atentado contra dragoneante de INPEC",
+  "enlace": "https://www.lafm.com.co/orden-publico/abelardo-dela-espriella-rechaza-atentado-contra-dragoneante-inpec-pide-capturas-418678",
+  "fecha": "2026-11-29T14:17:00-05:00",
+  "palabras": "Orden Público,Abelardo de la Espriella,Inpec,atentado,Ataque a uniformados,Tiroteo,Ataque a la fuerza publica",
+  "lead": "Abelardo De la Espriella condenó el ataque al dragoneante del INPEC Marco Antonio Hernández y pidió capturar a los responsables.",
+  "seccion": "alto",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "La FM",
+  "titulo": "Capturan a abusador de menores en Tuluá, Valle del Cauca",
+  "enlace": "https://www.lafm.com.co/orden-publico/hombre-exigia-material-intimo-menores-de-edad-equipo-ciclismo-tulua-418670",
+  "fecha": "2026-11-29T12:34:00-05:00",
+  "palabras": "Orden Público,Denuncias por abuso,Menores,Valle del Cauca,Tuluá",
+  "lead": "Un hombre que abusaba a menores a través de un chat en redes sociales fue capturado en el municipio de Tuluá, Valle del Cauca.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "La FM",
+  "titulo": "Víctimas de ataques con drones en Catatumbo reclaman atención médica",
+  "enlace": "https://www.lafm.com.co/orden-publico/catatumbo-heridos-ataques-drones-atencion-medica-418669",
+  "fecha": "2026-11-29T12:27:00-05:00",
+  "palabras": "Orden Público,Catatumbo,Drones,ataque explosivo,Tibú,Atención a pacientes",
+  "lead": "La familia de un campesino herido en Tibú lo llevó en una buseta hasta Cúcuta sin saber dónde lo atenderían.",
+  "seccion": "alto",
   "nueva": true,
   "tambien": []
  }
