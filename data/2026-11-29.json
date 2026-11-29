@@ -1877,7 +1877,7 @@
   "palabras": "Noticias de hoy, Blu Radio, Santander, Policía Nacional",
   "lead": "La banda obtenía cerca de $20 millones mensuales por la venta de estupefacientes. Seis personas fueron capturadas en Málaga y Concepción tras una investigación que incluyó más de 38 compras controladas de droga.",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -1888,7 +1888,7 @@
   "palabras": "",
   "lead": "Le contamos cuánto porcentaje cubre la beca.",
   "seccion": "internacional",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -1899,6 +1899,149 @@
   "palabras": "Economía,Banco Mundial,Embalses,administración de recursos,Recursos,Acuerdos internacionales,Proyectos ambientales",
   "lead": "La misión busca identificar necesidades de infraestructura, evaluar su seguridad y conocer las demandas de los productores.",
   "seccion": "otras",
+  "nueva": false,
+  "tambien": []
+ },
+ {
+  "medio": "Blu Radio",
+  "titulo": "Sinuano Día: resultado del último sorteo hoy domingo 29 de noviembre de 2026",
+  "enlace": "https://www.bluradio.com/economia/juegos-de-azar/sinuano-dia-resultado-del-ultimo-sorteo-hoy-domingo-29-de-noviembre-de-2026-so35",
+  "fecha": "2026-11-29T14:12:05-05:00",
+  "palabras": "Sinuano día, Resultados del chance, Chances y Loterías",
+  "lead": "El chance Sinuano Día juega todos los días a las 2:30 p. m. Consulte aquí el número ganador de hoy, domingo 29 de noviembre de 2026.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Blu Radio",
+  "titulo": "Caribeña Día: resultado del último sorteo hoy domingo 29 de noviembre de 2026",
+  "enlace": "https://www.bluradio.com/economia/juegos-de-azar/caribena-dia-resultado-del-ultimo-sorteo-hoy-domingo-29-de-noviembre-de-2026-so35",
+  "fecha": "2026-11-29T14:12:06-05:00",
+  "palabras": "Caribeña día, Resultados del chance, Chances y Loterías",
+  "lead": "El chance Caribeña Día juega de lunes a sábado a las 4:00 p. m. Consulte aquí el número ganador del último sorteo.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Blu Radio",
+  "titulo": "Cayó alias 'Camilo', hombre de confianza de alias 'Guaricho' del frente 36, en Campamento, Antioquia",
+  "enlace": "https://www.bluradio.com/regiones/antioquia/cayo-alias-camilo-hombre-de-confianza-de-alias-guaricho-del-frente-36-en-campamento-antioquia-rg10",
+  "fecha": "2026-11-29T14:16:55-05:00",
+  "palabras": "Fiscalía General de la Nación, Disidencias Farc, Antioquia, Noticias de hoy",
+  "lead": "Según las autoridades, alias 'Camilo' tendría cerca de 6 años de trayectoria criminal dentro de esta organización y presuntamente, era el encargado de adquirir y distribuir armamento, gestionar la compra de explosivos y conseguir elementos para su fabricación.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Blu Radio",
+  "titulo": "A la cárcel hombre señalado de abusar sexualmente de un niño de tan solo 5 años en Medellín",
+  "enlace": "https://www.bluradio.com/regiones/antioquia/a-la-carcel-hombre-senalado-de-abusar-sexualmente-de-un-nino-de-tan-solo-5-anos-en-medellin-rg10",
+  "fecha": "2026-11-29T14:10:29-05:00",
+  "palabras": "Fiscalía General de la Nación, Medellín, Policía Nacional, Noticias de hoy",
+  "lead": "Los gritos de la víctima alertaron a sus familiares. El supuesto agresor ingresó sin permiso a la vivienda del menor de edad y lo accedió carnalmente.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Blu Radio",
+  "titulo": "“La salud es un derecho universal, no un favor”: paciente del suroeste antioqueño clama atención",
+  "enlace": "https://www.bluradio.com/regiones/antioquia/la-salud-es-un-derecho-universal-no-un-favor-paciente-del-suroeste-antioqueno-clama-atencion-rg10",
+  "fecha": "2026-11-29T14:18:20-05:00",
+  "palabras": "Ministerio de Salud, Superintendencia de Salud, Antioquia, Salud",
+  "lead": "Denuncia llevar seis meses sin tratamiento y quince días hospitalizado en un centro asistencial de Ciudad Bolívar sin recibir atención efectiva, pese a contar con un fallo de tutela a su favor.",
+  "seccion": "politica",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "Investigan muerte de motociclista arrollado por un furgón durante retén en Soledad",
+  "enlace": "https://caracol.com.co/2026/11/29/investigan-muerte-de-motociclista-arrollado-por-un-furgon-durante-reten-en-soledad/",
+  "fecha": "2026-11-29T14:04:00-05:00",
+  "palabras": "",
+  "lead": "La muerte del motociclista provocó momentos de tensión en el sector.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "Tabla de posiciones de la Premier League: Arsenal y Manchester City empataron en partidazo",
+  "enlace": "https://caracol.com.co/2026/11/29/tabla-de-posiciones-de-la-premier-league-arsenal-y-manchester-city-empataron-en-partidazo/",
+  "fecha": "2026-11-29T13:59:15-05:00",
+  "palabras": "",
+  "lead": "El juego contó con grandes polémicas a lo largo de los 90 minutos.",
+  "seccion": "deportes",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "Cuestionan al gobernador de Santander por su postura frente a la minería en Soto Norte y Santurbán",
+  "enlace": "https://caracol.com.co/2026/11/29/cuestionan-al-gobernador-de-santander-por-su-postura-frente-a-la-mineria-en-soto-norte-y-santurban/",
+  "fecha": "2026-11-29T13:53:31-05:00",
+  "palabras": "",
+  "lead": "Los señalamientos se dan tras el anuncio de una nueva ruta de formalización minera en Soto Norte, en la que participaron el Gobierno Nacional, la Gobernación de Santander y representantes de Aris Mining.",
+  "seccion": "politica",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "La FM",
+  "titulo": "Dos ataques en Atlántico dejan dos heridos y un muerto",
+  "enlace": "https://www.lafm.com.co/orden-publico/ataque-armado-durante-celebracion-en-malambo-atlantico-dejo-dos-personas-heridas-418665",
+  "fecha": "2026-11-29T13:54:00-05:00",
+  "palabras": "Orden Público,Homicidios,Tiroteo,Sicarios,Grupo Delincuencial Organizado,estructuras criminales,organizaciones criminales,Heridos,Víctimas,atentado",
+  "lead": "Dos personas, entre ellas, una menor de 17 años resultó herida durante una celebración que se desarrollaba en Malambo, Atlántico.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "La FM",
+  "titulo": "Arsenal 2-2 Manchester City, Premier League: resumen, goles y polémicas",
+  "enlace": "https://www.lafm.com.co/deportes/arsenal-mancity-empate-polemicas-premier-league-418677",
+  "fecha": "2026-11-29T13:53:00-05:00",
+  "palabras": "Deportes,Premier League,Premier League de Inglaterra,Arsenal,Manchester City,tabla de posiciones,polémica,Árbitros,Penaltis",
+  "lead": "Los Gunners salvaron la igualdad sobre la hora con un controversial gol de Timber y mantienen los 6 puntos de diferencia en el liderato de la Premier.",
+  "seccion": "deportes",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "La FM",
+  "titulo": "Ley Arias Cabrales: propuesta de De La Espriella para militares y policías",
+  "enlace": "https://www.lafm.com.co/politica/ley-arias-cabrales-propuesta-dela-espriella-policias-militares-418675",
+  "fecha": "2026-11-29T13:41:00-05:00",
+  "palabras": "Política,Proyecto de ley,Abelardo de la Espriella,Jesús Armando Arias Cabrales,JurisdicciónEspecialParalaPaz,Justicia transicional,Fuerzas Militares,Militares retirados,Procesos judiciales,Fallo judicial,Impunidad",
+  "lead": "Abelardo De La Espriella anunció un proyecto de ley para buscar alternativas jurídicas para militares y policías investigados o condenados. Esto se sabe de...",
+  "seccion": "politica",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "La FM",
+  "titulo": "Golpe a la venta ilegal de pólvora en Los Mártires, Bogotá",
+  "enlace": "https://www.lafm.com.co/actualidad/golpe-venta-ilegal-polvora-bogota-decomisan-kilos-martires-418674",
+  "fecha": "2026-11-29T13:31:00-05:00",
+  "palabras": "Actualidad,Incautación de explosivos,Juegos pirotécnicos,Venta de pólvora,uso de la pólvora,Ley de Seguridad Ciudadana,Policía Nacional,bienes incautados,almacenes,Alcaldía de Bogotá,Cuerpo de Bomberos",
+  "lead": "Policía incautó 650 kg de pirotecnia en La Favorita (Los Mártires, Bogotá) sin permisos; suspendieron 10 días. Denuncias al 123.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "La FM",
+  "titulo": "Gobierno Nacional anuncia inversiones mineras para Santander",
+  "enlace": "https://www.lafm.com.co/actualidad/mineria-santander-inversion-gobierno-nacional-418655",
+  "fecha": "2026-11-29T09:18:00-05:00",
+  "palabras": "Actualidad,Minería,Ministerio de Minas y Energía,Gobernación de Santander,Departamento de Santander,Sostenibilidad,Proyectos ambientales,Proyectos sostenibles,Ingeniería Ambiental",
+  "lead": "El Gobierno anunció inversiones para Santander y proyecta instalar gerencias minero-energéticas regionales durante 2027.",
+  "seccion": "politica",
   "nueva": true,
   "tambien": []
  }
