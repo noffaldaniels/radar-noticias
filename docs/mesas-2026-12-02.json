@@ -356,6 +356,27 @@
    "quien": "Doña Darcy Queen, periodista",
    "que": "Se anunció el nombramiento de Georgina Cali El Chaer como nueva embajadora de Colombia en el Líbano.",
    "resaltar": true
+  },
+  {
+   "medio": "Blu Radio",
+   "hora": "06:31",
+   "quien": "Periodista de Mañanas Blu",
+   "que": "Con la propuesta de elevar la tarifa de impuesto de renta al 40%, Colombia quedaría por encima del promedio de la OCDE (24.2%). Las empresas pagarían un 14.3% más de impuesto de renta.",
+   "resaltar": false
+  },
+  {
+   "medio": "Blu Radio",
+   "hora": "06:40",
+   "quien": "Paola Ochoa, Periodista",
+   "que": "Faltan 15 billones de pesos para fondear la Ley de Rescate, mientras que el presupuesto general tiene un faltante de 30.2 billones de pesos.",
+   "resaltar": false
+  },
+  {
+   "medio": "Blu Radio",
+   "hora": "06:40",
+   "quien": "María Camila Orozco, Periodista",
+   "que": "La Procuraduría profirió pliego de cargos contra Laura Sarabia por el presunto régimen de prohibiciones e incompatibilidades al ocupar dos cargos de manera simultánea.",
+   "resaltar": false
   }
  ],
  "avisos": [
