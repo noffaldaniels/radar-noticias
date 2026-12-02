@@ -398,6 +398,20 @@
    "quien": "Juan Pablo Calvás, Periodista de 6AM con Julio Sánchez Cristo",
    "que": "En documentos de USAID no se menciona a Caracol Radio ni al grupo Prisa.",
    "resaltar": false
+  },
+  {
+   "medio": "Blu Radio",
+   "hora": "06:50",
+   "quien": "Periodista de Mañanas Blu",
+   "que": "El Gobierno informó sobre la expulsión de 64 extranjeros en Soacha, Cundinamarca, de los cuales algunos tienen antecedentes judiciales y medidas correctivas.",
+   "resaltar": false
+  },
+  {
+   "medio": "Blu Radio",
+   "hora": "06:50",
+   "quien": "Julián Ríos, Periodista de Mañanas Blu",
+   "que": "La Alcaldía de Bogotá anunció que la entrada al occidente de Bogotá por el aeropuerto, en la Calle 13, dejará de ser piloto y funcionará de manera permanente con dos carriles en un solo sentido hacia Bogotá.",
+   "resaltar": false
   }
  ],
  "avisos": [
