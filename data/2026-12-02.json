@@ -7,7 +7,7 @@
   "palabras": "Carlos Vives, Juanes",
   "lead": "Con diálogos espontáneos entre Vives y Juanes, la canción recrea una conversación entre amigos que comentan las noticias.",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -18,7 +18,7 @@
   "palabras": "Adopción de animales, Animales, Engativá, adopción de mascotas, adoptar un gato, adoptar un perro",
   "lead": "Además, también se recibirán donaciones como cobijas, bultos de comida, juguetes, entre otros objetos, si usted en esta ocasión no puede adoptar.",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -29,7 +29,7 @@
   "palabras": "Ministerio de Defensa",
   "lead": "Con contratos por más de $37.000 millones y producción propia en el Ejército, el Ejecutivo busca frenar los ataques con drones de grupos armados ilegales y modernizar el armamento.",
   "seccion": "politica",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -40,7 +40,7 @@
   "palabras": "",
   "lead": "El mandatario fue interceptado por hombres armados en el sector de Lomagrande y recuperó su libertad gracias a la intervención de la comunidad.",
   "seccion": "politica",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -51,7 +51,7 @@
   "palabras": "",
   "lead": "La ciudad tendrá dos jornadas de conciertos con artistas nacionales y locales.",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -62,7 +62,7 @@
   "palabras": "",
   "lead": "La representante Laura Beltrán denunció al ministro de Comercio Mauricio Gómez Amín por sus palabras contra el petrismo y la izquierda en el Congreso Nacional de la Infraestructura.",
   "seccion": "politica",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -73,7 +73,7 @@
   "palabras": "",
   "lead": "Se trata del Chevrolet Spark azul de placas ZIX013 que en julio de este año intentó subir a puente peatonal en Bogotá.",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -84,7 +84,7 @@
   "palabras": "",
   "lead": "Para su instalación se tuvo en cuenta el impacto ambiental en medio del fenómeno de El Niño.",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -95,7 +95,7 @@
   "palabras": "",
   "lead": "El nombramiento se formalizó después de que el Gobierno británico otorgara el beneplácito para su designación. Uribe Londoño es padre del fallecido senador Miguel Uribe Turbay.",
   "seccion": "politica",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -106,7 +106,7 @@
   "palabras": "",
   "lead": "Las familias interesadas en acceder a este subsidio deben hacerlo en el periodo establecido desde el 2 hasta el 10 de diciembre a las 11:59 p.m.",
   "seccion": "alto",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -117,7 +117,7 @@
   "palabras": "",
   "lead": "Aseguró que terminó materias pero no hizo la tesis y que luego logró “validar” en Francia para estudiar una maestría y un doctorado de los que se graduó.",
   "seccion": "politica",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -128,7 +128,7 @@
   "palabras": "",
   "lead": "Más de 200.000 luces LED, un árbol de Navidad de 14 metros y figuras tridimensionales hacen parte del alumbrado instalado en el Parque de la Sal.",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -139,7 +139,7 @@
   "palabras": "",
   "lead": "El conjunto capitalino ganó por la mínima en el Pascual Guerrero y depende de sí mismo para llegar a la final.",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -150,7 +150,7 @@
   "palabras": "",
   "lead": "Empiezan a definirse los equipos que accederán a las copas Libertadores y Sudamericana del próximo año.",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -161,7 +161,7 @@
   "palabras": "",
   "lead": "La cuarta fecha concluyó con victorias para Millonarios en condición de visitante y Atlético Bucaramanga en casa.",
   "seccion": "deportes",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -172,7 +172,7 @@
   "palabras": "Orden Público,Secuestros,Cauca,La vendedora de rosas,alcaldes",
   "lead": "Hombres armados interceptaron al mandatario Marco Antonio Rojas en el sector de Lomagrande.",
   "seccion": "politica",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  }
 ]
