@@ -433,6 +433,27 @@
    "quien": "Periodista de 6AM con Julio Sánchez Cristo",
    "que": "Corea del Norte y Corea del Sur publicaron acuerdos sobre soberanía, seguridad y desarrollo bilateral, reiterando que China protegerá a Corea del Norte y manteniendo su posición frente a la desnuclearización.",
    "resaltar": false
+  },
+  {
+   "medio": "La FM",
+   "hora": "06:47",
+   "quien": "Periodista de Noticias La FM con Juan Lozano",
+   "que": "La embajadora de Colombia ante Líbano, fue retirada y separada del cargo por el canciller Carlos Holmes Trujillo tras acusaciones de irregularidades en contrataciones y tráfico de papeles de identidad.",
+   "resaltar": true
+  },
+  {
+   "medio": "La FM",
+   "hora": "06:44",
+   "quien": "Rafael Manzano",
+   "que": "El futuro presidente evaluará la agenda internacional y las negociaciones entre PP y Vox, analizando opciones de gobierno con o sin participación de su líder.",
+   "resaltar": false
+  },
+  {
+   "medio": "La FM",
+   "hora": "06:45",
+   "quien": "Periodista de Noticias La FM con Juan Lozano",
+   "que": "Falleció Warren Buffett a los 96 años, conocido como el oráculo de Omaha y uno de los mayores inversores del mundo, tras haber donado el 99% de su riqueza a causas benéficas.",
+   "resaltar": false
   }
  ],
  "avisos": [
