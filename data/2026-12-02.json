@@ -174,5 +174,38 @@
   "seccion": "politica",
   "nueva": false,
   "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "Aumento de renta empresarial en Ley de Rescate desincentivaría la inversión en Colombia: ANDI",
+  "enlace": "https://caracol.com.co/2026/12/02/aumento-de-renta-empresarial-en-ley-de-rescate-desincentivaria-la-inversion-en-colombia-andi/",
+  "fecha": "2026-12-02T03:29:43-05:00",
+  "palabras": "",
+  "lead": "Para el gremio empresarial, la propuesta que se ha contemplado en la Ley de Rescate Fiscal podría tener consecuencias negativas para el sector empresarial.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "Lanzan explosivo contra edificio donde opera sede de Caracol Radio en Cali",
+  "enlace": "https://caracol.com.co/2026/12/02/lanzan-explosivo-contra-edificio-donde-opera-sede-de-caracol-radio-en-cali/",
+  "fecha": "2026-12-02T03:39:12-05:00",
+  "palabras": "",
+  "lead": "El blanco sería la Librería Nacional que se encuentra en el mismo edificio, en el oeste de la capital del Valle.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "La FM",
+  "titulo": "Guatapé será sede de congreso contra explotación de menores",
+  "enlace": "https://www.lafm.com.co/actualidad/policia-antioquia-ninos-ninas-adolescentes-congreso-turismo-418960",
+  "fecha": "2026-12-01T22:05:00-05:00",
+  "palabras": "Actualidad,Turismo,Menores,Policía Nacional,Antioquia",
+  "lead": "Guatapé será sede de congreso internacional contra la explotación sexual de menores en destinos turísticos",
+  "seccion": "politica",
+  "nueva": true,
+  "tambien": []
  }
 ]
