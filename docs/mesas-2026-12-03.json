@@ -1,5 +1,27 @@
 {
- "puntos": [],
+ "puntos": [
+  {
+   "medio": "Blu Radio",
+   "hora": "07:28",
+   "quien": "Senador David Barguil",
+   "que": "Hay una reducción de entre 12 y 15 billones en la meta inicial, lo que pone el recaudo en un rango entre 75 y 80 billones de pesos.",
+   "resaltar": false
+  },
+  {
+   "medio": "Blu Radio",
+   "hora": "07:28",
+   "quien": "Senador David Barguil",
+   "que": "La tercera parte del presupuesto se va en pagar intereses y deuda, y se han pagado tasas del 14% efectivo anual.",
+   "resaltar": false
+  },
+  {
+   "medio": "Blu Radio",
+   "hora": "07:28",
+   "quien": "Senador David Barguil",
+   "que": "La propuesta inicial generaba un aumento de casi 7 billones de pesos en impuestos para la industria cervecera.",
+   "resaltar": false
+  }
+ ],
  "avisos": [
   "La FM: la IA no respondió de 07:18 a 07:28 (sí hubo audio)"
  ]
