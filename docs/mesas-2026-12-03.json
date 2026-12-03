@@ -461,6 +461,27 @@
    "quien": "Periodista de Mañanas Blu",
    "que": "Se registró una explosión controlada de un carro bomba en el departamento de Casanare a las 08:55 AM.",
    "resaltar": false
+  },
+  {
+   "medio": "Caracol Radio",
+   "hora": "08:53",
+   "quien": "Periodista de 6AM con Julio Sánchez Cristo",
+   "que": "Nvidia cae 3% a 147 dólares por acción y el bitcoin cae 13.3% a 51,000 dólares.",
+   "resaltar": false
+  },
+  {
+   "medio": "Caracol Radio",
+   "hora": "08:58",
+   "quien": "Bran Ebus, criminólogo de Amazon",
+   "que": "En la frontera colombo-venezolana, en el macizo guayanés y la Amazonía, hay una cantidad desconocida de minerales críticos como coltán, estaño y tuxteno, donde operan grupos armados ilegales que desplazan comunidades indígenas.",
+   "resaltar": false
+  },
+  {
+   "medio": "Caracol Radio",
+   "hora": "08:58",
+   "quien": "Bran Ebus, criminólogo de Amazon",
+   "que": "Grupos armados ilegales como el ELN y la Segunda Marquetalia controlan minas en la frontera con Venezuela, cobrando extorsiones y generando conflictos que afectan a comunidades y causan un desplazamiento histórico.",
+   "resaltar": false
   }
  ],
  "avisos": [
