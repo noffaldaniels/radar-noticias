@@ -1019,7 +1019,7 @@
   "palabras": "Reforma tributaria, IVA",
   "lead": "El senador David Barguil en entrevista con Néstor Morales en Mañanas Blu",
   "seccion": "mesas",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -1030,7 +1030,7 @@
   "palabras": "",
   "lead": "La Agencia Nacional de Infraestructura (ANI) confirmó que en horas de la madrugada un carro bomba fue activado en el peaje Tacuya, entre Monterrey y Tauramena, Casanare",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -1041,7 +1041,7 @@
   "palabras": "",
   "lead": "Entre las medidas que han solicitado al Tribunal Supremo se encuentra el registro de La Moncloa.",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -1052,7 +1052,7 @@
   "palabras": "",
   "lead": "El dispositivo de seguridad contará con 4.000 soldados y 4.300 policías para custodiar los corredores estratégicos y los municipios del departamento.",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -1063,7 +1063,7 @@
   "palabras": "",
   "lead": "Entre los resultados presentados al Congreso Cafetero se destaca el desempeño de las empresas vinculadas al sector.",
   "seccion": "politica",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -1074,7 +1074,7 @@
   "palabras": "",
   "lead": "El anuncio lo hicieron la ministra de Cultura, Paola Holguín, y su viceministra, Aglaé Dinora Caraballo Mercado.",
   "seccion": "politica",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -1085,6 +1085,281 @@
   "palabras": "Internacional,Rusia,Ucrania,conflicto armado,Ataque aéreo,OTAN",
   "lead": "Los ataques rusos dejaron más de 20 muertos en diferentes regiones de Ucrania, entre ellos un músico de la Ópera Nacional.",
   "seccion": "internacional",
+  "nueva": false,
+  "tambien": []
+ },
+ {
+  "medio": "Blu Radio",
+  "titulo": "Videos, fiestas y mujeres instrumenalizadas: nuevo capítulo de 'sexocontratos' en gobierno Petro",
+  "enlace": "https://www.bluradio.com/nacion/videos-fiestas-y-mujeres-instrumenalizadas-nuevo-capitulo-de-sexocontratos-en-gobierno-petro-pr30",
+  "fecha": "2026-12-03T07:58:14-05:00",
+  "palabras": "Gustavo Petro, Sexo, Contratos de prestación de servicios, Gobierno nacional, Dapre",
+  "lead": "Denunciaron viajes de varias de estas mujeres hacia destinos como Dubái, El Cairo, Ecuador y Venezuela, en fechas coincidentes con comitivas oficiales del entonces mandatario Gustavo Petro.",
+  "seccion": "politica",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Blu Radio",
+  "titulo": "Procurador anuncia vigilancia a entidades para garantizar la inclusión de personas con discapacidad",
+  "enlace": "https://www.bluradio.com/nacion/procurador-anuncia-vigilancia-a-entidades-para-garantizar-la-inclusion-de-personas-con-discapacidad-rg10",
+  "fecha": "2026-12-03T07:52:23-05:00",
+  "palabras": "Procuraduría General de la Nación, Personas con discapacidad",
+  "lead": "En el Día Internacional de las Personas con Discapacidad, el Ministerio Público advirtió sobre la necesidad de eliminar las barreras que limitan el acceso a servicios, oportunidades y espacios de participación para esta población.",
+  "seccion": "politica",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Blu Radio",
+  "titulo": "Bucaramanga encendió la Navidad y tendrá más de 20 eventos culturales en diciembre",
+  "enlace": "https://www.bluradio.com/regiones/santanderes/bucaramanga-encendio-la-navidad-y-tendra-mas-de-20-eventos-culturales-en-diciembre-rg10",
+  "fecha": "2026-12-03T08:01:20-05:00",
+  "palabras": "Bucaramanga, Santander, Navidad, Alcaldía de Bucaramanga",
+  "lead": "La programación incluye el Festival de las Artes 1622, una campaña de recolección de donaciones y la celebración de los 404 años de la ciudad.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Blu Radio",
+  "titulo": "Contraloría alerta pérdida millonaria de recursos por fusil Jaguar del Gobierno Petro",
+  "enlace": "https://www.bluradio.com/nacion/contraloria-alerta-perdida-millonaria-de-recursos-por-fusil-jaguar-del-gobierno-petro-rg10",
+  "fecha": "2026-12-03T08:06:03-05:00",
+  "palabras": "Jaguar, Gustavo Petro, Ministerio de Defensa",
+  "lead": "La entidad advierte que el proyecto acumula inversiones por más de $2 mil millones con fallas técnicas, retrasos y costos injustificados.",
+  "seccion": "politica",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Blu Radio",
+  "titulo": "Capturados por secuestro en Éxito de Cartagena fueron trasladados a cárcel de Cómibta",
+  "enlace": "https://www.bluradio.com/judicial/capturados-por-secuestro-en-exito-de-cartagena-fueron-trasladados-a-carcel-de-comibta-rg10",
+  "fecha": "2026-12-03T08:16:18-05:00",
+  "palabras": "Secuestro, Grupo Éxito, Cartagena",
+  "lead": "El presidente Abelardo De La Espriella publicó el video del traslado de Juan Camilo Torres Manco y Jhon Albeiro Mejía Blandón.",
+  "seccion": "alto",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Blu Radio",
+  "titulo": "Dudas por empresa mixta de alumbrado público en Chía: hay diferencias en inventario de luminarias",
+  "enlace": "https://www.bluradio.com/regiones/cundinamarca/dudas-por-empresa-mixta-de-alumbrado-publico-en-chia-hay-diferencias-en-inventario-de-luminarias-rg10",
+  "fecha": "2026-12-03T08:17:03-05:00",
+  "palabras": "Chía, Energía eléctrica",
+  "lead": "La propuesta de crear una empresa de economía mixta para administrar el alumbrado público de Chía, Cundinamarca, enfrenta cuestionamientos por las condiciones de participación del sector privado y las inconsistencias en el inventario de luminarias.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "Medellín entra al top 10 de América Latina en conexión entre empresas y emprendimientos tecnológicos",
+  "enlace": "https://caracol.com.co/2026/12/03/medellin-entra-al-top-10-de-america-latina-en-conexion-entre-empresas-y-emprendimientos-tecnologicos/",
+  "fecha": "2026-12-03T08:25:06-05:00",
+  "palabras": "",
+  "lead": "Inversión, pilotos reales y más de 12.000 empleos tecnológicos posicionan a la ciudad en el primer lugar del país en articulación empresarial.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "¿Cuánto subirán aportes de salud en Colombia?: “Es necesario para el sistema”, experto explica",
+  "enlace": "https://caracol.com.co/2026/12/03/cuanto-subiran-aportes-de-salud-en-colombia-es-necesario-para-el-sistema-experto-explica/",
+  "fecha": "2026-12-03T08:02:55-05:00",
+  "palabras": "",
+  "lead": "En 6AM W de Caracol Radio habló el doctor Andrés Vecino-Ortiz y explicó quiénes tendrán que pagar más y cuánto aumentaría la cotización.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "Unión Temporal Peajes Nacionales rechazó atentado contra peaje en Nariño",
+  "enlace": "https://caracol.com.co/2026/12/03/union-temporal-peajes-nacionales-rechazo-atentado-contra-peaje-en-narino/",
+  "fecha": "2026-12-03T07:58:16-05:00",
+  "palabras": "",
+  "lead": "Se trata del tercer atentado perpetrado este año contra peajes a cargo de la entidad",
+  "seccion": "alto",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "Fracasó audiencia de conciliación en la Corte entre Gabriela Muñoz y el senador Germán Rodríguez",
+  "enlace": "https://caracol.com.co/2026/12/03/fracaso-audiencia-de-conciliacion-en-la-corte-entre-gabriela-munoz-y-el-senador-german-rodriguez/",
+  "fecha": "2026-12-03T08:12:57-05:00",
+  "palabras": "",
+  "lead": "El congresista habría sugerido en redes sociales que Muñoz forma parte de una red de mujeres que supuestamente han recibido beneficios del expresidente Gustavo Petro sin cumplir los méritos para ejercer cargos públicos.",
+  "seccion": "politica",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "Bogotá tendrá impacto económico superior a los $120.000 millones por concierto de Karol G",
+  "enlace": "https://caracol.com.co/2026/12/03/bogota-tendra-impacto-economico-superior-a-los-120000-millones-por-concierto-de-karol-g/",
+  "fecha": "2026-12-03T08:10:13-05:00",
+  "palabras": "",
+  "lead": "Bogotá se prepara para recibir nuevamente a Karol G los días 4, 5 y 6 de diciembre, con tres conciertos en el estadio El Campín.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "Intervienen 75 kilos de droga sintética a una red internacional que operaba en Barcelona",
+  "enlace": "https://caracol.com.co/2026/12/03/intervienen-75-kilos-de-droga-sintetica-a-una-red-internacional-que-operaba-en-barcelona/",
+  "fecha": "2026-12-03T08:10:40-05:00",
+  "palabras": "",
+  "lead": "Los Mossos d’Esquadra han desmantelado una red de tráfico de drogas sintéticas de Barcelona, deteniendo a 12 personas e incautando 75 kilos de estupefacientes, entre ellos un alijo de 56 kilos de ketamina procedente de Países Bajos.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "Atleta británico permanece en estado crítico tras sufrir un accidente en el norte de Colombia",
+  "enlace": "https://caracol.com.co/2026/12/03/atleta-britanico-permanece-en-estado-critico-tras-sufrir-un-accidente-en-el-norte-de-colombia/",
+  "fecha": "2026-12-03T08:04:54-05:00",
+  "palabras": "",
+  "lead": "El deportista había recaudado más de 45.000 libras esterlinas para apoyar la lucha contra la esclerosis lateral amiotrófica (ELA) y llevaba más de ocho meses recorriendo Suramérica en homenaje a dos amigos afectados por esta enfermedad.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "De La Espriella confirmó que dos secuestradores en éxito de Cartagena fueron trasladados a Cómbita",
+  "enlace": "https://caracol.com.co/2026/12/03/de-la-espriella-confirmo-que-dos-secuestradores-en-exito-de-cartagena-fueron-trasladados-a-combita/",
+  "fecha": "2026-12-03T07:52:08-05:00",
+  "palabras": "",
+  "lead": "Las capturas fueron legalizadas por un juez de la República.",
+  "seccion": "politica",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "Capturan a 30 personas en ofensiva contra el crimen en el Atlántico",
+  "enlace": "https://caracol.com.co/2026/12/03/capturan-a-30-personas-en-ofensiva-contra-el-crimen-en-el-atlantico/",
+  "fecha": "2026-12-03T08:02:26-05:00",
+  "palabras": "",
+  "lead": "Los operativos de la Fiscalía y la Policía se desarrollaron en 13 municipios del departamento.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "Dinamarca inspira a Colombia en la Ruta de la Sostenibilidad",
+  "enlace": "https://caracol.com.co/2026/12/03/dinamarca-inspira-a-colombia-en-la-ruta-de-la-sostenibilidad/",
+  "fecha": "2026-12-03T07:59:23-05:00",
+  "palabras": "",
+  "lead": "Por primera vez, la reina de Dinamarca, Mary Elizabeth Donaldson, visitó a Colombia con el propósito de respaldar proyectos de generación de energía, movilidad y desarrollo urbano sostenibles",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "En San Gil, Santander, prohíben la venta y el uso de pólvora hasta el 31 de enero de 2027",
+  "enlace": "https://caracol.com.co/2026/12/03/en-san-gil-santander-prohiben-la-venta-y-el-uso-de-polvora-hasta-el-31-de-enero-de-2027/",
+  "fecha": "2026-12-03T07:49:46-05:00",
+  "palabras": "",
+  "lead": "La restricción cobija tanto el casco urbano como las zonas rurales e incluye fuegos artificiales, artículos pirotécnicos y globos de combustión.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "Ejército reporta combates contra presuntos integrantes del Clan del Golfo en zona rural de Córdoba",
+  "enlace": "https://caracol.com.co/2026/12/03/ejercito-reporta-combates-contra-presuntos-integrantes-del-clan-del-golfo-en-zona-rural-de-cordoba/",
+  "fecha": "2026-12-03T07:56:05-05:00",
+  "palabras": "",
+  "lead": "El enfrentamiento se estaría registrando durante la mañana de este 3 de diciembre de 2026 en el municipio costero de Los Córdobas",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "Queda en vilo la confirmación del nuevo embajador de EE. UU. en Colombia",
+  "enlace": "https://caracol.com.co/2026/12/03/queda-en-vilo-la-confirmacion-del-nuevo-embajador-de-ee-uu-en-colombia/",
+  "fecha": "2026-12-03T07:55:46-05:00",
+  "palabras": "",
+  "lead": "Colombia seguirá sin embajador de Estados Unidos confirmado tras el bloqueo de senadores republicanos a Nate Morris, nominado de Donald Trump, dejando la sede diplomática sin titular en plena negociación comercial bilateral.",
+  "seccion": "politica",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "Impuesto a cerveza generaría riesgo a tiendas de barrio y desastre a la industria: Luis A. Villegas",
+  "enlace": "https://caracol.com.co/2026/12/03/impuesto-a-cerveza-generaria-riesgo-a-tiendas-de-barrio-y-desastre-a-la-industria-luis-a-villegas/",
+  "fecha": "2026-12-03T07:54:38-05:00",
+  "palabras": "",
+  "lead": "En desarrollo...",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "Huila impulsa la productividad cafetera con millonaria inversión en fertienmiendas",
+  "enlace": "https://caracol.com.co/2026/12/03/huila-impulsa-la-productividad-cafetera-con-millonaria-inversion-en-fertienmiendas/",
+  "fecha": "2026-12-03T07:54:16-05:00",
+  "palabras": "",
+  "lead": "El proyecto contempla la entrega y aplicación de enmiendas agrícolas destinadas a corregir la acidez de los suelos",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "La FM",
+  "titulo": "En una medida extraña, Noruega destituye al presidente del comité del Nobel de la Paz a días de la entrega del premio",
+  "enlace": "https://www.lafm.com.co/internacional/noruega-destituye-presidente-comite-nobel-paz-419122",
+  "fecha": "2026-12-03T08:13:00-05:00",
+  "palabras": "Internacional,Premio Nobel,polémica,Reelección,Nombramientos,Conflicto diplomático,Política internacional,jueza,Oposición",
+  "lead": "El Partido Laborista de Noruega decidió no renovar el mandato de Joergen Watne Frydnes, sin explicar los motivo.",
+  "seccion": "internacional",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "La FM",
+  "titulo": "Ley de Rescate Fiscal: exdirector de la DIAN advierte por sus efectos",
+  "enlace": "https://www.lafm.com.co/economia/ley-de-rescate-fiscal-advertencias-exdirector-dian-empresas-tenderos-419116",
+  "fecha": "2026-12-03T08:13:00-05:00",
+  "palabras": "Economía,Reforma tributaria,Dian,Congreso de la República,Impuestos",
+  "lead": "El exdirector de la DIAN señaló que el aumento de la carga tributaria para las compañías, sumado a los costos laborales, podría incentivar la informalidad ...",
+  "seccion": "politica",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "La FM",
+  "titulo": "Medicina Legal analiza posible abuso en niño de tres años",
+  "enlace": "https://www.lafm.com.co/actualidad/muerte-nino-tres-anos-bogota-medicina-legal-analiza-posibles-signos-abuso-419120",
+  "fecha": "2026-12-03T08:00:00-05:00",
+  "palabras": "Actualidad,Medicina Legal,Autopsia,Indagación preliminar,informe,Fiscalía General de la Nación,Forenses,Prueba de ADN,Investigaciones,Delitos sexuales,Muere menor de edad",
+  "lead": "El director de Medicina Legal explicó que la autopsia permite examinar el cuerpo y establecer elementos relacionados con el fallecimiento.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "La FM",
+  "titulo": "Karol G en Bogotá: impacto económico de sus shows",
+  "enlace": "https://www.lafm.com.co/economia/karol-g-conciertos-impacto-economico-bogota-diciembre-419118",
+  "fecha": "2026-12-03T07:49:00-05:00",
+  "palabras": "Economía,Karol G,Concierto,Estadio El Campín,Fenalco,Eventos presenciales,sector turístico,Ocupación hotelera,Sectores económicos,Servicios turísticos,Actividad económica",
+  "lead": "El gremio estima que el 36 % de los asistentes llegará de otras ciudades o países.",
+  "seccion": "otras",
   "nueva": true,
   "tambien": []
  }
