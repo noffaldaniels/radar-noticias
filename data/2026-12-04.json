@@ -3230,7 +3230,7 @@
   "palabras": "",
   "lead": "El gobernador de Antioquia llegó a esta población a entregar ayudas a las familias, a las 220 familias desplazadas de los corregimientos El Cedro y El Pueblito.",
   "seccion": "politica",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -3241,7 +3241,7 @@
   "palabras": "",
   "lead": "Las autoridades indican que los que otrora integraron el frente 36 están señalando a comunidades en zonas donde están ingresando.",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -3252,7 +3252,7 @@
   "palabras": "Orden Público,Ejército Nacional,Policía Nacional,Fuerzas Militares,Ministerio de Defensa,Abelardo de la Espriella",
   "lead": "Las ceremonias se llevaron a cabo en la Escuela Militar de Cadetes General José María Córdova y la Escuela de Cadetes General Francisco de Paula.",
   "seccion": "politica",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -3263,6 +3263,50 @@
   "palabras": "Política,Reforma tributaria,Proyecto de ley,medidas fiscales,Reconciliación,Periodo legislativo,déficit fiscal,Senado de la República,Cámara de Representantes,Diciembre,debate político",
   "lead": "No se descarta que haya dos días de sesiones extras para culminar el trámite de la iniciativa, confirmó el presidente de la Comisión Tercera, Alfredo Ape C...",
   "seccion": "politica",
+  "nueva": false,
+  "tambien": []
+ },
+ {
+  "medio": "Blu Radio",
+  "titulo": "Tiroteo durante presunto robo a un banco en Engativá dejó a una persona gravemente herida",
+  "enlace": "https://www.bluradio.com/regiones/bogota/tiroteo-durante-presunto-robo-a-un-banco-en-engativa-dejo-a-una-persona-gravemente-herida-so35",
+  "fecha": "2026-12-04T14:28:50-05:00",
+  "palabras": "Tiroteo, Robos, Engativá",
+  "lead": "Reportan un tiroteo durante un presunto robo a un banco en Engativá, cerca de Diverplaza, en Bogotá. Una persona resultó gravemente herida y fue trasladada por la Policía.",
+  "seccion": "alto",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "Megaoperativo en Santa Marta: deportaron a cuatro venezolanos y verificaron a 582 personas.",
+  "enlace": "https://caracol.com.co/2026/12/04/megaoperativo-en-santa-marta-deportaron-a-cuatro-venezolanos-y-verificaron-a-582-personas/",
+  "fecha": "2026-12-04T14:36:38-05:00",
+  "palabras": "",
+  "lead": "Las autoridades verificaron a 582 personas en controles realizados en el Mercado Público, la calle 30, El Rodadero, Gaira y La Paz. Doce extranjeros fueron identificados con medidas correctivas.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "Santa Marta activa el Plan Navidad y refuerza su capacidad operativa para la temporada turística",
+  "enlace": "https://caracol.com.co/2026/12/04/santa-marta-activa-el-plan-navidad-y-refuerza-su-capacidad-operativa-para-la-temporada-turistica/",
+  "fecha": "2026-12-04T14:31:06-05:00",
+  "palabras": "",
+  "lead": "El alcalde Carlos Pinedo anunció la entrega de 20 radios de comunicación para los agentes de tránsito y destacó la articulación de las autoridades para acompañar a residentes y visitantes durante diciembre y enero.",
+  "seccion": "politica",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "Distrito anuncia nuevas medidas de seguridad tras recientes homicidios en Barranquilla",
+  "enlace": "https://caracol.com.co/2026/12/04/distrito-anuncia-nuevas-medidas-de-seguridad-tras-recientes-homicidios-en-barranquilla/",
+  "fecha": "2026-12-04T14:30:43-05:00",
+  "palabras": "",
+  "lead": "El anuncio se da a conocer luego del asesinato del ingeniero civil Jair Azuero Orjuela en el barrio El Golf, en el norte de la ciudad.",
+  "seccion": "otras",
   "nueva": true,
   "tambien": []
  }
