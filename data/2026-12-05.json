@@ -1767,7 +1767,7 @@
   "palabras": "",
   "lead": "El alcalde rechazó los controles que impidieron el ingreso de aficionados de Real Cartagena en Antioquia",
   "seccion": "politica",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -1778,6 +1778,61 @@
   "palabras": "",
   "lead": "En una emisión especial de A Vivir que son dos días, de Caracol Radio, conocimos la oferta turística del municipio, las tradiciones de sus pescadores y cocineras, y las iniciativas que buscan preservar su patrimonio histórico y cultural.",
   "seccion": "tolima",
+  "nueva": false,
+  "tambien": []
+ },
+ {
+  "medio": "Blu Radio",
+  "titulo": "Corte Suprema fija regla sobre pensiones por secuelas psicológicas de enfermedades laborales",
+  "enlace": "https://www.bluradio.com/economia/corte-suprema-fija-regla-sobre-pensiones-por-secuelas-psicologicas-de-enfermedades-laborales-rg10",
+  "fecha": "2026-12-05T14:17:20-05:00",
+  "palabras": "Corte Suprema de Justicia, Pensiones",
+  "lead": "La decisión se tomó al estudiar el caso de un trabajador que perdió la audición tras 28 años de exposición a altos niveles de ruido en una cementera y desarrolló ansiedad y depresión como consecuencia de esa condición.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "Habló ‘Lilo’ Chafardet, mencionada por Carlos Ríos en debate de los “sexcontratos”",
+  "enlace": "https://caracol.com.co/2026/12/05/hablo-lilo-chafardet-mencionada-por-carlos-rios-en-debate-de-los-sexcontratos/",
+  "fecha": "2026-12-05T14:03:32-05:00",
+  "palabras": "",
+  "lead": "La mujer se refirió a su viaje a Venezuela en el avión presidencial y dijo que tomará acciones legales ante los señalamientos en su contra.",
+  "seccion": "politica",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "Guardia Costera de Estados Unidos detuvo a seis colombianos durante dos operaciones antidrogas",
+  "enlace": "https://caracol.com.co/2026/12/05/guardia-costera-de-estados-unidos-detuvo-a-seis-colombianos-durante-dos-operaciones-antidrogas/",
+  "fecha": "2026-12-05T14:02:10-05:00",
+  "palabras": "",
+  "lead": "Las autoridades incautaron más de 8,7 toneladas de cocaína, avaluadas en más de 144,5 millones de dólares, que eran transportadas en dos embarcaciones sospechosas.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "La FM",
+  "titulo": "¿Qué piloto sobrevoló La Habana y lanzó panfletos?",
+  "enlace": "https://www.lafm.com.co/internacional/quien-piloto-sobrevolo-la-habana-lanzo-panfletos-sobre-cuba-419365",
+  "fecha": "2026-12-05T14:11:00-05:00",
+  "palabras": "Internacional,Avioneta,Piloto,Incidente aéreo,Falla en avioneta,Cuba,Capitolio Nacional,Operaciones aéreas,Detenidos,Periodista,Dictadura",
+  "lead": "El aviador ingresó por Santa Cruz del norte o sus alrededores. Posteriormente voló todo el litoral cubano.",
+  "seccion": "internacional",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "La FM",
+  "titulo": "Video: Caravana de María Corina Machado es atacada",
+  "enlace": "https://www.lafm.com.co/internacional/video-caravana-maria-corina-machado-ataque-chavistas-419367",
+  "fecha": "2026-12-05T13:59:00-05:00",
+  "palabras": "Internacional,María Corina Machado,Nicolás Maduro,Delcy Rodríguez,Oposición,actos violentos,Alteración al orden público,Manifestaciones",
+  "lead": "Grupo de chavistas se lanzaron contra los carros que llevaban a la líder opositora en medio de la peregrinación.",
+  "seccion": "internacional",
   "nueva": true,
   "tambien": []
  }
