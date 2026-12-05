@@ -1789,7 +1789,7 @@
   "palabras": "Corte Suprema de Justicia, Pensiones",
   "lead": "La decisión se tomó al estudiar el caso de un trabajador que perdió la audición tras 28 años de exposición a altos niveles de ruido en una cementera y desarrolló ansiedad y depresión como consecuencia de esa condición.",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -1800,7 +1800,7 @@
   "palabras": "",
   "lead": "La mujer se refirió a su viaje a Venezuela en el avión presidencial y dijo que tomará acciones legales ante los señalamientos en su contra.",
   "seccion": "politica",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -1811,7 +1811,7 @@
   "palabras": "",
   "lead": "Las autoridades incautaron más de 8,7 toneladas de cocaína, avaluadas en más de 144,5 millones de dólares, que eran transportadas en dos embarcaciones sospechosas.",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -1822,7 +1822,7 @@
   "palabras": "Internacional,Avioneta,Piloto,Incidente aéreo,Falla en avioneta,Cuba,Capitolio Nacional,Operaciones aéreas,Detenidos,Periodista,Dictadura",
   "lead": "El aviador ingresó por Santa Cruz del norte o sus alrededores. Posteriormente voló todo el litoral cubano.",
   "seccion": "internacional",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -1832,6 +1832,314 @@
   "fecha": "2026-12-05T13:59:00-05:00",
   "palabras": "Internacional,María Corina Machado,Nicolás Maduro,Delcy Rodríguez,Oposición,actos violentos,Alteración al orden público,Manifestaciones",
   "lead": "Grupo de chavistas se lanzaron contra los carros que llevaban a la líder opositora en medio de la peregrinación.",
+  "seccion": "internacional",
+  "nueva": false,
+  "tambien": []
+ },
+ {
+  "medio": "Blu Radio",
+  "titulo": "Entró en operación en Medellín la subestación Industriales: pionera en tecnología de aire limpio",
+  "enlace": "https://www.bluradio.com/regiones/antioquia/entro-en-operacion-en-medellin-la-subestacion-industriales-pionera-en-tecnologia-de-aire-limpio-rg10",
+  "fecha": "2026-12-05T16:14:54-05:00",
+  "palabras": "Antioquia, EPM, Medellín",
+  "lead": "Según EPM, esta nueva infraestructura evita gases de efecto invernadero y beneficiará a 30.000 usuarios.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Blu Radio",
+  "titulo": "Sinuano Día, resultado del último sorteo hoy sábado 5 de diciembre de 2026",
+  "enlace": "https://www.bluradio.com/economia/juegos-de-azar/sinuano-dia-resultado-del-ultimo-sorteo-hoy-sabado-5-de-diciembre-de-2026-so35",
+  "fecha": "2026-12-05T14:21:59-05:00",
+  "palabras": "Sinuano día, Resultados del chance, Chances y Loterías",
+  "lead": "El chance Sinuano Día juega todos los días a las 2:30 p. m. Consulte aquí el número ganador del sorteo de hoy, sábado 5 de diciembre de 2026.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Blu Radio",
+  "titulo": "Caribeña Día, resultado del último sorteo de este sábado 5 de diciembre de 2026",
+  "enlace": "https://www.bluradio.com/economia/juegos-de-azar/caribena-dia-resultado-del-ultimo-sorteo-de-este-sabado-5-de-diciembre-de-2026-so35",
+  "fecha": "2026-12-05T14:22:01-05:00",
+  "palabras": "Caribeña día, Resultados del chance, Chances y Loterías",
+  "lead": "El chance Caribeña Día se juega de lunes a sábado a las 2:30 p. m. Consulte aquí el número ganador del sorteo de este sábado 5 de diciembre de 2026 y compruebe si su apuesta coincide con las cifras oficiales.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Blu Radio",
+  "titulo": "Dorado Tarde, resultado del último sorteo de hoy sábado 5 de diciembre de 2026",
+  "enlace": "https://www.bluradio.com/economia/juegos-de-azar/dorado-tarde-resultado-del-ultimo-sorteo-de-hoy-sabado-5-de-diciembre-de-2026-so35",
+  "fecha": "2026-12-05T15:01:52-05:00",
+  "palabras": "Dorado Tarde, Resultados del chance, Chances y Loterías",
+  "lead": "El chance Dorado Tarde juega de lunes a sábado a las 3:30 p.m. Revise aquí el número ganador hoy sábado 5 de diciembre de 2026.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Blu Radio",
+  "titulo": "Super Astro Sol, resultado del último sorteo hoy sábado 5 de diciembre de 2026",
+  "enlace": "https://www.bluradio.com/economia/juegos-de-azar/super-astro-sol-resultado-del-ultimo-sorteo-hoy-sabado-5-de-diciembre-de-2026-so35",
+  "fecha": "2026-12-05T15:01:54-05:00",
+  "palabras": "Super Astro Sol, Resultados del chance, Chances y Loterías",
+  "lead": "Los apostadores del Super Astro Sol pueden consultar las cifras y el signo zodiacal que salieron este sábado 5 de diciembre. Conozca el resultado, cómo funciona este juego y los requisitos para reclamar premios.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Blu Radio",
+  "titulo": "Tributaria: ¿qué pasa si Gobierno no logra el recaudo necesario? Analista dice que es “crítico”",
+  "enlace": "https://www.bluradio.com/economia/tributaria-que-pasa-si-gobierno-no-logra-el-recaudo-necesario-analista-dice-que-es-critico-pr30",
+  "fecha": "2026-12-05T14:31:01-05:00",
+  "palabras": "Reforma tributaria, Gobierno nacional",
+  "lead": "El faltante obligará al Gobierno nacional a ejecutar reducciones drásticas en el gasto público de manera prioritaria, según el analista Germán Machado.",
+  "seccion": "politica",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Blu Radio",
+  "titulo": "Gustavo Sastoque pasó casi 11 años en prisión por un crimen que las Farc confesaron",
+  "enlace": "https://www.bluradio.com/el-radar/gustavo-sastoque-paso-casi-11-anos-en-prision-por-un-crimen-que-las-farc-confesaron-pr30",
+  "fecha": "2026-12-05T15:10:52-05:00",
+  "palabras": "FARC, Judicial",
+  "lead": "El periodista y escritor Germán Jiménez presentó ‘Porque a mí’, un libro que reconstruye el caso de un hombre condenado por el homicidio de Hernando Pizarro y cuya inocencia comenzó a esclarecerse después de que las FARC reconocieran su responsabilidad en el asesinato.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Blu Radio",
+  "titulo": "Pólvora en diciembre: cirujano advierte sobre graves lesiones que pueden terminar en amputaciones",
+  "enlace": "https://www.bluradio.com/salud/polvora-en-diciembre-cirujano-advierte-sobre-graves-lesiones-que-pueden-terminar-en-amputaciones-pr30",
+  "fecha": "2026-12-05T15:57:24-05:00",
+  "palabras": "Quemados con pólvora",
+  "lead": "El cirujano plástico Ernesto Barbosa alertó sobre las lesiones que dejan los artefactos pirotécnicos y explicó cuáles son las zonas del cuerpo más vulnerables durante las celebraciones de diciembre.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Blu Radio",
+  "titulo": "¿Sintió el olor a humo? Reportan un fuerte incendio entre Mosquera y Bogotá",
+  "enlace": "https://www.bluradio.com/regiones/bogota/sintio-olor-a-humo-reportan-un-fuerte-incendio-entre-mosquera-y-bogota-so35",
+  "fecha": "2026-12-05T15:25:18-05:00",
+  "palabras": "Incendio, Cundinamarca, Bomberos de Bogotá",
+  "lead": "La conflagración movilizó a los cuerpos de bomberos de Bogotá y Cundinamarca, mientras ciudadanos reportaron una densa nube de humo en diferentes sectores de la capital.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Blu Radio",
+  "titulo": "Dapre aclaró detalles de contrato con RTVC y asegura que han ahorrado más de $16.000 millones",
+  "enlace": "https://www.bluradio.com/nacion/dapre-aclaro-detalles-de-contrato-con-rtvc-y-asegura-que-han-ahorrado-mas-de-16-000-millones-rg10",
+  "fecha": "2026-12-05T16:17:40-05:00",
+  "palabras": "Dapre, Abelardo De La Espriella, RTVC",
+  "lead": "Este tipo de contratos se han prolongado continuamente en los últimos 10 años, explicó el director del Departamento Administrativo de la Presidencia de la República, Carlos Ríos. Defendió las medidas de austeridad implementadas que, afirma, han permitido devolver más de 191.000 millones de pesos al…",
+  "seccion": "politica",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "Descubren red eléctrica clandestina que abastecería minería ilegal en Santander",
+  "enlace": "https://caracol.com.co/2026/12/05/descubren-red-electrica-clandestina-que-abasteceria-mineria-ilegal-en-santander/",
+  "fecha": "2026-12-05T15:49:54-05:00",
+  "palabras": "",
+  "lead": "Las conexiones no autorizadas representaban pérdidas de energía equivalentes al consumo mensual de mil viviendas.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "Motociclista murió tras colisionar contra un poste en vías del Atlántico",
+  "enlace": "https://caracol.com.co/2026/12/05/motociclista-murio-tras-colisionar-contra-un-poste-en-vias-del-atlantico/",
+  "fecha": "2026-12-05T15:43:51-05:00",
+  "palabras": "",
+  "lead": "El hecho se registró en la vía Candelaria - Carreto",
+  "seccion": "alto",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "Procuraduría pide mantener la valorización para financiar el Anillo Vial Externo de Santander",
+  "enlace": "https://caracol.com.co/2026/12/05/procuraduria-pide-mantener-la-valorizacion-para-financiar-el-anillo-vial-externo-de-santander/",
+  "fecha": "2026-12-05T15:33:24-05:00",
+  "palabras": "",
+  "lead": "La Procuraduría considera que los cuestionamientos de los estudios del proyecto no justifican la anulación de la ordenanza.",
+  "seccion": "politica",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "Aumento del ACPM: volqueteros rechazan alza y piden diálogo con el Gobierno",
+  "enlace": "https://caracol.com.co/2026/12/05/aumento-del-acpm-volqueteros-rechazan-alza-y-piden-dialogo-con-el-gobierno/",
+  "fecha": "2026-12-05T15:04:04-05:00",
+  "palabras": "",
+  "lead": "La Ley de Rescate Económico plantea cambios en el precio del diésel. La Asociación Colombiana de Camioneros cuestiona la fórmula de cálculo, el funcionamiento del SICE-TAC y el papel que tendría la CREG en la regulación de los combustibles.",
+  "seccion": "politica",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "Reforma tributaria 2027: estos son los 10 impuestos que podrían afectar su bolsillo",
+  "enlace": "https://caracol.com.co/2026/12/05/reforma-tributaria-2027-estos-son-los-10-impuestos-que-podrian-afectar-su-bolsillo/",
+  "fecha": "2026-12-05T15:28:25-05:00",
+  "palabras": "",
+  "lead": "El articulado aprobado contempla cambios en el impuesto de renta, aportes a salud, consumo de cerveza, alojamiento turístico y conciertos, entre otros sectores",
+  "seccion": "politica",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "Este es el país de Latinoamérica que no celebra la Navidad: ¿Cuál es la razón?",
+  "enlace": "https://caracol.com.co/2026/12/05/este-es-el-pais-de-latinoamerica-que-no-celebra-la-navidad-cual-es-la-razon/",
+  "fecha": "2026-12-05T14:46:58-05:00",
+  "palabras": "",
+  "lead": "Conozca las razones por las que solo un país en Latinoamérica no celebra navidad. Le contamos.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "Consejo de Estado admite demanda que busca ‘muerte política’ del senador Enrique Gómez",
+  "enlace": "https://caracol.com.co/2026/12/05/consejo-de-estado-admite-demanda-que-busca-la-muerte-politica-del-senador-enrique-gomez/",
+  "fecha": "2026-12-05T14:38:46-05:00",
+  "palabras": "",
+  "lead": "La acción judicial es impulsada por el senador Ariel Ávila y en ella solicitó que se decrete la pérdida de investidura del congresista de gobierno",
+  "seccion": "politica",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "Director ejecutivo de Nvidia, Jensen Huang, comparecerá nuevamente ante el Congreso de EEUU",
+  "enlace": "https://caracol.com.co/2026/12/05/director-ejecutivo-de-nvidia-jensen-huang-comparecera-nuevamente-ante-el-congreso-de-eeuu/",
+  "fecha": "2026-12-05T14:29:30-05:00",
+  "palabras": "",
+  "lead": "El próximo 10 de diciembre Jensen Huang se presentará una vez más ante el Congreso en un encuentro que será a puerta cerrada.",
+  "seccion": "politica",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "Presidente de Fenalco desde Quindío resalta Ley de Rescate Fiscal frente a plataformas Temu y Shein",
+  "enlace": "https://caracol.com.co/2026/12/05/presidente-de-fenalco-desde-quindio-resalta-ley-de-rescate-fiscal-frente-a-plataformas-temu-y-shein/",
+  "fecha": "2026-12-05T14:16:19-05:00",
+  "palabras": "",
+  "lead": "Jaime Alberto Cabal dijo que en lo aprobado, es quitar la exención del IVA a estas plataformas",
+  "seccion": "politica",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "La FM",
+  "titulo": "Inglaterra aseguró su boleto al Mundial femenino 2027",
+  "enlace": "https://www.lafm.com.co/deportes/inglaterra-clasificada-mundial-femenino-419378",
+  "fecha": "2026-12-05T15:37:00-05:00",
+  "palabras": "Deportes,Fútbol femenino,Copa del Mundo,Inglaterra,Repechaje,Selección de Brasil,cuartos de final,Semifinales,Octavos de final,FIFA",
+  "lead": "La cita orbital se jugará en Brasil del 24 de junio al 25 de julio del próximo año.",
+  "seccion": "deportes",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "La FM",
+  "titulo": "Alza del diésel no fue propuesta del Gobierno: MinTransporte",
+  "enlace": "https://www.lafm.com.co/politica/ministra-transporte-alza-diesel-propuesta-gobierno-ley-rescate-419377",
+  "fecha": "2026-12-05T15:36:00-05:00",
+  "palabras": "Política,Ministerio de Transporte,Reforma tributaria,Proyecto de ley,Transportadores,Transporte de carga pesada,Transporte de pasajeros,Medidas económicas,medidas fiscales,Recaudo fiscal,Impuestos,Ministerio de Hacienda y Crédito Público",
+  "lead": "La ministra Elsa Noguera recibirá el miércoles a los gremios de transportadores para escuchar sus inquietudes frente al cambio tributario del ACPM.",
+  "seccion": "politica",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "La FM",
+  "titulo": "Ley de Rescate Fiscal: cambios para comprar en Temu y Shein",
+  "enlace": "https://www.lafm.com.co/economia/ley-rescate-fiscal-debe-saber-compra-temu-shein-otras-plataformas-419369",
+  "fecha": "2026-12-05T15:33:00-05:00",
+  "palabras": "Economía,Reforma tributaria,Impuestos,Proyecto de ley,Importaciones,Régimen aduanero,Comercio exterior,Cámara Baja,comercio electrónico,E-commerce",
+  "lead": "El valor no es definitivo ya que debe calcularse de acuerdo al valor de la compra total.",
+  "seccion": "politica",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "La FM",
+  "titulo": "¿Va a renovar su arriendo en 2027? Estas reglas debe conocer",
+  "enlace": "https://www.lafm.com.co/sociedad/arriendo-colombia-tres-reglas-renovar-contrato-2027-419372",
+  "fecha": "2026-12-05T15:17:00-05:00",
+  "palabras": "Sociedad,arriendos en Colombia,arriendo,índice de precios al consumidor,Avalúo catastral,arrendatarios",
+  "lead": "El incremento del canon de vivienda urbana tiene reglas claras que conviene revisar antes de firmar cualquier renovación.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "La FM",
+  "titulo": "Corte Suprema aclara si la pensión de invalidez por enfermedades mentales derivadas del trabajo se activa",
+  "enlace": "https://www.lafm.com.co/sociedad/corte-suprema-aclara-si-la-pension-de-invalidez-se-activa-por-enfermedades-mentales-419375",
+  "fecha": "2026-12-05T15:14:00-05:00",
+  "palabras": "Sociedad,Riesgos laborales,salud mental,trastorno psicológico,Ansiedad,Depresión,discapacidad auditiva,Incapacidades médicas,incapacidad médica,Incapacidades laborales,Discapacidad",
+  "lead": "La entidad dejó en claro que las enfermedades derivadas por una labor sí pueden ser motivo de pensión.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "La FM",
+  "titulo": "Incendio forestal Mondoñedo mantiene alerta en Bogotá hoy",
+  "enlace": "https://www.lafm.com.co/actualidad/incendio-en-mondonedo-hoy-genera-capa-de-humo-en-occidente-de-bogota-confirman-bomberos-419373",
+  "fecha": "2026-12-05T15:02:00-05:00",
+  "palabras": "Actualidad,Fenómeno de El Niño,Incendios forestales en Colombia,incendios forestales,Cuerpo de Bomberos,Gobernación de Cundinamarca,Cundinamarca,Alerta,Sistema de Alertas Tempranas,Vigilancia,Mosquera",
+  "lead": "El capitán de Bomberos de Cundinamarca, Álvaro Farfán, confirmó a La FM que las llamas se registran en límites de Mosquera con la localidad de Bosa. Organi...",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "La FM",
+  "titulo": "Director del DAPRE, Carlos Ríos, explica contrato con RTVC",
+  "enlace": "https://www.lafm.com.co/politica/cumple-deber-constitucional-director-dapre-carlos-rios-contrato-rtvc-419366",
+  "fecha": "2026-12-05T14:50:00-05:00",
+  "palabras": "Política,Plan de austeridad,contratos,recursos públicos,administración de recursos,Medidas económicas,medidas fiscales,Ministerio de Hacienda y Crédito Público,publicidad,Documentos,Rendición de cuentas",
+  "lead": "Presidencia defendió como un deber constitucional el contrato y lo acompañó con un balance de ahorro en el manejo de los recursos públicos.",
+  "seccion": "politica",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "La FM",
+  "titulo": "Bogotá anuncia espectáculos navideños GRATIS: fechas, lugares y horarios",
+  "enlace": "https://www.lafm.com.co/sociedad/bogota-planes-gratis-11-al-23-de-diciembre-programa-oficial-419370",
+  "fecha": "2026-12-05T14:27:00-05:00",
+  "palabras": "Sociedad,Navidad,Diciembre,Alcaldía de Bogotá,Bogotá,Plaza de Bolívar,Teatro",
+  "lead": "La Alcaldía Mayor de Bogotá, a través de la Secretaría de Cultura, Recreación y Deporte (SDCRD), tiene más de 800 actividades gratuitas entre el 7 y el 23 ...",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "La FM",
+  "titulo": "Ellos eran los futbolistas que murieron en un accidente en Perú",
+  "enlace": "https://www.lafm.com.co/internacional/futbolistas-murieron-accidente-peru-quienes-eran-419368",
+  "fecha": "2026-12-05T14:03:00-05:00",
+  "palabras": "Internacional,Accidente,Perú,Siniestro vial,Muertos,Heridos,seguridad vial,Ligas deportivas",
+  "lead": "Uno de los jugadores sobrevivió, pero se encuentra hospitalizado debido a la gravedad de sus heridas.",
   "seccion": "internacional",
   "nueva": true,
   "tambien": []
