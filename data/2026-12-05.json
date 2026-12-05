@@ -95,7 +95,7 @@
   "palabras": "Lotería de Medellín, Resultado de loterías de hoy, Loterías de hoy",
   "lead": "Consulte aquí el resultado del último sorteo de la Lotería de Medellín, jugado el viernes 4 de diciembre de 2026. Conozca el número ganador del premio mayor, la serie y los secos.",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -106,7 +106,7 @@
   "palabras": "Lotería de Santander, Loterías de hoy, Resultado de loterías de hoy",
   "lead": "El 7629 de la serie 260 ganó los $6.500 millones del premio mayor de la Lotería de Santander. El billete se vendió en el canal electrónico Lottired.",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -117,7 +117,7 @@
   "palabras": "Lotería de Risaralda, Loterías de hoy, Resultado de loterías de hoy",
   "lead": "Consulte los resultados completos y el premio mayor del sorteo 2978 de la Lotería de Risaralda.",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -128,7 +128,7 @@
   "palabras": "MiLoto, Resultado MiLoto, Loterías de hoy",
   "lead": "Nadie acertó los cinco números del sorteo 653 de MiLoto y el premio mayor sube a $160 millones. Más de 13.000 apostadores ganaron premios menores.",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -139,7 +139,7 @@
   "palabras": "semáforos, Inteligencia Artificial, Seguridad vial, Tecnología",
   "lead": "Estas nuevas señalizaciones con inteligencia artificial utilizan una tecnología presente en los carros autónomos que busca mejorar la movilidad y prevenir accidentes de tránsito.",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -150,7 +150,7 @@
   "palabras": "Pakistán",
   "lead": "Las autoridades dijeron que el operativo continúa para rescatar con vida a unos 24 rehenes que siguen en una parte del campamento junto a los asaltantes atrincherados.",
   "seccion": "internacional",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -161,7 +161,7 @@
   "palabras": "EPM, Aire y Afinia , Federico Gutiérrez",
   "lead": "Ya hay demandas a empresas públicas y privadas por millonarias deudas en facturas de energía.",
   "seccion": "politica",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -172,7 +172,7 @@
   "palabras": "Barranquilla, Aire y Afinia , Ministerio de Minas y Energía, ISA",
   "lead": "El juzgado explicó que las obligaciones que dieron origen al embargo se dieron entre julio y diciembre de 2025, cuando la empresa ya estaba intervenida. Liga de usuarios se mostró preocupada por las consecuencias.",
   "seccion": "politica",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -183,7 +183,7 @@
   "palabras": "Valle de Aburrá, Fiscalía General de la Nación, Estafas",
   "lead": "Los denunciantes reclaman celeridad a las autoridades judiciales para establecer qué ocurrió y ubicar a quienes estaban al frente de la entidad y que habría desaparecido hace un mes.",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -194,7 +194,7 @@
   "palabras": "",
   "lead": "Desde este 7 de diciembre, Bogotá arranca su época navideña con varios alumbrados y actividades gratuitas en diferentes zonas.",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -205,7 +205,7 @@
   "palabras": "Gobernación de Antioquia, Policía de Tránsito",
   "lead": "Autoridades advierten pasos restringidos por obras y recomiendan tomar rutas alternas en algunas carreteras con cierre total.",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -216,7 +216,7 @@
   "palabras": "Barranquilla, Policía Nacional, Ejército Nacional, Atlántico",
   "lead": "Junto a la Policía, el Ejército y la Alcaldía comenzaron los patrullajes en las cinco localidades de la capital del Atlántico y los municipios que conforman el área metropolitana.",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -227,7 +227,7 @@
   "palabras": "Podcast, Programas completos",
   "lead": "En Noticias de la Mañana del sábado, 5 de diciembre de 2026. Conozca los hechos que son noticia en Colombia y el mundo con el servicio informativo de Blu Radio.",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -238,7 +238,7 @@
   "palabras": "Mocoa, Pasto, Accidente de tránsito",
   "lead": "De acuerdo con la información preliminar, en el vehículo viajaban aproximadamente 25 pasajeros.",
   "seccion": "alto",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -249,7 +249,7 @@
   "palabras": "Bucaramanga, Migración, Migración Colombia, Migración Venezolana, Santander, Venezuela, Blu Radio, Noticias de hoy, Santander",
   "lead": "Uno de ellos ya había sido expulsado anteriormente por Migración Colombia, pero habría reingresado ilegalmente al país.",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -260,7 +260,7 @@
   "palabras": "Noticias de hoy, Santander, Blu Radio, Policía Nacional, Minería Ilegal",
   "lead": "3,1 kilómetros de redes ilegales fueron detectadas en esta operación conjunta",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -271,7 +271,7 @@
   "palabras": "Antioquia, Racionamiento de agua, Carmen de Viboral",
   "lead": "Las autoridades atienden la situación con 14 carrotanques dispuestos en diferentes zonas del municipio.",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -282,7 +282,7 @@
   "palabras": "Antioquia, Gobernación de Antioquia, Yarumal, Desplazamiento forzado, Ejército Nacional",
   "lead": "El gobernador Andrés Julián Rendón reiteró un monto de hasta 700 millones de pesos por los responsables de esta situación.",
   "seccion": "politica",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -293,7 +293,7 @@
   "palabras": "Noticias de hoy, Presidencia de la República, Soledad, Procuraduría General de la Nación, Atlántico",
   "lead": "La solicitud incluye realizar una auditoría externa para aclarar inconsistencias y dudas que se estarían presentando. El valor de licitación supera el billón de pesos y va hasta por 30 años.",
   "seccion": "politica",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -304,7 +304,7 @@
   "palabras": "Valle de Aburrá, Medellín, Transporte público",
   "lead": "Gremio expresa preocupación porque el fenómeno reduce la demanda y renovación de la flota costaría en los modelos más antiguos al menos un billón de pesos.",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -315,7 +315,7 @@
   "palabras": "Antioquia, Clan del Golfo, Ejército Nacional",
   "lead": "Son señalados de extorsiones y amenazas contra comerciantes y campesinos del Oriente antioqueño.",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -326,7 +326,7 @@
   "palabras": "Estilo de vida, Espiritualidad",
   "lead": "Clara Inés Ortiz explicó en qué consiste esta creencia espiritual y cómo interpreta las experiencias, los vínculos familiares y el propósito de cada persona.",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -337,7 +337,7 @@
   "palabras": "Manchester United",
   "lead": "Cerca de 80 aficionados protestaron contra jugadores, cuerpo técnico y directivos del club, que apenas suma una victoria en 13 jornadas de Premier League y está en zona de descenso.",
   "seccion": "deportes",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -348,7 +348,7 @@
   "palabras": "Donald Trump, Casa Blanca",
   "lead": "Waltz comenzó el segundo mandato de Donald Trump como asesor de seguridad nacional, cargo que posteriormente asumió el secretario de Estado, Marco Rubio.",
   "seccion": "internacional",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -359,7 +359,7 @@
   "palabras": "Cúcuta, Villavicencio, Abelardo De La Espriella",
   "lead": "Los recursos para ayudar a reconstruir los hogares afectados tras los atentados terroristas en Villavicencio y Cúcuta, ya fueron girados por el Ministerio de Hacienda al fondo paz.",
   "seccion": "politica",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -370,7 +370,7 @@
   "palabras": "Sismo hoy, Temblor hoy, Ecuador",
   "lead": "El temblor se produjo un día después de otro sismo en la región amazónica de Ecuador. No se reportan víctimas ni daños.",
   "seccion": "internacional",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -381,7 +381,7 @@
   "palabras": "Dorado Mañana, Resultados del chance, Chances y Loterías",
   "lead": "Consulte el resultado del último sorteo de Dorado Mañana de este sábado 5 de diciembre de 2026. Aquí podrá conocer el número ganador, las últimas cifras, la quinta balota y el plan de premios de este popular juego de chance en Colombia.",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -392,7 +392,7 @@
   "palabras": "Abelardo De La Espriella, Ana Lucía Pineda, Matador",
   "lead": "El juez determinó que seis publicaciones incluían expresiones degradantes sobre el cuerpo y la apariencia física de Ana Lucía Pineda, que reproducían estereotipos de género y excedían límites de libertad de expresión.",
   "seccion": "politica",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -403,7 +403,7 @@
   "palabras": "Chontico Día, Resultados del chance, Chances y Loterías",
   "lead": "El chance Chontico Día juega todos los días a las 1 p. m.. Revise aquí el número ganador hoy sábado 5 de diciembre de 2026.",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -414,7 +414,7 @@
   "palabras": "Paisita día, Resultados del chance, Chances y Loterías",
   "lead": "Consulte aquí el resultado del sorteo de este sábado 5 de diciembre de 2026 y conozca las cifras ganadoras de la jornada.",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -425,7 +425,7 @@
   "palabras": "Podcast, Programas completos",
   "lead": "En Blu Jeans del sábado, 5 de diciembre de 2026, encuentre información, noticias, música, entretenimiento y mucho más.",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -436,7 +436,7 @@
   "palabras": "Policía Nacional, Dian",
   "lead": "Tras recuperarlos, la Policía dejó 14 vehículos a disposición de las respectivas fiscalías y uno de la Dian por un caso de contrabando. Los demás entrarán en trámites correspondientes para ser devueltos.",
   "seccion": "politica",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -447,7 +447,7 @@
   "palabras": "Secretaría de Educación, Tiroteo, Robos",
   "lead": "El profesor Cubillos recibió un disparo cuando salía del centro comercial Diverplaza, en Engativá, luego de retirar dinero.",
   "seccion": "alto",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -458,7 +458,7 @@
   "palabras": "Podcast, Programas completos",
   "lead": "Haga de su casa un hogar en Casa Blu este sábado, 5 de diciembre de 2026.",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -469,7 +469,7 @@
   "palabras": "Noticias de hoy, Santa Marta, Barranquilla, Policía Nacional, Fiscalía General de la Nación",
   "lead": "Sus familiares confirmaron que le están practicando varios exámenes médicos para verificar su estado de salud, después de pasar 39 días desaparecido.",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -480,7 +480,7 @@
   "palabras": "Mascotas, Diciembre, Juegos Pirotécnicos, Viral",
   "lead": "Carolina López Giraldo explicó cómo preparar a perros y gatos para el ruido de la pólvora y advirtió sobre los riesgos de automedicarlos durante las fiestas.",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -491,7 +491,7 @@
   "palabras": "Quemados con pólvora, Ministerio de Salud",
   "lead": "Las lesiones por pólvora en niños y niñas aumentaron en un 58.8 % en el país, a comparación del año pasado, de acuerdo con el Ministerio de Salud.",
   "seccion": "politica",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -502,7 +502,7 @@
   "palabras": "Clan del Golfo, Ejército Nacional, Abelardo De La Espriella",
   "lead": "El operativo adelantado por el Ejército Nacional también permitió la incautación de armas, material de intendencia y drogas.",
   "seccion": "politica",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -513,7 +513,7 @@
   "palabras": "Nariño, Accidente de tránsito, Mocoa",
   "lead": "Un accidente en uno de los corredores viales más peligrosos del sur del país dejó varias familias de luto. Las autoridades investigan las causas del siniestro.",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -524,7 +524,7 @@
   "palabras": "Cali, Terremoto hoy",
   "lead": "Desde el próximo miércoles 9 de diciembre, los damnificados podrán reclamar el pago del apoyo económico en más de 80 puntos de Gane-SuperGIROS, incluido un punto de atención masiva en Cosmocentro.",
   "seccion": "alto",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -535,7 +535,7 @@
   "palabras": "China, Accidente de tránsito",
   "lead": "Un equipo de rescate formado por policías, bomberos y personal sanitario acudió al lugar, donde encontró inicialmente 22 muertos.",
   "seccion": "internacional",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -546,7 +546,7 @@
   "palabras": "Podcast, Programas completos",
   "lead": "La pasión por el mundo de los vehículos en Autos y Motos del 5 de diciembre de 2026.",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -557,7 +557,7 @@
   "palabras": "ELN, Extorsión, Popayán",
   "lead": "En el operativo también fue rescatado un hombre que permanecía secuestrado en Cauca y por cuya liberación exigían $3.500 millones.",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -568,7 +568,7 @@
   "palabras": "Fomag, Cali, Palmira",
   "lead": "El secretario de Salud, Germán Escobar, pidió al Fomag, al Gobierno nacional y a CHRISTUS llegar a un acuerdo para superar las dificultades de pago y restablecer la atención a los docentes.",
   "seccion": "politica",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -579,7 +579,7 @@
   "palabras": "",
   "lead": "El magistrado Óscar Parra habló en Caracol Radio sobre la imputación clave que fue anunciada en las últimas horas",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -590,7 +590,7 @@
   "palabras": "",
   "lead": "Sinedian pidió excluir a la entidad de varios artículos de la Ley de Rescate Económico. Advierte que los cambios podrían afectar la capacidad de la Dian para recaudar impuestos y controlar la evasión.",
   "seccion": "politica",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -601,7 +601,7 @@
   "palabras": "",
   "lead": "Arsenal se mantiene en la primera posición del campeonato de Inglaterra.",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -612,7 +612,7 @@
   "palabras": "",
   "lead": "El Plan Centinela contempla registros y verificación de antecedentes en Gambote, Calamar y El Carmen de Bolívar",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -623,7 +623,7 @@
   "palabras": "",
   "lead": "El profesor Cubillos recibió impactos de bala en medio de un robo en Bogotá.",
   "seccion": "alto",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -634,7 +634,7 @@
   "palabras": "",
   "lead": "Bolívarland se realizará del 11 al 13 de diciembre en San Juan Nepomuceno",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -645,7 +645,7 @@
   "palabras": "",
   "lead": "El Blanco Blanco enfrenta al Cardenal en Manizales, en un duelo clave para seguir en carrera por la final.",
   "seccion": "deportes",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -656,7 +656,7 @@
   "palabras": "",
   "lead": "La jornada incluyó la recolección de residuos sólidos y la siembra de plántulas de mangle para contribuir a la recuperación ambiental del sector",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -667,7 +667,7 @@
   "palabras": "",
   "lead": "Machado se estaba trasladando a la basílica de la Virgen de Coromoto, a unos 400 kilómetros de Caracas.",
   "seccion": "internacional",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -678,7 +678,7 @@
   "palabras": "",
   "lead": "Con pancartas y carteles los profesores aprovecharon la audiencia pública bicameral en Quimbaya, para reclamar y exigir soluciones",
   "seccion": "alto",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -689,7 +689,7 @@
   "palabras": "",
   "lead": "El fenómeno podría extenderse hasta febrero de 2027, con temperaturas de hasta 5 °C por encima de lo habitual",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -700,7 +700,7 @@
   "palabras": "",
   "lead": "¿Ya reclamó su último giro de Renta Joven? Conozca cómo puede ver si aún tiene pendientes por retirar.",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -711,7 +711,7 @@
   "palabras": "",
   "lead": "El Teatro Adolfo Mejía reunió a alumnos de 56 colegios oficiales, niños de las aulas hospitalarias y jóvenes con talentos excepcionales",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -722,7 +722,7 @@
   "palabras": "",
   "lead": "El desembolso será de $1.050.000. En el norte del Valle del Cauca fueron entregados 3.000 kits de ayudas humanitarias",
   "seccion": "alto",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -733,7 +733,7 @@
   "palabras": "",
   "lead": "El proyecto para La Boquilla contempla una inversión superior a los $30.200 millones",
   "seccion": "politica",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -744,7 +744,7 @@
   "palabras": "",
   "lead": "Cartagena reportó avances en inclusión y atención a personas con discapacidad",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -755,7 +755,7 @@
   "palabras": "",
   "lead": "La empresa informó que un grupo de personas impidió la entrada y salida de buses durante varios minutos y posteriormente obstaculizó la circulación de vehículos en la estación Madre Bernarda",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -766,7 +766,7 @@
   "palabras": "",
   "lead": "Cuatro personas permanecen en estado crítico y entre los pacientes atendidos habría cerca de siete menores de edad. Bomberos confirmó tres personas fallecidas.",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -777,7 +777,7 @@
   "palabras": "",
   "lead": "El atacante colombiano completó 19 anotaciones con su club en la presente temporada.",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -788,7 +788,7 @@
   "palabras": "",
   "lead": "El director del Dapre, Carlos Ríos, defendió las medidas de austeridad de la entidad y explicó cómo se manejarán esos recursos.",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -799,7 +799,7 @@
   "palabras": "",
   "lead": "La medida afecta a cuatro sedes de Cali y Palmira. El secretario de Salud pidió al Gobierno Nacional y al prestador llegar a un acuerdo",
   "seccion": "politica",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -810,7 +810,7 @@
   "palabras": "",
   "lead": "Liang Jie Cai fue atacado por dos menores de edad cuando regresaba a casa después de trabajar. La Fiscalía solicita que sean juzgados como adultos.",
   "seccion": "alto",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -821,7 +821,7 @@
   "palabras": "",
   "lead": "A casi cuatro meses del secuestro del mayor Fredy Alexis Russi, oriundo de Pauna, y de la patrullera Érika Tatiana Monroy, sus familias denuncian la falta de acompañamiento de las autoridades departamentales, reclaman garantías para establecer contacto humanitario y piden al Gobierno Nacional que escuche su angustia. “No tenemos una prueba de vida reciente, queremos saber que están bien”, suplicaron.",
   "seccion": "politica",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -832,7 +832,7 @@
   "palabras": "",
   "lead": "El mandatario aseguró que para estos casos se hará uso del Fondo Paz, que se encargará de llevar las inversiones a las regiones.",
   "seccion": "politica",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -843,7 +843,7 @@
   "palabras": "",
   "lead": "El despliegue operaciones será para reforzar la seguridad en diferentes sectores de la ciudad.",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -854,7 +854,7 @@
   "palabras": "",
   "lead": "Waltz, ex congresista por Florida y oficial de las fuerzas especiales del Ejército, se incorporó al gobierno del magnate republicano como asesor de seguridad nacional en enero de 2025.",
   "seccion": "internacional",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -865,7 +865,7 @@
   "palabras": "",
   "lead": "El Atanasio Girardot recibirá un duelo clave por el liderato del Grupo A, en la quinta fecha de la Liga Colombiana.",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -876,7 +876,7 @@
   "palabras": "",
   "lead": "El intendente Ángel Flórez fue atacado mientras atendía su establecimiento comercial. Uno de los ciudadanos lesionados permanece en cuidados intensivos bajo pronóstico reservado.",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -887,7 +887,7 @@
   "palabras": "",
   "lead": "El gremio de los concesionarios de carros le envió una carta al Congreso pidiendo no aprobar el alza del IVA de los vehículos híbridos y eléctricos del 5 % al 19 %, que fue aprobado en la ley de rescate económico. Hicieron sus propuestas.",
   "seccion": "politica",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -898,7 +898,7 @@
   "palabras": "",
   "lead": "Bogotá contará con una programación de actividades, entre danza, teatro y música; conozca todos los detalles aquí.",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -909,7 +909,7 @@
   "palabras": "",
   "lead": "Los Red Devils se encuentran en zona de descenso, suman uno solo triunfo en 13 partidos disputados.",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -920,7 +920,7 @@
   "palabras": "",
   "lead": "Fabio Arias, miembro del comité de la Central Unitaria de Trabajadores (CUT), aseguró que con esta ley de rescate económico “pagan la clase media y los trabajadores”.",
   "seccion": "alto",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -931,7 +931,7 @@
   "palabras": "",
   "lead": "Los operativos de tránsito se extenderán a 19 municipios durante el puente de Velitas. También reforzarán la vigilancia en corredores viales",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -942,7 +942,7 @@
   "palabras": "",
   "lead": "La cantante paisa inició su gira ‘Viajando por el Mundo Tropitour’ en Colombia con un espectáculo de más de tres horas, sorpresas musicales y un estadio lleno.",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -953,7 +953,7 @@
   "palabras": "",
   "lead": "En el evento participaron varios dirigentes políticos del departamento y también estuvo Miller Soto, vocero del Gobierno Nacional",
   "seccion": "politica",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -964,7 +964,7 @@
   "palabras": "",
   "lead": "El aumento del salario mínimo para el 2026 en Colombia fue uno de los más altos de la historia. Conozca los plazos para definir el incremento para 2027.",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -975,7 +975,7 @@
   "palabras": "",
   "lead": "Un bus de Transipiales, que cubría la ruta Pasto-La Hormiga, se accidentó en el sector del Trampolín de la Muerte. Varios pasajeros resultaron heridos.",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -986,7 +986,7 @@
   "palabras": "",
   "lead": "La disminución de los caudales por la falta de lluvias llevó a fortalecer la distribución de agua en sectores urbanos y rurales, donde también instalan tanques de almacenamiento.",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -997,7 +997,7 @@
   "palabras": "",
   "lead": "Según la Policía, los 19 extranjeros acumulaban 193 registros por comportamientos contrarios a la convivencia y nueve tenían anotaciones por hurto.",
   "seccion": "internacional",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -1008,7 +1008,7 @@
   "palabras": "",
   "lead": "Será la primera ejecución de este tipo en las Fuerzas Armadas estadounidenses en más de seis décadas.",
   "seccion": "internacional",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -1019,7 +1019,7 @@
   "palabras": "",
   "lead": "Dos nuevos casos fueron reportados en Yarumal y Yondó. La cifra representa una disminución del 66,7 % frente al mismo periodo de 2025, cuando se contabilizaban 33 personas lesionadas.",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -1030,7 +1030,7 @@
   "palabras": "",
   "lead": "Viviendas y motocicletas que eran utilizadas para delinquir en el Quindío",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -1041,7 +1041,7 @@
   "palabras": "",
   "lead": "El presidente de Ucrania Volodimir Zelenski hizo un llamado a sus aliados en occidente para garantizar la seguridad de los ciudadanos.",
   "seccion": "internacional",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -1052,7 +1052,7 @@
   "palabras": "",
   "lead": "El artículo 20 eliminaría el descuento del 50% que aplica para algunos vehículos, entre ellos los taxis.",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -1063,7 +1063,7 @@
   "palabras": "",
   "lead": "El proyecto sería adjudicado por 30 años.",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -1074,7 +1074,7 @@
   "palabras": "",
   "lead": "El entrenador lamentó la derrota ante Envigado, pero destacó la propuesta ofensiva y aseguró que buscarán revertir la serie en el Jaime Morón.",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -1085,7 +1085,7 @@
   "palabras": "",
   "lead": "El defensor Augusto Ocampo resaltó que la orden del juez de Barranquilla ordenó eliminar seis publicaciones pero reafirmó otras 31",
   "seccion": "politica",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -1096,7 +1096,7 @@
   "palabras": "",
   "lead": "Los operativos se extenderán a las carreteras de acceso a Palmaseca y se mantendrán tras finalizar el partido",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -1107,7 +1107,7 @@
   "palabras": "",
   "lead": "El excandidato a la Alcaldía ingresó a una clínica de la ciudad durante la noche del viernes. Según información preliminar, manifestó que había sido secuestrado y abandonado en el sector de Gaira.",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -1118,7 +1118,7 @@
   "palabras": "",
   "lead": "Los cierres se mantendrán durante nueve horas en los alrededores del estadio Américo Montanini.",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -1129,7 +1129,7 @@
   "palabras": "",
   "lead": "Malestar entre congresistas, autoridades y damnificados del terremoto en el municipio más afectado del Quindío",
   "seccion": "politica",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -1140,7 +1140,7 @@
   "palabras": "",
   "lead": "En pleno sepelio se habría registrado una confrontación armada. Un día antes se habría presentado otro enfrentamiento en el mismo cementerio.",
   "seccion": "alto",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -1151,7 +1151,7 @@
   "palabras": "",
   "lead": "En los municipios del departamento ya se registran tres casos de quemados con pólvora.",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -1162,7 +1162,7 @@
   "palabras": "",
   "lead": "Los primeros encendidos preliminares ya despiertan expectativa entre turistas y residentes",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -1173,7 +1173,7 @@
   "palabras": "",
   "lead": "Misión diplomática también analizará la situación",
   "seccion": "politica",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -1184,7 +1184,7 @@
   "palabras": "",
   "lead": "Nicole Sánchez, Lianeth Rada, Carolina Pulido y Mafe Piñeres presentaron seis libros en la edición número 40 de uno de los encuentros editoriales más importantes del mundo hispanohablante",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -1195,7 +1195,7 @@
   "palabras": "",
   "lead": "La empresa participó en Impacto M 2026",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -1206,7 +1206,7 @@
   "palabras": "",
   "lead": "La desocupación llegó al 13,8 % entre agosto y octubre de 2026, mientras que las actividades relacionadas con el turismo perdieron cerca de 15.000 puestos de trabajo",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -1217,7 +1217,7 @@
   "palabras": "",
   "lead": "La Alcaldía entregó maquinaria, herramientas e insumos para impulsar emprendimientos de panadería y fabricación de traperos en diferentes sectores del Distrito",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -1228,7 +1228,7 @@
   "palabras": "",
   "lead": "Mas de mil hombres estarán en los tramos viales",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -1239,7 +1239,7 @@
   "palabras": "",
   "lead": "El exministro de Ambiente Ricardo Lozano explicó qué tan intenso es el fenómeno de El Niño y qué medidas se deben adoptar para enfrentar las altas temperaturas y la disminución de las lluvias durante los próximos meses.",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -1250,7 +1250,7 @@
   "palabras": "",
   "lead": "Propietario mostro permiso expedido en Soledad, Atlántico",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -1261,7 +1261,7 @@
   "palabras": "",
   "lead": "El juez determinó que varias de sus críticas por la gestión de los recursos recaudados por Pineda en su fundación afectaron su buen nombre y la agredieron como mujer",
   "seccion": "politica",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -1272,7 +1272,7 @@
   "palabras": "",
   "lead": "Aumentan las acciones de sicarios en la ciudad",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -1283,7 +1283,7 @@
   "palabras": "",
   "lead": "El mandatario de Risaralda rechazó la acción contra la subestación y aseguró que avanzará en medidas de respuesta y en el fortalecimiento de la presencia de la Fuerza Pública.",
   "seccion": "alto",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -1294,7 +1294,7 @@
   "palabras": "",
   "lead": "Irán aseguró que el avión F-16 fue derribado por su propio fuego amigo.",
   "seccion": "internacional",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -1305,7 +1305,7 @@
   "palabras": "",
   "lead": "La marihuana había sido despachada desde la ciudad de Cali con destino a la capital del Tolima.",
   "seccion": "tolima",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -1316,7 +1316,7 @@
   "palabras": "",
   "lead": "La capital boyacense inauguró cerca de 800.000 luces LED y 89 postes inteligentes que permanecerán instalados durante todo el año. El alcalde Rafael Acevedo destacó que la infraestructura podrá utilizarse en diferentes celebraciones de la ciudad.",
   "seccion": "politica",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -1327,7 +1327,7 @@
   "palabras": "",
   "lead": "Diversas organizaciones piden a los violentos por el respeto al DIH",
   "seccion": "alto",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -1338,7 +1338,7 @@
   "palabras": "",
   "lead": "El gremio señaló que “no se puede resolver un déficit fiscal profundizando una crisis energética”. Esto lo dijo en referencia al incremento en el impuesto de renta a las grandes empresas que fue aprobado en el primer debate en el Congreso.",
   "seccion": "politica",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -1349,7 +1349,7 @@
   "palabras": "",
   "lead": "Juan Manuel López destacó la respuesta emocional de sus jugadores, pero advirtió que la serie ante Real Cartagena sigue abierta.",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -1360,7 +1360,7 @@
   "palabras": "",
   "lead": "Los hechos ocurrieron en la provincia de Baluchistán, una región rica en recursos naturales pero también, la más pobre del país",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -1371,7 +1371,7 @@
   "palabras": "",
   "lead": "Jairo Neira aseguró que el departamento ha gestionado recursos equivalentes a casi cinco veces el monto del crédito que podría solicitar la administración de Carlos Amaya. También reconoció que vivienda, salud y transporte concentran importantes metas físicas pendientes por cumplir.",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -1382,7 +1382,7 @@
   "palabras": "",
   "lead": "El exjugador del América recordó sus buenas cifras cuando dirigió a Llaneros y lamentó no haber recibido más oportunidades.",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -1393,7 +1393,7 @@
   "palabras": "",
   "lead": "Según la secretaria de Salud de Ibagué, Yennifer Guzmán, cierre se mantendrá hasta que los establecimientos subsanen las irregularidades detectadas y cumplan con la normatividad sanitaria vigente.",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -1404,7 +1404,7 @@
   "palabras": "",
   "lead": "La ONG afirmó que renunciar a gravar las grandes fortunas es una decisión política y no la respuesta económica que nuestro país necesita. Eliminar el impuesto al patrimonio fue aprobado en el primer debate de la ley de rescate económico.",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -1415,7 +1415,7 @@
   "palabras": "",
   "lead": "‘Los sureños’ operaban en varios sectores de la ciudad en los que bajo la modalidad de halado hurtaban las motos para proceder a extorsionar a los dueños.",
   "seccion": "tolima",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -1426,7 +1426,7 @@
   "palabras": "",
   "lead": "El gerente de comercialización de la Empresa de Energía de Boyacá, Miguel Ángel Castellanos, advirtió que existe riesgo de racionamiento eléctrico si no disminuye el consumo y persiste la baja disponibilidad de agua en los embalses. También pidió moderar los alumbrados navideños.",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -1437,7 +1437,7 @@
   "palabras": "",
   "lead": "La Policía al verificar el automotor encontraron 41 cajas de pólvora y elementos pirotécnicos, con un peso aproximado de 800 kilogramos que estaban ocultos entre neveras industriales.",
   "seccion": "tolima",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -1448,7 +1448,7 @@
   "palabras": "Deportes,Manchester United,Old Trafford,Premier League de Inglaterra,Partidos aplazados,intervención,tabla de posiciones,Liga Inglesa",
   "lead": "El encuentro estaba programado inicialmente para las 10:00 de la mañana, hora colombiana, pero el bloqueo del autobús del Manchester United en Carrington o...",
   "seccion": "deportes",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -1459,7 +1459,7 @@
   "palabras": "Sociedad,Sistema de Alertas Tempranas,Fenómeno de El Niño,Fenomeno de la Niña,protocolos,Vigilancia,Cambio climático,Catastrofes climáticas,Incendios forestales en Colombia,incendios forestales,Desastres naturales",
   "lead": "El Caribe alista 125 acciones ante eventuales sequías, incendios y falta de agua, y ocho departamentos expusieron sus necesidades para enfrentar el fenómen...",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -1470,7 +1470,7 @@
   "palabras": "Internacional,Nasa,Agencia Espacial,sonda espacial,Ladrón,Negocio ilegal,Pérdidas millonarias,actividad criminal,investigados,Estados Unidos,Seguridad privada",
   "lead": "EL exfunionario se declaró culpable; la pieza ronda un precio de 40.000 dólares.",
   "seccion": "internacional",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -1481,7 +1481,7 @@
   "palabras": "Sociedad,situación financiera,nueva eps,proceso de reorganización,Ley de insolvencia,alivios financieros,Superintendencia de Salud",
   "lead": "Juan Carlos Giraldo, director de la Asociación Colombiana de Hospitales y Clínicas, advirtió que las medidas adoptadas hasta ahora no han sido suficientes ...",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -1492,7 +1492,7 @@
   "palabras": "Actualidad,Secuestros,ELN,Cauca,Extorsión,Amenazas",
   "lead": "Fue rescatado en Cauca un hombre que llevaba 3 meses secuestrado por presuntos integrantes del ELN, quienes exigían 3.500 millones por su liberación.",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -1503,7 +1503,7 @@
   "palabras": "Política,Santa Marta,Secuestros,Gaira,Fuerza Ciudadana,desaparición de personas,Magdalena",
   "lead": "Jorge Agudelo Apreza, excandidato a la Alcaldía de Santa Marta, reapareció después de 39 días desaparecido e ingresó a urgencias de la Clínica Cehoca.",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -1514,7 +1514,7 @@
   "palabras": "Actualidad,Accidente,Bus,Pasto,Mocoa,vías,Heridos",
   "lead": "Un bus de transipiales cayó a un abismo en el sector Las Lámparas en la vía Pasto-Mocoa. Se reportan 21 heridos y 4 fallecidos.",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -1525,7 +1525,7 @@
   "palabras": "Orden Público,intento de fleteo,Tiroteo,Carlos Fernando Galán,Inseguridad,Asesinado,Víctimas,Vigilancia,Grupos delincuenciales,Delincuentes capturados,actos violentos",
   "lead": "El ciudadano se había opuesto al robo del que fue víctima, por lo que los delincuentes le dispararon.",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -1536,7 +1536,7 @@
   "palabras": "Deportes,Premier League de Inglaterra,Chelsea,Liverpool,tabla de posiciones,Arsenal,Manchester City",
   "lead": "El conjunto londinense aprovechó su condición de local, mostró mayor eficacia en ataque y terminó de inclinar el partido a su favor.",
   "seccion": "deportes",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -1547,7 +1547,7 @@
   "palabras": "Internacional,Covid-19,Coronavirus,enfermedades,Canadá,Estados Unidos,Brasil,OPS,OMS",
   "lead": "Aunque se ha reportado en más de 15 países, la variante aún sigue en estudio para determinar su fortaleza contra las vacunas.",
   "seccion": "internacional",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -1558,7 +1558,7 @@
   "palabras": "Internacional,Venezuela,Edmundo González,María Corina Machado,Oposición,Justicia transicional,Exilio,presos",
   "lead": "En entrevista con La FM Fin de Semana, el exalcalde de Caracas explicó cuáles son los desafíos para lograr un cambio político en Venezuela.",
   "seccion": "internacional",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -1569,7 +1569,7 @@
   "palabras": "Política,Abelardo de la Espriella,Armada Nacional,Cartagena,Ministerio de Defensa,Fuerzas Militares,Operativos militares,Posesión del cargo",
   "lead": "El jefe de Estado ordenó reforzar la presencia de la Armada en las aguas del archipiélago y advirtió que responderá a cualquiera que desafíe la soberanía m...",
   "seccion": "politica",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -1580,7 +1580,7 @@
   "palabras": "Orden Público,Difamación,Fallo judicial,Procesos judiciales,Hostigamiento,violaciones,Rama Judicial",
   "lead": "Varios sectores políticos y sociales rechazaron las publicaciones del caricaturista, quien insultó a la Primera Dama en varias oportunidades.",
   "seccion": "politica",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -1591,7 +1591,7 @@
   "palabras": "Actualidad,Ministerio de Transporte,seguridad vial,Agencia Nacional de infraestructura,Invias,Superintendencia de Transporte,Transporte de carga pesada,Peajes,Cierres viales,vías,Siniestro vial",
   "lead": "La estrategia prevé controles en corredores críticos, vigilancia tecnológica, atención a usuarios y restricciones para camiones durante festivos navideños.",
   "seccion": "politica",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -1602,7 +1602,7 @@
   "palabras": "Sociedad,Gastronomía,Navidad,Eventos deportivos,Celebraciones,Eventos presenciales,horarios",
   "lead": "En entrevista con La FM Fin de Semana, el alcalde de Chía, Leonardo Donoso, entregó detalles de los eventos.",
   "seccion": "politica",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -1613,7 +1613,7 @@
   "palabras": "Política,Actos terroristas,Terrorismo,Terrorismo nacional,atentado,Ataque a uniformados,ataque a fuerza pública,Víctimas,Grupos terroristas,organizaciones terroristas,Grupos Armados Organizados",
   "lead": "Fondo Paz manejará la inversión en la capital del Meta y Fedemunicipios, el sector privado y la Gobernación de Norte de Santander financiarán las viviendas...",
   "seccion": "politica",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -1624,7 +1624,7 @@
   "palabras": "Política,atentado,Ataque a uniformados,ataque explosivo,Terrorismo nacional,Grupos terroristas,ELN,Ataque aéreo,Informe de inteligencia,actos violentos",
   "lead": "Cinco uniformados resultaron lesionados tras el atentado con artefactos explosivos lanzados desde un dron contra la Subestación de Policía de Santa Cecilia...",
   "seccion": "alto",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -1635,7 +1635,7 @@
   "palabras": "Sociedad,becas,Europa,Francia,Alemania,Portugal,tips para estudiar en el exterior,Estudio,Estudio en el exterior,estudio en el extranjero,Estudios de posgrado",
   "lead": "Los beneficiados recibirán estipendios durante dos años, lo que garantiza su asistencia en el programa.",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -1646,7 +1646,7 @@
   "palabras": "Sociedad,Ideam,Fenómeno de El Niño,Calor,Región Caribe,Valledupar,Santa Marta,Diciembre",
   "lead": "Según el IDEAM, las temperaturas máximas para este fin de semana se concentrarán en la región Caribe.",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -1657,7 +1657,7 @@
   "palabras": "Política,Barrancabermeja,universidades,Gobernación de Santander,Departamento de Santander,alcaldes",
   "lead": "Alcalde de Barrancabermeja, Jonathan Vásquez, cursó una maestría en la Universidad Externado, pero no obtuvo el título de magíster.",
   "seccion": "politica",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -1668,7 +1668,7 @@
   "palabras": "Actualidad,Salud,Antioquia,medicamentos",
   "lead": "Hospital San Rafael de Itagüí recibió $2.000 millones de la Gobernación de Antioquia para aliviar su crisis financiera",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -1679,7 +1679,7 @@
   "palabras": "Orden Público,Armada Nacional,Abelardo de la Espriella,Ministerio de Defensa,Laboratorios,cocaína,San Andrés",
   "lead": "Durante el acto protocolario, el jefe de Estado entregó los resultados obtenidos por la Armada Nacional desde el pasado 7 de agosto.",
   "seccion": "politica",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -1690,7 +1690,7 @@
   "palabras": "Orden Público,Inseguridad,Antioquia,Grupos Armados Organizados",
   "lead": "Alcaldes de Anorí y Campamento piden intervención urgente del Gobierno ante crisis de orden público: esto se sabe",
   "seccion": "politica",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -1701,7 +1701,7 @@
   "palabras": "Orden Público,Risaralda,Gobernación de Risaralda,Eje Cafetero,Ataque a la fuerza publica,Ataque a uniformados,Drones,ELN",
   "lead": "La comunidad reportó al menos 12 detonaciones y denunció amenazas contra los bomberos del corregimiento.",
   "seccion": "alto",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -1712,7 +1712,7 @@
   "palabras": "Actualidad,Educación,universidades,Gobernación de Magdalena,Estudio",
   "lead": "La iniciativa es liderada por la Gobernación del Magdalena.",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -1723,7 +1723,7 @@
   "palabras": "Sociedad,Karol G,Estadio El Campín,Concierto,Gira mundial,Bogotá,Eventos presenciales",
   "lead": "La artista abrió sus tres presentaciones a las que asistirán más de 120.000 seguidores, en el marco de su 'Viajando Por el Mundo Tropitour'",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -1734,7 +1734,7 @@
   "palabras": "Actualidad,Fiscalía General de la Nación,Miguel Uribe,Unidad Nacional de Protección,Protección,Investigaciones,Funcionarios públicos,Servidores públicos,funcionarios,investigados",
   "lead": "La Fiscalía anunció medidas para proteger a fiscales del magnicidio de Miguel Uribe Turbay tras intimidaciones; dos con esquemas reforzados y más por evalu...",
   "seccion": "politica",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -1745,7 +1745,7 @@
   "palabras": "Internacional,Cuba,Donald Trump,Marco Rubio,Estados Unidos,Política internacional,Predicciones",
   "lead": "El mandatario advirtió que pronto habrá cambio político. En el Reagan Forum, dijo que Rubio lideraría las gestiones sin calendario.",
   "seccion": "internacional",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -1756,6 +1756,28 @@
   "palabras": "Internacional,NVIDIA,Espía,Inteligencia,Investigaciones,interrogatorio,Inteligencia artificial,Comercio exterior,Relaciones comerciales,Acusaciones,polémica",
   "lead": "La declaración hizo parte de un interrogatorio reservado que se extendió durante casi 12 horas.",
   "seccion": "internacional",
+  "nueva": false,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "“Nos maltrataron”: Dumek Turbay no permitirá el ingreso de directivos ni hinchas de Envigado",
+  "enlace": "https://caracol.com.co/2026/12/05/nos-maltrataron-dumek-turbay-no-permitira-el-ingreso-de-directivos-ni-hinchas-de-envigado/",
+  "fecha": "2026-12-05T13:53:26-05:00",
+  "palabras": "",
+  "lead": "El alcalde rechazó los controles que impidieron el ingreso de aficionados de Real Cartagena en Antioquia",
+  "seccion": "politica",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "Honda, Tolima: turismo, cultura y tradiciones a orillas del río Magdalena",
+  "enlace": "https://caracol.com.co/2026/12/05/honda-tolima-turismo-cultura-y-tradiciones-a-orillas-del-rio-magdalena/",
+  "fecha": "2026-12-05T13:51:27-05:00",
+  "palabras": "",
+  "lead": "En una emisión especial de A Vivir que son dos días, de Caracol Radio, conocimos la oferta turística del municipio, las tradiciones de sus pescadores y cocineras, y las iniciativas que buscan preservar su patrimonio histórico y cultural.",
+  "seccion": "tolima",
   "nueva": true,
   "tambien": []
  }
