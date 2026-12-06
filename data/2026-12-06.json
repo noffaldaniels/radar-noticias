@@ -1690,7 +1690,7 @@
   "palabras": "Maltrato animal, Abuso sexual",
   "lead": "El agresor se llevó al animal a su residencia, lugar de donde fue rescatada horas después por sus cuidadores.",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -1701,6 +1701,116 @@
   "palabras": "Economía,Departamento de Prosperidad Social,Contraloría,Irregularidades en contratos,Irregularidades en manejo de recursos,recursos públicos,Obras inconclusas,Suspensión de contratos,Detrimento patrimonial,Pérdidas económicas,Pérdidas millonarias",
   "lead": "Cuatro acuerdos por $214.294 millones presentan desembolsos pendientes de legalización y bajos niveles de ejecución.",
   "seccion": "politica",
+  "nueva": false,
+  "tambien": []
+ },
+ {
+  "medio": "Blu Radio",
+  "titulo": "¿Va a ver las luces en Navidad? Estos son los planes para disfrutar Bogotá en diciembre",
+  "enlace": "https://www.bluradio.com/turismo/va-a-ver-las-luces-en-navidad-estos-son-los-planes-para-disfrutar-bogota-en-diciembre-so35",
+  "fecha": "2026-12-06T14:07:00-05:00",
+  "palabras": "Navidad, Bogotá, Diciembre",
+  "lead": "La capital tendrá más de 800 actividades culturales, espectáculos, recorridos de hielo y experiencias para toda la familia.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Blu Radio",
+  "titulo": "Sinuano Día, resultado del último sorteo de este domingo 6 de diciembre de 2026: número ganador",
+  "enlace": "https://www.bluradio.com/economia/juegos-de-azar/sinuano-dia-resultado-del-ultimo-sorteo-de-este-domingo-6-de-diciembre-de-2026-numero-ganador-so35",
+  "fecha": "2026-12-06T13:52:28-05:00",
+  "palabras": "Resultados del chance, Chances y Loterías, Sinuano día",
+  "lead": "El chance Sinuano Día realiza sus sorteos diariamente a las 2:30 p. m. Conozca el resultado de la jornada, las modalidades de apuesta y los documentos necesarios para reclamar premios.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Blu Radio",
+  "titulo": "Caribeña Día, resultado del último sorteo de hoy domingo 6 de diciembre de 2026",
+  "enlace": "https://www.bluradio.com/economia/juegos-de-azar/caribena-dia-resultado-del-ultimo-sorteo-de-hoy-domingo-6-de-diciembre-de-2026-so35",
+  "fecha": "2026-12-06T13:52:10-05:00",
+  "palabras": "Resultados del chance, Chances y Loterías, Caribeña día",
+  "lead": "El chance Caribeña Día se juega de lunes a domingo a las 2:30 p. m. Consulte el número ganador de la jornada y conozca las modalidades de apuesta y los requisitos para reclamar premios.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Blu Radio",
+  "titulo": "Doble homicidio en Cartagena; víctimas se movilizaban en un vehículo desde Barranquilla",
+  "enlace": "https://www.bluradio.com/regiones/caribe/doble-homicidio-en-cartagena-victimas-se-movilizaban-en-un-vehiculo-desde-barranquilla-rg10",
+  "fecha": "2026-12-06T14:00:25-05:00",
+  "palabras": "Homicidios, Cartagena",
+  "lead": "Las autoridades investigan los móviles del ataque, que ocurrió en plena vía pública del barrio Chile.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "Investigadores colombianos patentan reactor solar para tratar aguas industriales",
+  "enlace": "https://caracol.com.co/2026/12/06/investigadores-colombianos-patentan-reactor-solar-para-tratar-aguas-industriales/",
+  "fecha": "2026-12-06T14:02:11-05:00",
+  "palabras": "",
+  "lead": "El dispositivo, desarrollado por un equipo de la Universidad Pontificia Bolivariana (UPB) en Medellín, utiliza luz solar y electricidad para degradar contaminantes persistentes y tiene la capacidad de tratar entre 12 y 15 litros de agua por minuto.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "Los Rolling Ruanas celebrarán la Navidad con un concierto en el Teatro Libre de Bogotá",
+  "enlace": "https://caracol.com.co/2026/12/06/los-rolling-ruanas-celebraran-la-navidad-con-un-concierto-en-el-teatro-libre-de-bogota/",
+  "fecha": "2026-12-06T14:05:04-05:00",
+  "palabras": "",
+  "lead": "La agrupación bogotana se presentará el 10 de diciembre en Chapinero, junto a César Mora y Los Carrangomelos, con un repertorio que combina carranga, rock y música navideña.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "La pólvora pone en peligro la vida de las aves y los mamíferos silvestres, advierte la CAR",
+  "enlace": "https://caracol.com.co/2026/12/06/la-polvora-pone-en-peligro-la-vida-de-las-aves-y-los-mamiferos-silvestres-advierte-la-car/",
+  "fecha": "2026-12-06T14:02:02-05:00",
+  "palabras": "",
+  "lead": "Aunque la CAR aún no reporta animales heridos en esta temporada, la entidad mantiene activa su línea de emergencia 24/7 para atender fauna afectada por el ruido y los destellos de la pirotecnia.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "Minjusticia rechaza atentado contra funcionario del INPEC en Barranquilla",
+  "enlace": "https://caracol.com.co/2026/12/06/minjusticia-rechaza-atentado-contra-funcionario-del-inpec-en-barranquilla/",
+  "fecha": "2026-12-06T13:59:15-05:00",
+  "palabras": "",
+  "lead": "Como Jesús Villate Muñoz fue identificado el dragoneante víctima de este atentado. Resultó ileso.",
+  "seccion": "alto",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "La FM",
+  "titulo": "Enrique Gómez enfrenta demanda de pérdida de investidura",
+  "enlace": "https://www.lafm.com.co/orden-publico/consejo-de-estado-admite-demanda-muerte-politica-senador-enrique-gomez-conflicto-intereses-419422",
+  "fecha": "2026-12-06T13:33:00-05:00",
+  "palabras": "Orden Público,Consejo de Estado,Congreso de la República,demanda,JEP",
+  "lead": "El Consejo de Estado admitió la demanda contra Enrique Gómez por presunto conflicto de intereses en el Presupuesto 2027 y recortes a la JEP.",
+  "seccion": "politica",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "La FM",
+  "titulo": "Así fue como a los celulares les incorporaron tecnología espacial",
+  "enlace": "https://www.lafm.com.co/sociedad/asi-adecuaron-tecnologia-espacial-a-los-celulares-419420",
+  "fecha": "2026-12-06T13:05:00-05:00",
+  "palabras": "Sociedad,Tecnología,Celulares,Fotografía,Nasa,semiconductores,dispositivos electrónicos,Innovación,Transformación digital,ingenieros,Digitalización,espacio",
+  "lead": "Aunque los tenemos al alcance de la mano, la historia detrás de las cámaras en los celulares tiene origen en la NASA.",
+  "seccion": "otras",
   "nueva": true,
   "tambien": []
  }
