@@ -1712,7 +1712,7 @@
   "palabras": "Navidad, Bogotá, Diciembre",
   "lead": "La capital tendrá más de 800 actividades culturales, espectáculos, recorridos de hielo y experiencias para toda la familia.",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -1723,7 +1723,7 @@
   "palabras": "Resultados del chance, Chances y Loterías, Sinuano día",
   "lead": "El chance Sinuano Día realiza sus sorteos diariamente a las 2:30 p. m. Conozca el resultado de la jornada, las modalidades de apuesta y los documentos necesarios para reclamar premios.",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -1734,7 +1734,7 @@
   "palabras": "Resultados del chance, Chances y Loterías, Caribeña día",
   "lead": "El chance Caribeña Día se juega de lunes a domingo a las 2:30 p. m. Consulte el número ganador de la jornada y conozca las modalidades de apuesta y los requisitos para reclamar premios.",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -1745,7 +1745,7 @@
   "palabras": "Homicidios, Cartagena",
   "lead": "Las autoridades investigan los móviles del ataque, que ocurrió en plena vía pública del barrio Chile.",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -1756,7 +1756,7 @@
   "palabras": "",
   "lead": "El dispositivo, desarrollado por un equipo de la Universidad Pontificia Bolivariana (UPB) en Medellín, utiliza luz solar y electricidad para degradar contaminantes persistentes y tiene la capacidad de tratar entre 12 y 15 litros de agua por minuto.",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -1767,7 +1767,7 @@
   "palabras": "",
   "lead": "La agrupación bogotana se presentará el 10 de diciembre en Chapinero, junto a César Mora y Los Carrangomelos, con un repertorio que combina carranga, rock y música navideña.",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -1778,7 +1778,7 @@
   "palabras": "",
   "lead": "Aunque la CAR aún no reporta animales heridos en esta temporada, la entidad mantiene activa su línea de emergencia 24/7 para atender fauna afectada por el ruido y los destellos de la pirotecnia.",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -1789,7 +1789,7 @@
   "palabras": "",
   "lead": "Como Jesús Villate Muñoz fue identificado el dragoneante víctima de este atentado. Resultó ileso.",
   "seccion": "alto",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -1800,7 +1800,7 @@
   "palabras": "Orden Público,Consejo de Estado,Congreso de la República,demanda,JEP",
   "lead": "El Consejo de Estado admitió la demanda contra Enrique Gómez por presunto conflicto de intereses en el Presupuesto 2027 y recortes a la JEP.",
   "seccion": "politica",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -1811,6 +1811,303 @@
   "palabras": "Sociedad,Tecnología,Celulares,Fotografía,Nasa,semiconductores,dispositivos electrónicos,Innovación,Transformación digital,ingenieros,Digitalización,espacio",
   "lead": "Aunque los tenemos al alcance de la mano, la historia detrás de las cámaras en los celulares tiene origen en la NASA.",
   "seccion": "otras",
+  "nueva": false,
+  "tambien": []
+ },
+ {
+  "medio": "Blu Radio",
+  "titulo": "Respiro para hospital San Rafael de Itagüí: llegaron $2.000 millones para pago de nómina",
+  "enlace": "https://www.bluradio.com/regiones/antioquia/respiro-para-hospital-san-rafael-de-itagui-llegaron-2-000-millones-para-pago-de-nomina-rg10",
+  "fecha": "2026-12-06T14:22:38-05:00",
+  "palabras": "Antioquia, Valle de Aburrá, Itagüí, Salud",
+  "lead": "Los recursos provenientes de la Gobernación de Antioquia permitirán pagar al menos una quincena a los empleados.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Blu Radio",
+  "titulo": "Video muestra el momento exacto en que helicóptero se estrella y se incendia en plena vía",
+  "enlace": "https://www.bluradio.com/mundo/video-muestra-el-momento-exacto-en-que-helicoptero-se-estrella-y-se-incendia-en-plena-via-rs15",
+  "fecha": "2026-12-06T14:38:34-05:00",
+  "palabras": "Viral, Redes sociales, Brasil",
+  "lead": "La aeronave realizaba labores de mantenimiento en la red eléctrica cuando ocurrió la emergencia. Los tres tripulantes fueron rescatados conscientes y trasladados a un centro médico.",
+  "seccion": "internacional",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Blu Radio",
+  "titulo": "Eisenkot anuncia al presidente de Israel que está en posición de formar gobierno",
+  "enlace": "https://www.bluradio.com/mundo/eisenkot-anuncia-al-presidente-de-israel-que-esta-en-posicion-de-formar-gobierno-cb20",
+  "fecha": "2026-12-06T14:39:33-05:00",
+  "palabras": "Benjamin Netanyahu, Israel",
+  "lead": "En una llamada telefónica con el presidente, Isaac Herzog, Eisenkot le comunicó que \"decidió presentar el 38º gobierno del Estado de Israel ante la Knéset para su aprobación\"",
+  "seccion": "internacional",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Blu Radio",
+  "titulo": "Revelación de sexo de bebé terminó en polémica por gesto del futuro padre con su cuñada",
+  "enlace": "https://www.bluradio.com/sociedad/revelacion-de-sexo-de-bebe-termino-en-polemica-por-gesto-del-futuro-padre-con-su-cunada-rs15",
+  "fecha": "2026-12-06T15:43:43-05:00",
+  "palabras": "Viral, Redes sociales",
+  "lead": "Un video compartido en redes sociales desató comentarios y cuestionamientos sobre el comportamiento del futuro padre. La mujer involucrada salió a explicar lo ocurrido.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Blu Radio",
+  "titulo": "Procuraduría pide a Cortolima explicar acciones para recuperar ríos afectados por minería ilegal",
+  "enlace": "https://www.bluradio.com/nacion/procuraduria-pide-a-cortolima-explicar-acciones-para-recuperar-rios-afectados-por-mineria-ilegal-rg10",
+  "fecha": "2026-12-06T15:02:40-05:00",
+  "palabras": "Procuraduría General de la Nación, Noticias de hoy",
+  "lead": "Tras el desalojo de un asentamiento minero en Ataco, la Procuraduría pidió a Cortolima presentar los resultados de las intervenciones para recuperar los ríos afectados por la explotación ilegal de oro.",
+  "seccion": "politica",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Blu Radio",
+  "titulo": "El rostro más duro de la política migratoria de Trump: ¿hasta dónde pueden llegar agentes de ICE?",
+  "enlace": "https://www.bluradio.com/sala-de-prensa-blu/el-rostro-mas-duro-de-la-politica-migratoria-de-trump-hasta-donde-pueden-llegar-agentes-de-ice-so35",
+  "fecha": "2026-12-06T15:39:21-05:00",
+  "palabras": "ICE, Donald Trump",
+  "lead": "Juan Proaño, director de la Liga de Ciudadanos Latinoamericanos Unidos (LULAC), explicó cómo funcionan los operativos migratorios, qué facultades tienen los agentes y cuáles son las denuncias por presuntas vulneraciones de derechos civiles.",
+  "seccion": "internacional",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Blu Radio",
+  "titulo": "Biarticulado perdió los frenos y se precipitó cuesta abajo a toda velocidad: hay varios heridos",
+  "enlace": "https://www.bluradio.com/mundo/biarticulado-perdio-los-frenos-y-se-precipito-cuesta-abajo-a-toda-velocidad-hay-varios-heridos-so35",
+  "fecha": "2026-12-06T15:55:48-05:00",
+  "palabras": "Turquía, Accidente de tránsito, Viral",
+  "lead": "En videos captados por las cámaras de seguridad se observa cómo el vehículo, de color blanco y con franjas, baja sin control y a gran velocidad por una pendiente.",
+  "seccion": "internacional",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "Video: Jhon Arias aportó un gol en título de Palmeiras de la Copa de Brasil",
+  "enlace": "https://caracol.com.co/2026/12/06/video-jhon-arias-aporto-un-gol-en-titulo-de-palmeiras-de-la-copa-de-brasil/",
+  "fecha": "2026-12-06T16:06:37-05:00",
+  "palabras": "",
+  "lead": "El chocoano conquistó el décimo título en su carrera y el tercero como jugador de Palmeiras.",
+  "seccion": "deportes",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "Día de Velitas en Bogotá: 5 planes gratis para disfrutar y celebrar este 7 de diciembre",
+  "enlace": "https://caracol.com.co/2026/12/06/dia-de-velitas-en-bogota-5-planes-gratis-para-disfrutar-y-celebrar-este-7-de-diciembre/",
+  "fecha": "2026-12-06T16:08:01-05:00",
+  "palabras": "",
+  "lead": "Esta Navidad Bogotá se ilumina con planes diferentes para todos los gustos",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "Congreso debatirá la continuidad de 375 cargos de la Contraloría: algunos piden hundir el proyecto",
+  "enlace": "https://caracol.com.co/2026/12/06/congreso-debatira-la-continuidad-de-375-cargos-de-la-contraloria-algunos-piden-hundir-el-proyecto/",
+  "fecha": "2026-12-06T16:02:19-05:00",
+  "palabras": "",
+  "lead": "A la propuesta solo le faltan los debates en las plenarias del Senado y la Cámara para convertirse en ley.",
+  "seccion": "politica",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "El partido de Netanyahu acusó a Eisenkot de crear un Gobierno dominado por los “enemigos” de Israel",
+  "enlace": "https://caracol.com.co/2026/12/06/el-partido-de-netanyahu-acuso-a-eisenkot-de-crear-un-gobierno-dominado-por-los-enemigos-de-israel/",
+  "fecha": "2026-12-06T15:58:46-05:00",
+  "palabras": "",
+  "lead": "“Eisenkot elige conscientemente un Gobierno minoritario dominado por sus socios, quienes apoyan el terrorismo y son enemigos del Estado”, señaló el partido Likud",
+  "seccion": "internacional",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "Partidos árabes celebran anuncio de Eisenkot y reivindican su papel en el cambio político",
+  "enlace": "https://caracol.com.co/2026/12/06/partidos-arabes-celebran-anuncio-de-eisenkot-y-reivindican-su-papel-en-el-cambio-politico/",
+  "fecha": "2026-12-06T15:58:25-05:00",
+  "palabras": "",
+  "lead": "celebraron este domingo el anuncio del líder opositor Gadi Eisenkot de que someterá a la aprobación de la Knéset (Parlamento) un nuevo Gobierno, y reivindicaron el papel de sus partidos en el intento de poner fin al mandato de Benjamín Netanyahu.",
+  "seccion": "politica",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "Eisenkot anunció que formó un Gobierno de emergencia y abrió la vía a una investidura sin Netanyahu",
+  "enlace": "https://caracol.com.co/2026/12/06/eisenkot-anuncio-que-formo-un-gobierno-de-emergencia-y-abrio-la-via-a-una-investidura-sin-netanyahu/",
+  "fecha": "2026-12-06T15:47:25-05:00",
+  "palabras": "",
+  "lead": "Gadi Eisenkot anunció que presentará ante la Knéset un “Gobierno de emergencia” integrado por los partidos del “bloque del cambio”",
+  "seccion": "politica",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "¿Qué curso de inglés ofrece la Universidad de Cambridge en 2026? Son gratis y así se puede inscribir",
+  "enlace": "https://caracol.com.co/2026/12/06/que-curso-de-ingles-ofrece-la-universidad-de-cambridge-en-2026-son-gratis-y-asi-se-puede-inscribir/",
+  "fecha": "2026-12-06T15:41:28-05:00",
+  "palabras": "",
+  "lead": "Le contamos el paso a paso para que pueda aprender inglés con una de las mejores universidades y de forma gratuita.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "En Armenia aumentan los controles y campañas para evitar más quemados con pólvora en diciembre",
+  "enlace": "https://caracol.com.co/2026/12/06/en-armenia-aumentan-controles-y-campanas-para-evitar-mas-quemados-polvora-en-diciembre/",
+  "fecha": "2026-12-06T15:19:46-05:00",
+  "palabras": "",
+  "lead": "Solo en Armenia se han reportado ocho personas quemadas con pólvora",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "¿Se puede utilizar el día de la familia en Navidad y Año Nuevo?: Le contamos qué debe hacer",
+  "enlace": "https://caracol.com.co/2026/12/06/se-puede-utilizar-el-dia-de-la-familia-en-navidad-y-ano-nuevo-le-contamos-que-debe-hacer/",
+  "fecha": "2026-12-06T15:10:15-05:00",
+  "palabras": "",
+  "lead": "Algunas empresas aún conservan este beneficio para los empleados, le contamos cómo puede solicitarlo.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "Ejército refuerza operaciones en Yarumal tras desplazamiento de 524 personas",
+  "enlace": "https://caracol.com.co/2026/12/06/ejercito-refuerza-operaciones-en-yarumal-tras-desplazamiento-de-524-personas/",
+  "fecha": "2026-12-06T15:11:02-05:00",
+  "palabras": "",
+  "lead": "Las tropas destruyeron pancartas alusivas al ELN en los corregimientos El Cedro y El Pueblito. La confrontación entre grupos armados también ha dejado personas confinadas.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "Juez ordena seguir investigando a los empresarios barranquilleros Matera por presuntas amenazas",
+  "enlace": "https://caracol.com.co/2026/12/06/juez-ordena-seguir-investigando-a-los-empresarios-barranquilleros-matera-por-presuntas-amenazas/",
+  "fecha": "2026-12-06T14:54:13-05:00",
+  "palabras": "",
+  "lead": "Un juez de la capital del Atlántico negó una solicitud de preclusión presentada por la Fiscalía, y le ordenó corregir su indagación",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "Posiciones de la Premier League: Así quedó tras empates de Arsenal y el Manchester City",
+  "enlace": "https://caracol.com.co/2026/12/05/tabla-de-posiciones-de-la-premier-league-asi-quedo-tras-goleada-del-chelsea-al-liverpool/",
+  "fecha": "2026-12-06T14:59:32-05:00",
+  "palabras": "",
+  "lead": "Arsenal se mantiene en la primera posición del campeonato de Inglaterra.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "Neiva establece restricciones al uso de pólvora durante la temporada decembrina",
+  "enlace": "https://caracol.com.co/2026/12/06/neiva-establece-restricciones-al-uso-de-polvora-durante-la-temporada-decembrina/",
+  "fecha": "2026-12-06T14:47:21-05:00",
+  "palabras": "",
+  "lead": "Las medidas estarán vigentes hasta el 15 de enero de 2027 e incluyen controles a la comercialización, transporte y manipulación de artículos pirotécnicos.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "Reforma tributaria: ¿qué facultades tendría el presidente para modificar entidades como la DIAN?",
+  "enlace": "https://caracol.com.co/2026/12/06/reforma-tributaria-que-facultades-tendria-el-presidente-para-modificar-entidades-como-la-dian/",
+  "fecha": "2026-12-06T14:46:13-05:00",
+  "palabras": "",
+  "lead": "El presidente tendría seis meses para suprimir, fusionar o escindir entidades y modificar sus plantas de personal",
+  "seccion": "politica",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "Graves daños y cortes de electricidad  por fuertes tornados en varias zonas de Estados Unidos",
+  "enlace": "https://caracol.com.co/2026/12/06/graves-danos-y-cortes-de-electricidad-por-fuertes-tornados-en-varias-zonas-de-estados-unidos/",
+  "fecha": "2026-12-06T14:25:19-05:00",
+  "palabras": "",
+  "lead": "Las imágenes publicadas por las autoridades dejan en evidencia la complejidad de los daños en la infraestructura .",
+  "seccion": "internacional",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "La FM",
+  "titulo": "Alcalde de Cartagena veta a Envigado en la final del ascenso",
+  "enlace": "https://www.lafm.com.co/deportes/alcalde-cartagena-prohibe-hinchas-envigado-final-ascenso-419429",
+  "fecha": "2026-12-06T16:17:00-05:00",
+  "palabras": "Deportes,Real Cartagena,Envigado,Liga BetPlay,Cartagena,Fútbol",
+  "lead": "El partido de vuelta se jugará el próximo martes 8 de diciembre a las 5:45 p.m.",
+  "seccion": "deportes",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "La FM",
+  "titulo": "¿De qué murió Marlyne Barrett, actriz de Chicago Med?",
+  "enlace": "https://www.lafm.com.co/entretenimiento/de-que-murio-marlyne-barret-actriz-chicago-med-419425",
+  "fecha": "2026-12-06T14:59:00-05:00",
+  "palabras": "Entretenimiento,Actriz,Enfermeras,Cáncer,Oncología,Atención a pacientes,Tratamiento médico",
+  "lead": "Marlyne Barrett anunció su retiro de Chicago Med el 28 de agosto de 2025, por motivos personales.",
+  "seccion": "alto",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "La FM",
+  "titulo": "Camino definido para la fase de clasificación a la Euro 2028",
+  "enlace": "https://www.lafm.com.co/deportes/sorteo-clasificatorio-eurocopa-2028-419427",
+  "fecha": "2026-12-06T14:57:00-05:00",
+  "palabras": "Deportes,Eurocopa,Eliminatorias Europeas,clasificación,sorteos,UEFA,Liga de Naciones,Selección España,Reino Unido,Escocia",
+  "lead": "La UEFA realizó oficialmente el sorteo para la fase de clasificación a la competencia que será en territorio británico.",
+  "seccion": "deportes",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "La FM",
+  "titulo": "Las siete medidas de Bill Gates para regular la inteligencia artificial",
+  "enlace": "https://www.lafm.com.co/internacional/las-siete-medidas-de-bill-gates-para-regular-la-ia-419426",
+  "fecha": "2026-12-06T14:32:00-05:00",
+  "palabras": "Internacional,Inteligencia artificial,Bill Gates,ciberseguridad,Seguridad informática,Ciberataques global,Sistema de Alertas Tempranas,Inversión social,competencias,Transformación digital,Tecnología",
+  "lead": "El coofundador de Microsoft pasó de advertir a proponer soluciones para controlar la IA.",
+  "seccion": "internacional",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "La FM",
+  "titulo": "Consejo de Estado avanza en proceso contra Wadith Manzur",
+  "enlace": "https://www.lafm.com.co/orden-publico/consejo-de-estado-decreta-pruebas-muerte-politica-wadith-manzur-no-posesionarse-419424",
+  "fecha": "2026-12-06T13:59:00-05:00",
+  "palabras": "Orden Público,Congreso de la República,Consejo de Estado,UNGRD,Corte Suprema de Justicia",
+  "lead": "Consejo de Estado inicia pruebas para decidir si Wadith Manzur pierde la investidura por no posesionarse; defensa alega fuerza mayor por cárcel.",
+  "seccion": "politica",
   "nueva": true,
   "tambien": []
  }
