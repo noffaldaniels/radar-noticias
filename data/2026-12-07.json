@@ -3384,6 +3384,61 @@
   "palabras": "Noticias de hoy, Inflación",
   "lead": "La inflación de noviembre superó el registro del mismo mes de 2025. Con la productividad, el incremento potencial del salario mínimo para 2027 se ubicaría en 6,77 %.",
   "seccion": "otras",
+  "nueva": false,
+  "tambien": []
+ },
+ {
+  "medio": "Blu Radio",
+  "titulo": "A la cárcel el padrastro del niño de 3 años que fue dejado sin signos vitales en el hospital Meissen",
+  "enlace": "https://www.bluradio.com/judicial/a-la-carcel-el-padrastro-del-nino-de-3-anos-que-fue-dejado-sin-signos-vitales-en-el-hospital-meissen-so35",
+  "fecha": "2026-12-07T19:22:28-05:00",
+  "palabras": "Menores de edad, Muerte menores, Hospital de Meissen",
+  "lead": "El hombre, que tenía casa por cárcel, es señalado de abusar sexualmente del menor y causarle la muerte.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "Consejo de Estado tumbó la prohibición de exportar carbón a Israel",
+  "enlace": "https://caracol.com.co/2026/12/08/consejo-de-estado-tumbo-la-prohibicion-de-exportar-carbon-a-israel/",
+  "fecha": "2026-12-07T19:18:37-05:00",
+  "palabras": "",
+  "lead": "El alto tribunal concluyó que el Gobierno de Gustavo Petro no tenía facultades legales para tomar esa medida por decreto.",
+  "seccion": "internacional",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "Ultimo reporte del IDEAM: clima del 7, 8, 9, 10 y 11 de diciembre 2026 ¿Lloverá o hará sol?",
+  "enlace": "https://caracol.com.co/2026/12/08/ultimo-reporte-del-ideam-clima-del-7-8-9-10-y-11-de-diciembre-2026-llovera-o-hara-sol/",
+  "fecha": "2026-12-07T19:02:13-05:00",
+  "palabras": "",
+  "lead": "Le contamos cuál será el pronóstico del IDEAM para este primera semana de diciembre. Estas son las regiones con fuertes lluvias y sol en Colombia:",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "“Presidente, ayúdeme a recuperar a mi hijo”, madre de mayor boyacense secuestrado por el ELN",
+  "enlace": "https://caracol.com.co/2026/12/08/presidente-ayudeme-a-recuperar-a-mi-hijo-madre-de-mayor-boyacense-secuestrado-por-el-eln/",
+  "fecha": "2026-12-07T19:00:30-05:00",
+  "palabras": "",
+  "lead": "Luz Mary González pidió al Gobierno Nacional impulsar gestiones humanitarias para lograr la liberación de su hijo, el mayor de la Policía Fredy Alexis Russi González, oriundo de Pauna, Boyacá.",
+  "seccion": "politica",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "La FM",
+  "titulo": "Lula da Silva retoma sus actividades tras tratamiento",
+  "enlace": "https://www.lafm.com.co/internacional/lula-da-silva-retoma-actividades-tratamiento-lesion-cancerigena-piel-419543",
+  "fecha": "2026-12-07T19:12:00-05:00",
+  "palabras": "Internacional,Lula da Silva,Cáncer,Lesiones,Cirugía,Oncología,Dermatología,Cirugía de ojos,Reelección,Tratamiento médico,Jair Bolsonaro",
+  "lead": "Entre mayo y junio el presidente recibió 15 sesiones de radioterapia.",
+  "seccion": "internacional",
   "nueva": true,
   "tambien": []
  }
