@@ -2207,7 +2207,7 @@
   "palabras": "",
   "lead": "Las adolescentes salieron de una vivienda en el sector El Codito el pasado viernes 4 de diciembre; sus familias denuncian falta de claridad en la investigación y llamadas extorsivas.",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -2218,6 +2218,72 @@
   "palabras": "Deportes,Champions League,Barcelona,FC Barcelona,Manchester,Manchester City,Fútbol",
   "lead": "El conjunto blaugrana logró el triunfo hacia el final del compromiso.",
   "seccion": "deportes",
+  "nueva": false,
+  "tambien": []
+ },
+ {
+  "medio": "Blu Radio",
+  "titulo": "Lucas González seguirá en Atlético Nacional: el técnico cuenta con el apoyo de la dirigencia",
+  "enlace": "https://www.bluradio.com/deportes/futbol-colombiano/atletico-nacional-tomo-decision-radical-con-lucas-gonzalez-tras-eliminacion-so35",
+  "fecha": "2026-12-08T17:15:27-05:00",
+  "palabras": "Lucas González, Atlético Nacional",
+  "lead": "El técnico quedó eliminado de Copa y Liga en menos de un mes y solo ganando un partido en ese lapso, nivel que lo ha puesto en el ojo del huracán de la hinchada verdolaga.",
+  "seccion": "deportes",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "Vacantes en Embajada de EE. UU. en Colombia: Pagan hasta 140 millones de pesos al año ¿Cómo aplicar?",
+  "enlace": "https://caracol.com.co/2026/12/08/vacantes-en-embajada-de-ee-uu-en-colombia-pagan-hasta-140-millones-de-pesos-al-ano-como-aplicar/",
+  "fecha": "2026-12-08T17:21:57-05:00",
+  "palabras": "",
+  "lead": "Vacantes en Embajada de EE. UU. en Colombia: Pagan hasta 140 millones de pesos al año ¿Cómo aplicar?",
+  "seccion": "politica",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "Policía capturó a siete personas por extorsión y otros delitos en el Magdalena",
+  "enlace": "https://caracol.com.co/2026/12/08/policia-capturo-a-siete-personas-por-extorsion-y-otros-delitos-en-el-magdalena/",
+  "fecha": "2026-12-08T17:18:00-05:00",
+  "palabras": "",
+  "lead": "Los operativos se realizaron en medio de acciones contra estructuras como Los Pachencas y Los Primos. Las autoridades recuperaron dos motocicletas e incautaron armas, municiones y dinero en efectivo.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "Noche de Velitas en Bogotá deja 16 quemados con pólvora, incluidos cuatro menores de edad",
+  "enlace": "https://caracol.com.co/2026/12/08/noche-de-velitas-en-bogota-deja-16-quemados-con-polvora-incluidos-cuatro-menores-de-edad/",
+  "fecha": "2026-12-08T17:16:41-05:00",
+  "palabras": "",
+  "lead": "Las autoridades distritales reportaron que cuatro de los lesionados son niños y dos adultos sufrieron amputaciones tras la jornada festiva del 7 de diciembre.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "Tabla de posiciones en Champions League: así quedó el Bayern de Luis Díaz tras caer con Slavia Praga",
+  "enlace": "https://caracol.com.co/2026/12/08/tabla-de-posiciones-en-champions-league-asi-quedo-el-bayern-de-luis-diaz-tras-caer-con-slavia-praga/",
+  "fecha": "2026-12-08T17:07:06-05:00",
+  "palabras": "",
+  "lead": "El equipo alemán complicó su clasificación directa a los octavos de final de la Liga de Campeones, tras caer en el Allianz Arena por 3-5.",
+  "seccion": "deportes",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "La FM",
+  "titulo": "Defensoría del Pueblo pide protección para periodista",
+  "enlace": "https://www.lafm.com.co/orden-publico/defensoria-pide-reforzar-proteccion-periodista-organis-cuadrado-atentado-cordoba-419594",
+  "fecha": "2026-12-08T16:59:00-05:00",
+  "palabras": "Orden Público,atentado,Defensoría del Pueblo,Unidad Nacional de Protección,Periodistas,Fiscalía General de la Nación,Defensoría,Vigilancia,Gobernación de Córdoba",
+  "lead": "El periodista salió ileso del ataque ocurrido la noche del 7 de diciembre en zona rural de Montería. La entidad pidió a la UNP revisar sus medidas de prote...",
+  "seccion": "otras",
   "nueva": true,
   "tambien": []
  }
