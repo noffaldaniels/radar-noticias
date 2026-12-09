@@ -2229,7 +2229,7 @@
   "palabras": "Lucas González, Atlético Nacional",
   "lead": "El técnico quedó eliminado de Copa y Liga en menos de un mes y solo ganando un partido en ese lapso, nivel que lo ha puesto en el ojo del huracán de la hinchada verdolaga.",
   "seccion": "deportes",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -2240,7 +2240,7 @@
   "palabras": "",
   "lead": "Vacantes en Embajada de EE. UU. en Colombia: Pagan hasta 140 millones de pesos al año ¿Cómo aplicar?",
   "seccion": "politica",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -2251,7 +2251,7 @@
   "palabras": "",
   "lead": "Los operativos se realizaron en medio de acciones contra estructuras como Los Pachencas y Los Primos. Las autoridades recuperaron dos motocicletas e incautaron armas, municiones y dinero en efectivo.",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -2262,7 +2262,7 @@
   "palabras": "",
   "lead": "Las autoridades distritales reportaron que cuatro de los lesionados son niños y dos adultos sufrieron amputaciones tras la jornada festiva del 7 de diciembre.",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -2273,7 +2273,7 @@
   "palabras": "",
   "lead": "El equipo alemán complicó su clasificación directa a los octavos de final de la Liga de Campeones, tras caer en el Allianz Arena por 3-5.",
   "seccion": "deportes",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -2283,6 +2283,281 @@
   "fecha": "2026-12-08T16:59:00-05:00",
   "palabras": "Orden Público,atentado,Defensoría del Pueblo,Unidad Nacional de Protección,Periodistas,Fiscalía General de la Nación,Defensoría,Vigilancia,Gobernación de Córdoba",
   "lead": "El periodista salió ileso del ataque ocurrido la noche del 7 de diciembre en zona rural de Montería. La entidad pidió a la UNP revisar sus medidas de prote...",
+  "seccion": "otras",
+  "nueva": false,
+  "tambien": []
+ },
+ {
+  "medio": "Blu Radio",
+  "titulo": "Paisita Noche, resultado del último sorteo hoy martes 8 de diciembre de 2026",
+  "enlace": "https://www.bluradio.com/economia/juegos-de-azar/paisita-noche-resultado-del-ultimo-sorteo-hoy-martes-8-de-diciembre-de-2026-so35",
+  "fecha": "2026-12-08T17:30:44-05:00",
+  "palabras": "Paisita Noche, Resultados del chance",
+  "lead": "El chance Paisita Noche se juega todos los días. Consulte el número ganador del sorteo de este martes 8 de diciembre de 2026, conozca sus horarios, modalidades de apuesta y más.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Blu Radio",
+  "titulo": "Chontico Noche, resultado del último sorteo hoy martes 8 de diciembre de 2026",
+  "enlace": "https://www.bluradio.com/economia/juegos-de-azar/chontico-noche-resultado-del-ultimo-sorteo-hoy-martes-8-de-diciembre-de-2026-so35",
+  "fecha": "2026-12-08T17:30:57-05:00",
+  "palabras": "Chontico Noche , Resultados del chance",
+  "lead": "El Chontico Noche cuenta con diferentes modalidades de apuesta y una quinta balota. Consulte el resultado del sorteo, los horarios y los requisitos para reclamar premios.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Blu Radio",
+  "titulo": "Dorado Noche, resultado del último sorteo hoy martes 8 de diciembre de 2026",
+  "enlace": "https://www.bluradio.com/economia/juegos-de-azar/dorado-noche-resultado-del-ultimo-sorteo-hoy-martes-8-de-diciembre-de-2026-so35",
+  "fecha": "2026-12-08T19:06:42-05:00",
+  "palabras": "Dorado Noche, Resultados del chance",
+  "lead": "El chance Dorado Noche es uno de los sorteos que más consultas registra entre los apostadores de Bogotá y Cundinamarca.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Blu Radio",
+  "titulo": "Hombre murió después de comer un sándwich: revelan la causa",
+  "enlace": "https://www.bluradio.com/sociedad/hombre-murio-despues-de-comer-un-sandwich-revelan-la-causa-rs15",
+  "fecha": "2026-12-08T18:14:36-05:00",
+  "palabras": "Viral",
+  "lead": "Su estado empeoró rápidamente, al punto de necesitar la ayuda de su esposa para llegar al baño. Allí perdió la vida.",
+  "seccion": "alto",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Blu Radio",
+  "titulo": "Incautadas seis toneladas de drogas ocultas en una embarcación en el Amazonas",
+  "enlace": "https://www.bluradio.com/nacion/incautadas-seis-toneladas-de-drogas-ocultas-en-una-embarcacion-en-el-amazonas-cb20",
+  "fecha": "2026-12-08T17:49:44-05:00",
+  "palabras": "Tráfico de drogas, Amazonía",
+  "lead": "El Ejército señaló que el resultado impidió la comercialización internacional de las seis toneladas de droga y debilitó las finanzas ilícitas de los Comandos de Frontera.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Blu Radio",
+  "titulo": "Barcelona se impone ante el Manchester City y escala al liderato de la Champions",
+  "enlace": "https://www.bluradio.com/deportes/futbol/barcelona-se-impone-ante-el-manchester-city-y-escala-al-liderato-de-la-champions-cb20",
+  "fecha": "2026-12-08T18:04:59-05:00",
+  "palabras": "",
+  "lead": "Lo pasó mal el Barça durante unos minutos. La precisión, que había sido el santo y seña del equipo azulgrana, había desaparecido con el cansancio.",
+  "seccion": "deportes",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Blu Radio",
+  "titulo": "Más de 200 bajas han dejado los ataques a 'narcolanchas' de parte de EE.UU.",
+  "enlace": "https://www.bluradio.com/mundo/mas-de-200-bajas-han-dejado-los-ataques-a-narcolanchas-de-parte-de-ee-uu-cb20",
+  "fecha": "2026-12-08T18:17:39-05:00",
+  "palabras": "Estados Unidos",
+  "lead": "Estos ataques, 46 de los cuales tuvieron lugar en el mar Pacífico y 23 en el Caribe, forman parte de lo que el Pentágono llama Operación Lanza del Sur.",
+  "seccion": "internacional",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Blu Radio",
+  "titulo": "🔴 EN VIVO | Millonarios vs. Cali HOY: online y gratis la Liga BetPlay 2026",
+  "enlace": "https://www.bluradio.com/deportes/futbol-colombiano/en-vivo-millonarios-vs-cali-hoy-online-y-gratis-la-liga-betplay-2026-so35",
+  "fecha": "2026-12-08T18:43:18-05:00",
+  "palabras": "Millonarios, Deportivo Cali, Señal en vivo, en vivo, Liga BetPlay, a qué hora juega millonarios, a qué hora juega millos, donde ver millonarios hoy, millonarios cali, millonarios hoy",
+  "lead": "Millonarios depende de sí mismo para alcanzar una nueva final del fútbol colombiano, pero al frente estará un Cali que buscará dañar la fiesta embajadora en Bogotá.",
+  "seccion": "deportes",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Blu Radio",
+  "titulo": "Bad Bunny critica a la Casa Blanca y asegura que \"el mundo se ríe de ellos\"",
+  "enlace": "https://www.bluradio.com/sociedad/bad-bunny-critica-a-la-casa-blanca-y-asegura-que-el-mundo-se-rie-de-ellos-cb20",
+  "fecha": "2026-12-08T18:34:00-05:00",
+  "palabras": "Viral, Bad Bunny, Casa Blanca, Estados Unidos",
+  "lead": "El cantante Bad Bunny califica al Gobierno de EE. UU. como un \"show de comedia\": esta fue su crítica.",
+  "seccion": "internacional",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Blu Radio",
+  "titulo": "Se redujo en un 45,2 % la cifra de lesionados por pólvora en la noche de velitas: MinSalud",
+  "enlace": "https://www.bluradio.com/salud/se-redujo-en-un-45-2-la-cifra-de-lesionados-por-polvora-en-la-noche-de-velitas-minsalud-rg10",
+  "fecha": "2026-12-08T19:08:24-05:00",
+  "palabras": "Quemados con pólvora, Ministerio de Salud",
+  "lead": "Los casos de menores de edad afectados también disminuyeron un 49,3 %, según el más reciente balance del Instituto Nacional de Salud.",
+  "seccion": "politica",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "Mauro Manotas marcó de cabeza y puso el 2-0 de Real Cartagena ante Envigado",
+  "enlace": "https://caracol.com.co/2026/12/09/mauro-manotas-marco-de-cabeza-y-puso-el-2-0-de-real-cartagena-ante-envigado/",
+  "fecha": "2026-12-08T19:11:00-05:00",
+  "palabras": "",
+  "lead": "El delantero apareció al minuto 50 para ampliar la ventaja auriverde",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "Aumenta el número de quemados en Bogotá: ya son más de 30 casos en la ciudad",
+  "enlace": "https://caracol.com.co/2026/12/09/aumenta-el-numero-de-quemados-en-bogota-ya-son-mas-de-30-casos-en-la-ciudad/",
+  "fecha": "2026-12-08T19:03:47-05:00",
+  "palabras": "",
+  "lead": "De acuerdo con el reporte de la Secretaría Distrital de Salud, entre la noche del 7 y el 8 de diciembre se registraron 38 personas lesionadas por pólvora, 27 adultos y 11 menores de edad, lo que elevó a 39 el acumulado de la temporada decembrina en Bogotá.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "🔴EN VIVO América vs. Bucaramanga, por un cupo en la final de la Liga: minuto a minuto y transmisión",
+  "enlace": "https://caracol.com.co/2026/12/08/en-vivo-america-vs-bucaramanga-por-un-cupo-en-la-final-de-la-liga-minuto-a-minuto-y-transmision/",
+  "fecha": "2026-12-08T18:53:23-05:00",
+  "palabras": "",
+  "lead": "Los dos equipos llegan con opción de clasificar a la gran final, pero no dependerán de lo que pase en el juego Millonarios-Cali.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "Costa Rica realizó uno de sus mayores decomisos de droga con el apoyo de Colombia y Estados Unidos",
+  "enlace": "https://caracol.com.co/2026/12/08/costa-rica-realizo-uno-de-sus-mayores-decomisos-de-droga-con-el-apoyo-de-colombia-y-estados-unidos/",
+  "fecha": "2026-12-08T18:20:02-05:00",
+  "palabras": "",
+  "lead": "Dentro de las 11 personas capturadas en el operativo, hay 6 colombianos, dos costarricenses y tres nicaragüenses.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "Disturbios e intervención del Esmad marcaron la Noche de Velitas en La Perseverancia, en Bogotá",
+  "enlace": "https://caracol.com.co/2026/12/08/disturbios-e-intervencion-del-esmad-marcaron-la-noche-de-velitas-en-la-perseverancia-en-bogota/",
+  "fecha": "2026-12-08T17:32:53-05:00",
+  "palabras": "",
+  "lead": "Habitantes del sector y autoridades entregaron relatos opuestos sobre el origen de los disturbios y el uso de gases lacrimógenos durante la jornada del 7 de diciembre.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "Magdalena reduce un 69 % los lesionados por pólvora tras nuevas restricciones de las autoridades",
+  "enlace": "https://caracol.com.co/2026/12/08/magdalena-reduce-un-69-los-lesionados-por-polvora-tras-nuevas-restricciones-de-las-autoridades/",
+  "fecha": "2026-12-08T18:10:00-05:00",
+  "palabras": "",
+  "lead": "El departamento pasó de 16 a cinco personas quemadas frente a la misma fecha de 2025. La Gobernación atribuye la reducción a las restricciones sobre la pirotecnia y las campañas de prevención.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "Se aviva el sueño auriverde: Real Cartagena empata la serie con gol de Montero",
+  "enlace": "https://caracol.com.co/2026/12/08/se-aviva-el-sueno-auriverde-real-cartagena-empata-la-serie-con-gol-de-montero/",
+  "fecha": "2026-12-08T18:04:48-05:00",
+  "palabras": "",
+  "lead": "El capitán convirtió de pena máxima y llegó a su gol número 60",
+  "seccion": "deportes",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "Cartagenero murió tras ser atacado con arma blanca en Medellín",
+  "enlace": "https://caracol.com.co/2026/12/08/cartagenero-murio-tras-ser-atacado-con-arma-blanca-en-medellin/",
+  "fecha": "2026-12-08T17:58:55-05:00",
+  "palabras": "",
+  "lead": "Las primeras versiones apuntan a que el presunto agresor sería la pareja sentimental de una mujer con quien compartía",
+  "seccion": "alto",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "Sheinbaum promete recuperar la seguridad en Sinaloa tras 2 años de violencia y más de 2.000 muertos",
+  "enlace": "https://caracol.com.co/2026/12/08/sheinbaum-promete-recuperar-la-seguridad-en-sinaloa-tras-dos-anos-de-violencia-y-mas-de-2000-muerto/",
+  "fecha": "2026-12-08T17:52:57-05:00",
+  "palabras": "",
+  "lead": "Solo el fin de semana pasado, 17 personas murieron en varios municipios de Sinaloa, donde están enfrentados bandos leales a los líderes históricos del cartel.",
+  "seccion": "internacional",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "Operativos inmediatos, permanentes y efectivos contra la pólvora en Cali, pidió la Personería",
+  "enlace": "https://caracol.com.co/2026/12/08/operativos-inmediatos-permanentes-y-efectivos-contra-la-polvora-en-cali-pidio-la-personeria/",
+  "fecha": "2026-12-08T17:43:33-05:00",
+  "palabras": "",
+  "lead": "Son 16 casos de quemados con pólvora en Cali. La noche de Velitas dejó seis lesionados en la ciudad, entre ellos cuatro menores.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "Cemento País participará en la XIX Feria Inmobiliaria",
+  "enlace": "https://caracol.com.co/2026/12/08/cemento-pais-participara-en-la-xix-feria-inmobiliaria/",
+  "fecha": "2026-12-08T17:45:43-05:00",
+  "palabras": "",
+  "lead": "El encuentro se realizará del 11 al 13 de diciembre en el Centro Comercial Caribe Plaza",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "Precandidato a la Alcaldía de Cimitarra, Santander, fue atacado con machete dentro de su vivienda",
+  "enlace": "https://caracol.com.co/2026/12/08/precandidato-a-la-alcaldia-de-cimitarra-santander-fue-atacado-con-machete-dentro-de-su-vivienda/",
+  "fecha": "2026-12-08T17:30:30-05:00",
+  "palabras": "",
+  "lead": "Cristian Camilo Camacho, precandidato a la Alcaldía de Cimitarra, fue agredido mientras dormía en su vivienda. En 2019 y 2023 también fue víctima de atentados.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "Petro destacó decisión de un juez que pide suspender solicitud del MinTIC para cerrar su cuenta de X",
+  "enlace": "https://caracol.com.co/2026/12/08/petro-destaco-decision-de-un-juez-que-pide-suspender-solicitud-del-mintic-para-cerrar-su-cuenta-de-x/",
+  "fecha": "2026-12-08T17:23:38-05:00",
+  "palabras": "",
+  "lead": "La medida obedece a la acción de tutela de una militante del Pacto Histórico por el derecho fundamental a la libertad de expresión.",
+  "seccion": "politica",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "La FM",
+  "titulo": "Deuda pública: CARF advierte que seguiría aumentando",
+  "enlace": "https://www.lafm.com.co/economia/deuda-publica-ley-rescate-economico-carf-419595",
+  "fecha": "2026-12-08T18:09:00-05:00",
+  "palabras": "Economía,Comité de Regla Fiscal,Regla fiscal,déficit fiscal,medidas fiscales,Medidas económicas,Recaudo fiscal,obligaciones tributarias,Reforma pensional,Reforma a la salud,Impuestos",
+  "lead": "El Comité pidió al Congreso incorporar medidas permanentes para corregir el desequilibrio de las finanzas públicas.",
+  "seccion": "politica",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "La FM",
+  "titulo": "¿Se pueden reclamar salarios atrasados tras dos años?",
+  "enlace": "https://www.lafm.com.co/sociedad/puede-trabajador-reclamar-salarios-atrasados-despues-dos-anos-corte-suprema-419590",
+  "fecha": "2026-12-08T17:44:00-05:00",
+  "palabras": "Sociedad,Pagos atrasados,Prestaciones sociales,Indemnización,Cesantías,Sanción económica,Fallo judicial,Procesos judiciales,competencia laboral,Actividad judicial",
+  "lead": "El trabajador tiene un máximo de tres años, a partir del día en que se hace exigible.",
   "seccion": "otras",
   "nueva": true,
   "tambien": []
