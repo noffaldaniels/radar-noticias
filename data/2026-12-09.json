@@ -4321,5 +4321,137 @@
   "seccion": "politica",
   "nueva": false,
   "tambien": []
+ },
+ {
+  "medio": "Blu Radio",
+  "titulo": "Por unanimidad, Germán Bahamón fue elegido como nuevo presidente del Consejo Gremial Nacional",
+  "enlace": "https://www.bluradio.com/nacion/por-unanimidad-german-bahamon-fue-elegido-como-nuevo-presidente-del-consejo-gremial-nacional-rg10",
+  "fecha": "2026-12-09T20:14:15-05:00",
+  "palabras": "Consejo Gremial, Federación Nacional de Cafeteros",
+  "lead": "El actual gerente de la Federación Nacional de Cafeteros representará a los 33 gremios de sectores como la industria, comercio, construcción, infraestructura, energía, transporte, turismo, servicios financieros y tecnología.",
+  "seccion": "politica",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Blu Radio",
+  "titulo": "ChatGPT implementa herramienta para interrumpir conversaciones con riesgo de violencia",
+  "enlace": "https://www.bluradio.com/tecnologia/chatgpt-implementa-herramienta-para-interrumpir-conversaciones-con-riesgo-de-violencia-cb20",
+  "fecha": "2026-12-09T20:07:33-05:00",
+  "palabras": "ChatGPT, Inteligencia Artificial",
+  "lead": "Las medidas, desarrolladas por OpenAI junto a la organización de prevención de violencia Moonshot, se suman a protecciones ya existentes, como negativas por parte del modelo de IA.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "Tribunal Superior de Bucaramanga confirma condena contra Fernando Martínez, conocido como ‘Palermo’",
+  "enlace": "https://caracol.com.co/2026/12/10/tribunal-superior-de-bucaramanga-confirma-condena-contra-fernando-martinez-conocido-como-palermo/",
+  "fecha": "2026-12-09T19:41:52-05:00",
+  "palabras": "",
+  "lead": "El hombre fue condenado a 85 meses y 10 días de prisión por el delito de acceso carnal abusivo con incapacidad de resistir, agravado. Los hechos ocurrieron hace más de 19 años.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "Inició el retorno de desplazados en Yarumal; alrededor de 300 personas ya están en sus casas",
+  "enlace": "https://caracol.com.co/2026/12/10/inicio-el-retorno-de-desplazados-en-yarumal-alrededor-de-300-personas-ya-estan-en-sus-casas/",
+  "fecha": "2026-12-09T20:27:01-05:00",
+  "palabras": "",
+  "lead": "Las comunidades manifestaron que encontraron algunas viviendas afectadas por las balas de los ilegales; sin embargo, analizan los daños y el número exacto.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "A cuatro se eleva la cifra de quemados por pólvora en Córdoba: no hay reportes de menores de edad",
+  "enlace": "https://caracol.com.co/2026/12/10/a-cuatro-se-eleva-la-cifra-de-quemados-por-polvora-en-cordoba-no-hay-reportes-de-menores-de-edad/",
+  "fecha": "2026-12-09T20:15:53-05:00",
+  "palabras": "",
+  "lead": "Los últimos casos se registraron en los municipios de Buenavista y Pueblo Nuevo",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "Ya son 13 los quemados con pólvora en el Quindío: 11 en Armenia, uno en Montenegro y otro La Tebaida",
+  "enlace": "https://caracol.com.co/2026/12/10/ya-son-13-los-quemados-con-polvora-en-el-quindio-11-en-armenia-uno-en-montenegro-y-otro-la-tebaida/",
+  "fecha": "2026-12-09T20:10:00-05:00",
+  "palabras": "",
+  "lead": "Así lo reporta el Instituto Nacional de Salud",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "Vanti conectó a más de 21.000 familias en Boyacá durante 2026",
+  "enlace": "https://caracol.com.co/2026/12/10/vanti-conecto-a-mas-de-21000-familias-en-boyaca-durante-2026/",
+  "fecha": "2026-12-09T20:15:42-05:00",
+  "palabras": "",
+  "lead": "La empresa reportó avances en cobertura de gas natural y anunció que espera conectar otros 2.650 usuarios rurales durante 2027. Su gerente también explicó cómo la importación de gas influye en las tarifas que pagan los usuarios.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "Cundinamarca reportó 76 % de avance en su plan de desarrollo: estas son las principales inversiones",
+  "enlace": "https://caracol.com.co/2026/12/10/cundinamarca-reporto-76-de-avance-en-su-plan-de-desarrollo-estas-son-las-principales-inversiones/",
+  "fecha": "2026-12-09T20:12:44-05:00",
+  "palabras": "",
+  "lead": "El gobernador Jorge Emilio Rey presentó el balance de gestión del departamento, con resultados en infraestructura vial, movilidad, seguridad, salud, educación y vivienda.",
+  "seccion": "politica",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "Metro de Bogotá: ¿por qué la Empresa Metro asegura que el avance de las obras es del 85,51%?",
+  "enlace": "https://caracol.com.co/2026/12/10/metro-de-bogota-por-que-la-empresa-metro-asegura-que-el-avance-de-las-obras-es-del-8551/",
+  "fecha": "2026-12-09T20:04:11-05:00",
+  "palabras": "",
+  "lead": "Tras los cuestionamientos de la Contraloría General sobre las cifras de ejecución de la Línea 1 del Metro de Bogotá, la Empresa Metro defendió la metodología con la que calcula el avance del proyecto.",
+  "seccion": "politica",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "Nuevo plan en Cartagena: inauguran pista de patinaje en el Parque Espíritu del Manglar",
+  "enlace": "https://caracol.com.co/2026/12/10/nuevo-plan-en-cartagena-inauguran-pista-de-patinaje-en-el-parque-espiritu-del-manglar/",
+  "fecha": "2026-12-09T20:00:45-05:00",
+  "palabras": "",
+  "lead": "El espacio estará disponible hasta el 10 de enero de 2027, de 5:00 p. m. a 9:00 p. m.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "La FM",
+  "titulo": "Liga Betplay, cuadrangular B última fecha: clasificado",
+  "enlace": "https://www.lafm.com.co/deportes/liga-betplay-cuadrangular-a-ultima-fecha-equipo-clasificado-final-primer-tiempo-419725",
+  "fecha": "2026-12-09T20:24:00-05:00",
+  "palabras": "Deportes,Independiente Santa Fe,Deportivo Independiente Medellín,Estadio El Campín,Liga BetPlay,Juan Fernando Quintero,Semifinales,Fútbol",
+  "lead": "Medellín llegó líder del grupo con nueve puntos. Santa Fe inició segundo con ocho puntos.",
+  "seccion": "deportes",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "La FM",
+  "titulo": "De La Espriella se pronuncia tras atentado en Pasto",
+  "enlace": "https://www.lafm.com.co/politica/presidente-abelardo-petro-farc-atentado-pasto-muertos-419730",
+  "fecha": "2026-12-09T20:07:00-05:00",
+  "palabras": "Política,Abelardo de la Espriella,atentado,Terrorismo nacional,Actos terroristas,Grupos terroristas,Farc EP,Víctimas,Fuerzas Militares",
+  "lead": "El mandatario expresó su solidaridad con las familias de las víctimas y aseguró que continuará enfrentando al narcoterrorismo, el crimen organizado y las d...",
+  "seccion": "alto",
+  "nueva": true,
+  "tambien": []
  }
 ]
