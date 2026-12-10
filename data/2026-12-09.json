@@ -4330,7 +4330,7 @@
   "palabras": "Consejo Gremial, Federación Nacional de Cafeteros",
   "lead": "El actual gerente de la Federación Nacional de Cafeteros representará a los 33 gremios de sectores como la industria, comercio, construcción, infraestructura, energía, transporte, turismo, servicios financieros y tecnología.",
   "seccion": "politica",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -4341,7 +4341,7 @@
   "palabras": "ChatGPT, Inteligencia Artificial",
   "lead": "Las medidas, desarrolladas por OpenAI junto a la organización de prevención de violencia Moonshot, se suman a protecciones ya existentes, como negativas por parte del modelo de IA.",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -4352,7 +4352,7 @@
   "palabras": "",
   "lead": "El hombre fue condenado a 85 meses y 10 días de prisión por el delito de acceso carnal abusivo con incapacidad de resistir, agravado. Los hechos ocurrieron hace más de 19 años.",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -4363,7 +4363,7 @@
   "palabras": "",
   "lead": "Las comunidades manifestaron que encontraron algunas viviendas afectadas por las balas de los ilegales; sin embargo, analizan los daños y el número exacto.",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -4374,7 +4374,7 @@
   "palabras": "",
   "lead": "Los últimos casos se registraron en los municipios de Buenavista y Pueblo Nuevo",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -4385,7 +4385,7 @@
   "palabras": "",
   "lead": "Así lo reporta el Instituto Nacional de Salud",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -4396,7 +4396,7 @@
   "palabras": "",
   "lead": "La empresa reportó avances en cobertura de gas natural y anunció que espera conectar otros 2.650 usuarios rurales durante 2027. Su gerente también explicó cómo la importación de gas influye en las tarifas que pagan los usuarios.",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -4407,7 +4407,7 @@
   "palabras": "",
   "lead": "El gobernador Jorge Emilio Rey presentó el balance de gestión del departamento, con resultados en infraestructura vial, movilidad, seguridad, salud, educación y vivienda.",
   "seccion": "politica",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -4418,7 +4418,7 @@
   "palabras": "",
   "lead": "Tras los cuestionamientos de la Contraloría General sobre las cifras de ejecución de la Línea 1 del Metro de Bogotá, la Empresa Metro defendió la metodología con la que calcula el avance del proyecto.",
   "seccion": "politica",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -4429,7 +4429,7 @@
   "palabras": "",
   "lead": "El espacio estará disponible hasta el 10 de enero de 2027, de 5:00 p. m. a 9:00 p. m.",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -4440,7 +4440,7 @@
   "palabras": "Deportes,Independiente Santa Fe,Deportivo Independiente Medellín,Estadio El Campín,Liga BetPlay,Juan Fernando Quintero,Semifinales,Fútbol",
   "lead": "Medellín llegó líder del grupo con nueve puntos. Santa Fe inició segundo con ocho puntos.",
   "seccion": "deportes",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -4451,6 +4451,292 @@
   "palabras": "Política,Abelardo de la Espriella,atentado,Terrorismo nacional,Actos terroristas,Grupos terroristas,Farc EP,Víctimas,Fuerzas Militares",
   "lead": "El mandatario expresó su solidaridad con las familias de las víctimas y aseguró que continuará enfrentando al narcoterrorismo, el crimen organizado y las d...",
   "seccion": "alto",
+  "nueva": false,
+  "tambien": []
+ },
+ {
+  "medio": "Blu Radio",
+  "titulo": "Sinuano Noche, resultado del último sorteo hoy miércoles 9 de diciembre de 2026",
+  "enlace": "https://www.bluradio.com/economia/juegos-de-azar/sinuano-noche-resultado-del-ultimo-sorteo-hoy-miercoles-9-de-diciembre-de-2026-so35",
+  "fecha": "2026-12-09T21:59:28-05:00",
+  "palabras": "Sinuano noche, Resultados del chance",
+  "lead": "El chance Sinuano Noche cuenta con una programación diaria y sus resultados se convierten en una de las consultas habituales entre los jugadores de la región Caribe colombiana.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Blu Radio",
+  "titulo": "Caribeña Noche, resultado del último sorteo hoy miércoles 9 de diciembre de 2026",
+  "enlace": "https://www.bluradio.com/economia/juegos-de-azar/caribena-noche-resultado-del-ultimo-sorteo-hoy-miercoles-9-de-diciembre-de-2026-so35",
+  "fecha": "2026-12-09T21:59:41-05:00",
+  "palabras": "Caribeña noche, Resultados del chance",
+  "lead": "El chance Caribeña Noche realiza sus sorteos en jornada nocturna. Este miércoles 9 de diciembre de 2026 los jugadores pueden consultar los resultados.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Blu Radio",
+  "titulo": "Astro Luna, resultado del último sorteo hoy miércoles 9 de diciembre de 2026",
+  "enlace": "https://www.bluradio.com/economia/juegos-de-azar/astro-luna-resultado-del-ultimo-sorteo-hoy-miercoles-9-de-diciembre-de-2026-so35",
+  "fecha": "2026-12-09T21:59:50-05:00",
+  "palabras": "Super Astro Luna, Resultados del chance",
+  "lead": "El Super Astro Luna juega todos los días, incluidos domingos y festivos. Consulte las cifras ganadoras y el signo zodiacal que acompañó la combinación de este miércoles 9 de diciembre.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Blu Radio",
+  "titulo": "De La Espriella reveló videos que vincularían a alias Muñetón a toma de rehenes en Cartagena",
+  "enlace": "https://www.bluradio.com/regiones/caribe/de-la-espriella-revelo-videos-que-vincularian-a-alias-muneton-a-toma-de-rehenes-en-cartagena-rg10",
+  "fecha": "2026-12-09T20:35:30-05:00",
+  "palabras": "Noticias de hoy, Real Cartagena, Abelardo De La Espriella",
+  "lead": "El presidente dijo, además, que todo este material probatorio será puesto a disposición de la Fiscalía General de la Nación.",
+  "seccion": "politica",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Blu Radio",
+  "titulo": "Villeta, el municipio cerca de Bogotá que supera a Cartagena y San Andrés en diciembre",
+  "enlace": "https://www.bluradio.com/turismo/el-municipio-cerca-de-bogota-que-supera-a-cartagena-y-san-andres-en-diciembre-so35",
+  "fecha": "2026-12-09T21:10:56-05:00",
+  "palabras": "Villeta, Viajes",
+  "lead": "Este destino tuvo un incremento en búsquedas de más del 80 %, dejando atrás destinos como Cali, Medellín, Cartagena, San Andrés, incluso, algunos en el exterior.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Blu Radio",
+  "titulo": "Identifican a mujer que murió por explosión de dron en Pasto: familia relató la tragedia",
+  "enlace": "https://www.bluradio.com/regiones/pacifico/identifican-a-mujer-que-murio-por-explosion-de-dron-en-pasto-familia-relato-la-tragedia-rg10",
+  "fecha": "2026-12-09T21:07:22-05:00",
+  "palabras": "",
+  "lead": "Según la información preliminar, el ataque estaba dirigido contra el presidente Abelardo de la Espriella, a propósito del consejo de seguridad que adelantaba en Nariño.",
+  "seccion": "alto",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Blu Radio",
+  "titulo": "“Socios de Petro y el heredero de las FARC me quieren matar”: De La Espriella tras ataque en Pasto",
+  "enlace": "https://www.bluradio.com/nacion/socios-de-petro-y-el-heredero-de-las-farc-me-quieren-matar-de-la-espriella-tras-ataque-en-pasto-rg10",
+  "fecha": "2026-12-09T21:20:03-05:00",
+  "palabras": "Abelardo De La Espriella, Disidencias Farc, Pasto, Gustavo Petro",
+  "lead": "El mandatario ordenó militarizar Pasto para dar con los responsables y evitar nuevos ataques contra la fuerza pública.",
+  "seccion": "politica",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Blu Radio",
+  "titulo": "Investigan la muerte de un patrullero hallado sin vida en las instalaciones de un CAI en Manizales",
+  "enlace": "https://www.bluradio.com/nacion/investigan-la-muerte-de-un-patrullero-hallado-sin-vida-en-las-instalaciones-de-un-cai-en-manizales-rg10",
+  "fecha": "2026-12-09T21:10:34-05:00",
+  "palabras": "Noticias de hoy, Manizales",
+  "lead": "A través de un comunicado, la Policía Metropolitana de Manizales confirmó el fallecimiento del uniformado, quien llevaba 19 años de servicio en la institución.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Blu Radio",
+  "titulo": "Cámara aprueba prórroga de planta temporal de la Contraloría, falta decisión del Senado",
+  "enlace": "https://www.bluradio.com/nacion/camara-aprueba-prorroga-de-planta-temporal-de-la-contraloria-falta-decision-del-senado-rg10",
+  "fecha": "2026-12-09T21:42:21-05:00",
+  "palabras": "Contraloría General, Congreso de la República",
+  "lead": "La senadora Esmeralda Hernández por su parte propuso que esta sea la última prórroga y que en nueve meses se tramite una ley para hacer permanente la planta y sus funcionarios.",
+  "seccion": "politica",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Blu Radio",
+  "titulo": "Lotería de Manizales, resultados del último sorteo hoy miércoles 9 de diciembre de 2026",
+  "enlace": "https://www.bluradio.com/economia/juegos-de-azar/loteria-de-manizales-resultados-del-ultimo-sorteo-hoy-miercoles-9-de-diciembre-de-2026-so35",
+  "fecha": "2026-12-09T21:45:47-05:00",
+  "palabras": "Lotería de Manizales, Resultado de loterías de hoy",
+  "lead": "Conozca la lista de resultados que la Lotería de Manizales realizó este miércoles 9 de diciembre de 2026 por el sorteo 4985.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Blu Radio",
+  "titulo": "Lotería del Valle, resultados del último sorteo hoy miércoles 9 de diciembre de 2026",
+  "enlace": "https://www.bluradio.com/economia/juegos-de-azar/loteria-del-valle-resultados-del-ultimo-sorteo-hoy-miercoles-9-de-diciembre-de-2026-so35",
+  "fecha": "2026-12-09T21:50:49-05:00",
+  "palabras": "Lotería del Valle, Resultado de loterías de hoy",
+  "lead": "Conozca la lista de resultados que la Lotería del Valle realizó este miércoles 9 de diciembre de 2026 por el sorteo 4878.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Blu Radio",
+  "titulo": "¿Cómo está cambiando la tecnología la forma de escuchar música y realizar llamadas?",
+  "enlace": "https://www.bluradio.com/tecnologia/como-esta-cambiando-la-tecnologia-la-forma-de-escuchar-musica-y-realizar-llamadas-so35",
+  "fecha": "2026-12-09T21:54:33-05:00",
+  "palabras": "",
+  "lead": "Uno de los avances más relevantes es la cancelación de ruido, una tecnología que reduce la percepción de sonidos externos para facilitar la escucha en espacios concurridos.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Blu Radio",
+  "titulo": "Lotería del Meta, resultados del último sorteo hoy miércoles 9 de diciembre de 2026",
+  "enlace": "https://www.bluradio.com/economia/juegos-de-azar/loteria-del-meta-resultados-del-ultimo-sorteo-hoy-miercoles-9-de-diciembre-de-2026-so35",
+  "fecha": "2026-12-09T21:59:18-05:00",
+  "palabras": "Lotería del Meta, Resultado de loterías de hoy",
+  "lead": "Todos los premios completos y el mayor que entrega 1.800 millones de pesos de la Lotería del Meta en su último sorteo 3328.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "Policía capturó a dos hombres tras hurto a turistas franceses",
+  "enlace": "https://caracol.com.co/2026/12/10/policia-capturo-a-dos-hombres-tras-hurto-a-turistas-franceses/",
+  "fecha": "2026-12-09T21:52:48-05:00",
+  "palabras": "",
+  "lead": "Uno habría robado una cadena y otro se quedó con el dije que cayó al suelo",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "“Profundamente preocupado”: Marco Rubio se pronuncia tras el atentado denunciado por De La Espriella",
+  "enlace": "https://caracol.com.co/2026/12/10/profundamente-preocupado-marco-rubio-se-pronuncia-tras-el-atentado-denunciado-por-de-la-espriella/",
+  "fecha": "2026-12-09T21:43:07-05:00",
+  "palabras": "",
+  "lead": "El secretario de Estado estadounidense manifestó que este acto no detendrá al Gobierno Trump en su lucha contra la criminalidad en la región.",
+  "seccion": "alto",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "Boyacá prohibirá el uso de celulares y otros dispositivos móviles en las aulas desde 2027",
+  "enlace": "https://caracol.com.co/2026/12/10/boyaca-prohibira-el-uso-de-celulares-y-otros-dispositivos-moviles-en-las-aulas-desde-2027/",
+  "fecha": "2026-12-09T21:42:48-05:00",
+  "palabras": "",
+  "lead": "La secretaria de Educación, Marcela Blanco, explicó las excepciones y los ajustes que deberán incorporar los colegios en sus manuales de convivencia.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "Tabla de posiciones del Grupo A de cuadrangulares: Santa Fe, segundo finalista de la Liga Colombiana",
+  "enlace": "https://caracol.com.co/2026/12/10/tabla-de-posiciones-del-grupo-a-de-cuadrangulares-santa-fe-segundo-finalista-de-la-liga-colombiana/",
+  "fecha": "2026-12-09T21:30:17-05:00",
+  "palabras": "",
+  "lead": "Independiente Santa Fe derrotó al Independiente Medellín en El Campín y se medirá con Atlético Bucaramanga en la final del segundo semestre.",
+  "seccion": "deportes",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "Las peticiones de la Cancillería sobre la financiación del modelo de pasaportes del gobierno Petro",
+  "enlace": "https://caracol.com.co/2026/12/10/las-peticiones-de-la-cancilleria-sobre-la-financiacion-del-modelo-de-pasaportes-del-gobierno-petro/",
+  "fecha": "2026-12-09T21:02:50-05:00",
+  "palabras": "",
+  "lead": "El canciller le pidió al Ministerio de Hacienda un concepto financiero sobre el modelo de pasaportes.",
+  "seccion": "politica",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "Gobernadora del Magdalena expresó solidaridad con el presidente De la Espriella tras atentado",
+  "enlace": "https://caracol.com.co/2026/12/10/gobernadora-del-magdalena-expreso-solidaridad-con-el-presidente-de-la-espriella-tras-atentado/",
+  "fecha": "2026-12-09T20:51:00-05:00",
+  "palabras": "",
+  "lead": "Margarita Guerra expresó su solidaridad con el mandatario y pidió defender la democracia, las instituciones y la vida frente a los hechos de violencia registrados en Pasto, Nariño.",
+  "seccion": "alto",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "Bogotá registra 57 personas lesionadas por pólvora: los casos aumentaron 26,7 % frente al año pasado",
+  "enlace": "https://caracol.com.co/2026/12/10/bogota-registra-57-personas-lesionadas-por-polvora-los-casos-aumentaron-267-frente-al-ano-pasado/",
+  "fecha": "2026-12-09T20:35:08-05:00",
+  "palabras": "",
+  "lead": "Con corte al 9 de diciembre de 2026, la capital reporta 57 personas lesionadas por el uso de pólvora durante la temporada decembrina.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "La FM",
+  "titulo": "Director de Nvidia, Jensen Huang, aceptó un salario de un dólar y renunció a millonarias acciones",
+  "enlace": "https://www.lafm.com.co/internacional/jensen-huang-nvidia-salario-un-dolar-acciones-regreso-direccion-ceo-419738",
+  "fecha": "2026-12-09T21:48:00-05:00",
+  "palabras": "Internacional,NVIDIA,Aumento salarial,Espía,Inteligencia,Inteligencia artificial,Venta de acciones",
+  "lead": "El director ejecutivo de Nvidia aceptó reducir su salario anual a un dólar tras regresar al cargo. Además, perdió los derechos sobre acciones que aún no se...",
+  "seccion": "internacional",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "La FM",
+  "titulo": "Último sorteo Lotería de Manizales: resultado premio mayor hoy 9 de diciembre",
+  "enlace": "https://www.lafm.com.co/sociedad/ultimo-sorteo-loteria-de-manizales-resultado-premio-mayor-hoy-9-de-diciembre-419737",
+  "fecha": "2026-12-09T21:24:00-05:00",
+  "palabras": "Sociedad,Lotería de Manizales,resultados de lotería,Juegos de azar,Coljuegos,Concurso",
+  "lead": "Ya hay número ganador del premio mayor este miércoles.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "La FM",
+  "titulo": "Alcalde de El Tarra alerta por ataque con drones: “Pedimos evacuación aérea inmediata”",
+  "enlace": "https://www.lafm.com.co/actualidad/tarra-norte-de-santander-catatumbo-ataque-drones-alcalde-pide-evacuacion-aerea-inmediata-419736",
+  "fecha": "2026-12-09T21:06:00-05:00",
+  "palabras": "Actualidad,ataque explosivo,Catatumbo,Ataque aéreo,Drones,ELN,Disidentes de las Farc,Ataque con granada",
+  "lead": "El mandatario pidió al Gobierno nacional y departamental una evacuación aérea inmediata para atender a las víctimas del ataque registrado en el barrio Prim...",
+  "seccion": "alto",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "La FM",
+  "titulo": "MinTrabajo habilita una calculadora para calcular la prima de navidad según de contrato",
+  "enlace": "https://www.lafm.com.co/economia/calculadora-mintrabajo-consultar-valor-prima-servicios-diciembre-2026-419732",
+  "fecha": "2026-12-09T21:00:00-05:00",
+  "palabras": "Economía,prima,Navidad,Ministerio del Trabajo,pago de nóminas",
+  "lead": "La herramienta del Ministerio del Trabajo permite estimar el valor de esta prestación según el salario, el tiempo laborado y la modalidad de contratación.",
+  "seccion": "politica",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "La FM",
+  "titulo": "Ya se conoce el segundo finalista de la Liga Betplay",
+  "enlace": "https://www.lafm.com.co/deportes/liga-betplay-cuadrangular-a-ultima-fecha-ya-conoce-segundo-finalista-419735",
+  "fecha": "2026-12-09T20:42:00-05:00",
+  "palabras": "Deportes,Liga BetPlay,Independiente Santa Fe,Atlético Nacional,Once Caldas,Deportivo Independiente Medellín,Bucaramanga,Juan Fernando Quintero,Fútbol",
+  "lead": "Santa Fe aprovechó la localía y pudo imponerse a Medellín con gol de Fagúndez.",
+  "seccion": "deportes",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "La FM",
+  "titulo": "Insólito penal de Fagúndez: Chaux le adivinó la intención",
+  "enlace": "https://www.lafm.com.co/deportes/insolito-penal-fagundez-sorprender-chaux-portero-dim-estuvo-atento-419731",
+  "fecha": "2026-12-09T20:40:00-05:00",
+  "palabras": "Deportes,Independiente Santa Fe,Deportivo Independiente Medellín,Liga BetPlay,Estadio El Campín,Semifinales",
+  "lead": "La jugada se dio finalizándose el primer tiempo.",
+  "seccion": "deportes",
   "nueva": true,
   "tambien": []
  }
