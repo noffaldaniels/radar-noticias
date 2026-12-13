@@ -7,7 +7,7 @@
   "palabras": "Donald Trump, Estados Unidos, Cuba",
   "lead": "Washington ha intentado durante los últimos 12 meses negociar una transición en La Habana mediante el endurecimiento de la presión económica",
   "seccion": "internacional",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -18,7 +18,7 @@
   "palabras": "Tinder, Viral",
   "lead": "En las imágenes se observa al joven sentado, tomando tranquilamente una bebida, mientras su novia le propone una actividad: escoger nombres que podrían ponerle a una futura hija.",
   "seccion": "internacional",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -29,7 +29,7 @@
   "palabras": "Resultados del chance, Chances y Loterías, Super Astro Luna",
   "lead": "El Super Astro Luna realiza sorteos todos los días, incluidos domingos y festivos. Consulte los resultados de este sábado 12 de diciembre de 2026, conozca las cifras ganadoras y el signo zodiacal que acompaña la combinación del sorteo.",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -40,7 +40,7 @@
   "palabras": "Baloto, Resultado de loterías de hoy, Loterías de hoy",
   "lead": "El acumulado de Baloto para este sábado 12 de diciembre es de $25.200 millones y el de Revancha a $4.200 millones. Consulte las balotas ganadoras del sorteo.",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -51,7 +51,7 @@
   "palabras": "",
   "lead": "El Gobierno Nacional reiteró, que ninguna institución educativa en Colombia puede negar el cupo, condicionar la matrícula ni restringir la participación de estudiantes por motivo de discapacidad. Esta directriz es de obligatorio cumplimiento tanto para colegios públicos como privados en todo el territorio nacional.",
   "seccion": "politica",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -62,7 +62,7 @@
   "palabras": "",
   "lead": "Según información preliminar, varios sicarios llegaron a su vivienda.",
   "seccion": "alto",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -73,7 +73,7 @@
   "palabras": "",
   "lead": "Después de permanecer más de un mes y medio prófugo de la justicia, fue capturado el patrullero Naumer Hernando Vergel Lozano, el quinto integrante de la Policía Nacional investigado por la muerte de Donovan Balanta, ocurrida el 20 de septiembre de 2026.",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -84,7 +84,7 @@
   "palabras": "",
   "lead": "Pese a lo establecido, las autoridades insisten en que habría una reducción de hasta el 61% de casos en comparación con el 2025 para la misma fecha",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -95,6 +95,523 @@
   "palabras": "Internacional,israel,protesta,polémica,Política internacional",
   "lead": "Cientos de simpatizantes del exprimer ministro se tomaron Tel Aviv para rechazar la nueva administración de Gadi Eisenkot.",
   "seccion": "internacional",
+  "nueva": false,
+  "tambien": []
+ },
+ {
+  "medio": "Blu Radio",
+  "titulo": "Resultado de la Lotería de Boyacá, sábado 10 de diciembre: número ganador y secos",
+  "enlace": "https://www.bluradio.com/economia/juegos-de-azar/resultado-de-la-loteria-de-boyaca-sabado-10-de-diciembre-numero-ganador-y-secos-so35",
+  "fecha": "2026-12-13T04:42:00-05:00",
+  "palabras": "Lotería de Boyacá, Resultado de loterías de hoy, Loterías de hoy",
+  "lead": "Consulte el resultado de la Lotería de Boyacá de hoy sábado 12 de diciembre de 2026. Revise el número ganador del premio mayor de $15.000 millones y secos.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Blu Radio",
+  "titulo": "Resultado Lotería del Cauca hoy sábado 10 de diciembre de 2026: número ganador",
+  "enlace": "https://www.bluradio.com/economia/juegos-de-azar/resultado-loteria-del-cauca-hoy-sabado-10-de-diciembre-de-2026-numero-ganador-so35",
+  "fecha": "2026-12-13T04:44:00-05:00",
+  "palabras": "Lotería del Cauca, Loterías de hoy, Resultado de loterías de hoy",
+  "lead": "Consulte aquí el resultado de la Lotería del Cauca de hoy sábado 12 de diciembre de 2026. Revise el número ganador del premio mayor de $8.000 millones y secos.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Blu Radio",
+  "titulo": "Piden intervención del Gobierno Nacional en Cajibío, Cauca, tras asesinato de tres campesinos",
+  "enlace": "https://www.bluradio.com/regiones/pacifico/piden-intervencion-del-gobierno-nacional-en-cajibio-cauca-tras-asesinato-de-tres-campesinos-rg10",
+  "fecha": "2026-12-13T07:34:07-05:00",
+  "palabras": "Cauca, Asesinatos, Indepaz",
+  "lead": "Las víctimas permanecieron 60 días secuestradas. Sus cuerpos fueron encontrados en diferentes municipios del Cauca.",
+  "seccion": "alto",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Blu Radio",
+  "titulo": "Seis militares muertos y cuatro heridos deja ataque del ELN con drones en Ábrego, Norte de Santander",
+  "enlace": "https://www.bluradio.com/regiones/santanderes/seis-militares-muertos-y-cuatro-heridos-deja-ataque-del-eln-con-drones-en-abrego-norte-de-santander-so35",
+  "fecha": "2026-12-13T07:01:42-05:00",
+  "palabras": "Ejército Nacional, Norte de Santander, ELN",
+  "lead": "El hecho se registró en la noche del 12 de diciembre en el sector El Molino. Las tropas fueron atacadas primero con granadas lanzadas desde drones y luego con ráfagas de fusil.",
+  "seccion": "alto",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Blu Radio",
+  "titulo": "En menos de 48 horas asesinaron otra persona en asentamiento irregular de Caucasia, Antioquia",
+  "enlace": "https://www.bluradio.com/regiones/antioquia/en-menos-de-48-horas-asesinaron-otra-persona-en-asentamiento-irregular-de-caucasia-antioquia-rg10",
+  "fecha": "2026-12-13T07:34:48-05:00",
+  "palabras": "Antioquia, Bajo Cauca, Homicidios, Noticias de hoy",
+  "lead": "Se trata de Pablo Segundo Bolaño Sotelo, reconocido por su liderazgo en la zona y quien fue ultimado por sicarios en moto.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Blu Radio",
+  "titulo": "DNI traza nuevo plan a 15 años apostando por transformarse tras escándalos en el gobierno anterior",
+  "enlace": "https://www.bluradio.com/nacion/dni-traza-nuevo-plan-a-15-anos-apostando-por-transformarse-tras-escandalos-en-el-gobierno-anterior-rg10",
+  "fecha": "2026-12-13T07:28:30-05:00",
+  "palabras": "Dirección Nacional de Inteligencia – DNI, Gustavo Petro, Gobierno nacional",
+  "lead": "Ante el desvío misional, la agencia de inteligencia del Estado se comprometió a implementar cambios que permitan recuperar su labor de velar por la seguridad nacional, sin responder a “ninguna causa personal, política o circunstancial”.",
+  "seccion": "politica",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Blu Radio",
+  "titulo": "De La Espriella advierte que perseguirá \"hasta el último rincón\" a responsables del ataque en Ábrego",
+  "enlace": "https://www.bluradio.com/nacion/de-la-espriella-advierte-que-perseguira-hasta-el-ultimo-rincon-a-responsables-del-ataque-en-abrego-so35",
+  "fecha": "2026-12-13T07:59:44-05:00",
+  "palabras": "Abelardo De La Espriella, ELN, Ejército Nacional",
+  "lead": "El atentado contra tropas del Ejército en Norte de Santander fue atribuido a integrantes del Frente Carlos Armando Cacua Guerrero del ELN. El presidente Abelardo De La Espriella, advirtió al grupo armado.",
+  "seccion": "politica",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Blu Radio",
+  "titulo": "Ataque contra cantón militar al sur de Bolívar dejó cinco soldados heridos",
+  "enlace": "https://www.bluradio.com/regiones/santanderes/ataque-contra-canton-militar-al-sur-de-bolivar-dejo-cinco-soldados-heridos-so35",
+  "fecha": "2026-12-13T08:00:53-05:00",
+  "palabras": "Bucaramanga, Bolívar, atentado terrorista, ELN",
+  "lead": "Uno de los uniformados fue trasladado a Bucaramanga por la gravedad de sus lesiones. Otros cuatro reciben atención médica.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Blu Radio",
+  "titulo": "Destruyen maquinaria al servicio del Clan del Golfo para minería ilegal en el Oriente de Antioquia",
+  "enlace": "https://www.bluradio.com/regiones/antioquia/destruyen-maquinaria-al-servicio-del-clan-del-golfo-para-mineria-ilegal-en-el-oriente-de-antioquia-rg10",
+  "fecha": "2026-12-13T08:33:59-05:00",
+  "palabras": "Antioquia, Minería Ilegal, Clan del Golfo",
+  "lead": "Las intervenciones se llevaron a cabo en Alejandría, San Luis y San San Carlos donde el grupo armado podía percibir rentas de hasta 1.300 millones de pesos al mes.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Blu Radio",
+  "titulo": "León XIV anuncia la creación de siete cardenales, los primeros de su pontificado",
+  "enlace": "https://www.bluradio.com/mundo/leon-xiv-anuncia-la-creacion-de-siete-cardenales-los-primeros-de-su-pontificado-so35",
+  "fecha": "2026-12-13T08:19:26-05:00",
+  "palabras": "Papa León XIV",
+  "lead": "El papa Pablo VI fijó el número máximo de cardenales electores en 120, y esta regla nunca se ha modificado.",
+  "seccion": "internacional",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Blu Radio",
+  "titulo": "Avenida NQS tendrá cierre total durante 30 horas: estos son los desvíos en Bogotá",
+  "enlace": "https://www.bluradio.com/regiones/bogota/avenida-nqs-tendra-cierre-total-durante-30-horas-estos-son-los-desvios-en-bogota-so35",
+  "fecha": "2026-12-13T08:51:36-05:00",
+  "palabras": "Transmilenio, Obras en Bogotá, Movilidad",
+  "lead": "Las obras en la estación Sena obligarán a cerrar un tramo de la avenida NQS en Bogotá y habilitar desvíos para los conductores.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "Incautan contrabando avaluado en más de $6.820 millones en el puerto de Buenaventura",
+  "enlace": "https://caracol.com.co/2026/12/13/incautan-contrabando-avaluado-en-mas-de-6820-millones-en-el-puerto-de-buenaventura/",
+  "fecha": "2026-12-13T08:41:40-05:00",
+  "palabras": "",
+  "lead": "La operación permitió decomisar más de 73.000 unidades de mercancía extranjera distribuidas en tres contenedores que no contaban con la documentación legal para ingresar al país",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "Rafael Santos Borré tras el título de River Plate: “Esta era la copa que me faltaba”",
+  "enlace": "https://caracol.com.co/2026/12/13/rafael-santos-borre-tras-el-titulo-de-river-plate-esta-era-la-copa-que-me-faltaba/",
+  "fecha": "2026-12-13T08:27:31-05:00",
+  "palabras": "",
+  "lead": "El colombiano, a pesar de errar su penalti en la final de la Liga de Argentina, consiguió su séptimo titulo con el Millonario.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "Dos personas resultaron heridas tras explosión en una mina en California, Santander",
+  "enlace": "https://caracol.com.co/2026/12/13/dos-personas-resultaron-heridas-tras-explosion-en-una-mina-en-california-santander/",
+  "fecha": "2026-12-13T08:24:34-05:00",
+  "palabras": "",
+  "lead": "Los heridos fueron trasladados a un centro médico en Bucaramanga.",
+  "seccion": "alto",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "Ataque contra instalaciones militares en el sur de Bolívar fue atribuido al ELN: dejó cinco heridos",
+  "enlace": "https://caracol.com.co/2026/12/13/ataque-contra-instalaciones-militares-en-el-sur-de-bolivar-fue-atribuido-al-eln-dejo-cinco-heridos/",
+  "fecha": "2026-12-13T08:08:44-05:00",
+  "palabras": "",
+  "lead": "Uno de los militares heridos tuvo que ser evacuado a Bucaramanga debido a la gravedad de sus heridas.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "“Van a responder por sus crímenes”: advirtió presidente tras atentado en Ábrego, Norte de Santander",
+  "enlace": "https://caracol.com.co/2026/12/13/van-a-responder-por-sus-crimenes-advierte-presidente-tras-atentado-en-abrego-norte-de-santander/",
+  "fecha": "2026-12-13T08:05:21-05:00",
+  "palabras": "",
+  "lead": "Abelardo De La Espriella rechazó el atentado con drones en el que seis militares perdieron la vida y otros cuatro, resultaron heridos.",
+  "seccion": "alto",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "Santa Fe vs. Bucaramanga: posibles nóminas titulares para la final hoy de Liga colombiana en Bogotá",
+  "enlace": "https://caracol.com.co/2026/12/13/santa-fe-vs-bucaramanga-posibles-nominas-titulares-para-la-final-hoy-de-liga-colombiana-en-bogota/",
+  "fecha": "2026-12-13T08:07:34-05:00",
+  "palabras": "",
+  "lead": "Conozca las novedades de ambos equipos para el primer partido de la gran final.",
+  "seccion": "deportes",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "Dieciséis lesionados deja choque entre embarcaciones cerca al embarcadero turístico de Buenaventura",
+  "enlace": "https://caracol.com.co/2026/12/13/dieciseis-lesionados-deja-choque-entre-embarcaciones-cerca-al-embarcadero-turistico-de-buenaventura/",
+  "fecha": "2026-12-13T07:09:39-05:00",
+  "palabras": "",
+  "lead": "Las autoridades adelantan investigación para determinar responsabilidades y garantizar la seguridad de los viajeros",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "Ataque con drones en Norte de Santander deja seis militares muertos y cuatro heridos",
+  "enlace": "https://caracol.com.co/2026/12/13/ataque-con-drones-en-norte-de-santander-deja-seis-militares-muertos-y-cuatro-heridos/",
+  "fecha": "2026-12-13T05:34:11-05:00",
+  "palabras": "",
+  "lead": "También se reportaron acciones terroristas en Bolívar y en el departamento de Nariño.",
+  "seccion": "alto",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "La Luna del Río cumple un año como uno de los principales atractivos turísticos de Barranquilla",
+  "enlace": "https://caracol.com.co/2026/12/13/la-luna-del-rio-cumple-un-ano-como-uno-de-los-principales-atractivos-turisticos-de-barranquilla/",
+  "fecha": "2026-12-13T07:50:29-05:00",
+  "palabras": "",
+  "lead": "Desde su apertura, el 13 de diciembre de 2025, más de 800 mil personas han disfrutado de este atractivo.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "Hospital en Caldas cierra servicios a 40.000 usuarios de Famisanar EPS por deuda de $ 5.708 millones",
+  "enlace": "https://caracol.com.co/2026/12/13/hospital-en-caldas-cierra-servicios-a-40000-usuarios-de-famisanar-eps-por-deuda-de-5708-millones/",
+  "fecha": "2026-12-13T07:44:06-05:00",
+  "palabras": "",
+  "lead": "El servicio de urgencias se sigue prestando cumpliendo la normatividad vigente.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "Cinco soldados heridos dejó un nuevo ataque con drones en el sur de Bolívar",
+  "enlace": "https://caracol.com.co/2026/12/13/un-soldado-herido-dejo-un-nuevo-ataque-con-drones-en-el-sur-de-bolivar/",
+  "fecha": "2026-12-13T07:03:51-05:00",
+  "palabras": "",
+  "lead": "El hostigamiento se presentó en medio de la noche",
+  "seccion": "alto",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "Adolescente de 15 años fue asesinada en la ciudad de Cúcuta",
+  "enlace": "https://caracol.com.co/2026/12/13/adolescente-de-15-anos-fue-asesinada-en-la-ciudad-de-cucuta/",
+  "fecha": "2026-12-13T07:28:03-05:00",
+  "palabras": "",
+  "lead": "En el hecho de sangre otra mujer resultó herida.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "Primer ‘Rematón’ de fin de año en la calle 9 de Cúcuta aumentó las ventas en un 50%",
+  "enlace": "https://caracol.com.co/2026/12/13/primer-rematon-de-fin-de-ano-en-la-calle-9-de-cucuta-aumento-las-ventas-en-un-50/",
+  "fecha": "2026-12-13T07:37:00-05:00",
+  "palabras": "",
+  "lead": "30 establecimientos comerciales participaron en la jornada.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "Las autoridades en el Quindío alertan por la modalidad de extorsión ‘Falsa Encomienda’",
+  "enlace": "https://caracol.com.co/2026/12/13/las-autoridades-en-el-quindio-alertan-por-la-modalidad-de-extorsion-falsa-encomienda/",
+  "fecha": "2026-12-13T07:12:22-05:00",
+  "palabras": "",
+  "lead": "Las autoridades en el Quindío alertan por la modalidad de extorsión ‘Falsa Encomienda’ en el marco de la temporada decembrina, intensifican las campañas de prevención en los diferentes municipios",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "Policía incautó 120 kilos de pólvora en una vivienda del barrio Rebolo, en Barranquilla",
+  "enlace": "https://caracol.com.co/2026/12/13/policia-incauto-120-kilos-de-polvora-en-una-vivienda-del-barrio-rebolo-en-barranquilla/",
+  "fecha": "2026-12-13T07:11:37-05:00",
+  "palabras": "",
+  "lead": "Presuntamente sería comercializado durante las festividades de Navidad y fin de año.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "Suben a 30 los quemados con pólvora en el Tolima tras dos nuevos casos en Ibagué",
+  "enlace": "https://caracol.com.co/2026/12/13/suben-a-30-los-quemados-con-polvora-en-el-tolima-tras-dos-nuevos-casos-en-ibague/",
+  "fecha": "2026-12-13T06:49:07-05:00",
+  "palabras": "",
+  "lead": "Las autoridades en el Tolima tienen encendidas las alarmas por un aumento del 200 % en la cifra de quemados con pólvora.",
+  "seccion": "tolima",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "Fenalco invita a comprar en Cúcuta y apoyar al comercio local durante la temporada navideña",
+  "enlace": "https://caracol.com.co/2026/12/13/fenalco-invita-a-comprar-en-cucuta-y-apoyar-al-comercio-local-durante-la-temporada-navidena/",
+  "fecha": "2026-12-13T06:48:00-05:00",
+  "palabras": "",
+  "lead": "El gremio destacó la reactivación de las ventas después del Black Friday y reportó crecimientos de hasta el 20% en algunos sectores.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "Bogotá está lista para recibir la final del fútbol profesional colombiano",
+  "enlace": "https://caracol.com.co/2026/12/13/bogota-esta-lista-para-recibir-la-final-del-futbol-profesional-colombiano/",
+  "fecha": "2026-12-13T06:30:13-05:00",
+  "palabras": "",
+  "lead": "Más de 720 uniformados acompañarán a los hinchas de Santa Fe y Bucaramanga en El Campín, además, habrá ruta segura para hinchada visitante.",
+  "seccion": "deportes",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "Consejero de Paz de Norte de Santander insiste que el Catatumbo necesita un corredor humanitario",
+  "enlace": "https://caracol.com.co/2026/12/13/consejero-de-paz-de-norte-de-santander-insiste-que-el-catatumbo-necesita-un-corredor-humanitario/",
+  "fecha": "2026-12-13T06:00:00-05:00",
+  "palabras": "",
+  "lead": "La gravedad de los ataques en El Tarra reavivó el llamado urgente para establecer un corredor humanitario en el Catatumbo.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "Nueva tecnología busca reducir hasta en 50 % los tiempos de construcción y 20 % los costos de obra",
+  "enlace": "https://caracol.com.co/2026/12/13/nueva-tecnologia-busca-reducir-hasta-en-50-los-tiempos-de-construccion-y-20-los-costos-de-obra/",
+  "fecha": "2026-12-13T05:56:47-05:00",
+  "palabras": "",
+  "lead": "Con el aumento de las temperaturas extremas y las variaciones climáticas, el aislamiento térmico será una de las características más valoradas en la construcción en Colombia hacia 2027. Esta nueva tecnología que se impone en el país reduce la transferencia de calor entre el exterior y el interior de las edificaciones, por lo que puede implementarse tanto en climas cálidos como fríos. Además, es sismo resistente y de bajo costo.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "Donald Trump dice que todavía no piensa en una acción militar contra Cuba",
+  "enlace": "https://caracol.com.co/2026/12/13/donald-trump-dice-que-todavia-no-piensa-en-una-accion-militar-contra-cuba/",
+  "fecha": "2026-12-13T04:20:49-05:00",
+  "palabras": "",
+  "lead": "Las declaraciones del presidente se producen después de que la revista estadounidense The Atlantic publicara una exclusiva en la que asegura, citando a seis fuentes familiarizadas con la planificación, que la Casa Blanca contempla una operación militar destinada a cambiar la cúpula dirigente de Cuba.",
+  "seccion": "internacional",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "Alcalde de Ipiales anuncia medidas de seguridad y recompensa luego de atentado contra CAI",
+  "enlace": "https://caracol.com.co/2026/12/13/alcalde-de-ipiales-anuncia-medidas-de-seguridad-y-recompensa-luego-de-atentado-contra-cai/",
+  "fecha": "2026-12-13T03:50:48-05:00",
+  "palabras": "",
+  "lead": "El hecho dejó seis personas lesionadas. Dos personas fueron dadas de alta, una permanece en observación, otra está en proceso de remisión a otra institución y dos continúan bajo valoración médica.",
+  "seccion": "alto",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "Nuevamente atacan la Base Militar San Lucas y el Batallón en Santa Rosa Sur de Bolívar",
+  "enlace": "https://caracol.com.co/2026/12/13/nuevamente-atacan-la-base-militar-san-lucas-y-el-batallon-en-santa-rosa-del-sur-en-bolivar/",
+  "fecha": "2026-12-13T02:24:09-05:00",
+  "palabras": "",
+  "lead": "No se conoce un reporte oficial de personas lesionadas.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "¿Por qué las empresas siguen perdiendo dinero en el servicio al cliente?: conozca los detalles",
+  "enlace": "https://caracol.com.co/2026/12/13/por-que-las-empresas-siguen-perdiendo-dinero-en-el-servicio-al-cliente-conozca-los-detalles/",
+  "fecha": "2026-12-13T00:47:27-05:00",
+  "palabras": "",
+  "lead": "La Asociación Colombiana de Ingenieros de Sistemas (ACIS) estima que entre el 40% y el 60% del gasto en ciertos procesos con IA puede resultar innecesario por implementaciones deficientes, instrucciones mal estructuradas, falta de contexto y ausencia de un caso de negocio claro.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "Sebastián López alerta sobre la alianza Petro–Claudia López para elecciones regionales en 2027",
+  "enlace": "https://caracol.com.co/2026/12/13/sebastian-lopez-alerta-sobre-la-alianza-petroclaudia-lopez-para-elecciones-regionales-en-2027/",
+  "fecha": "2026-12-13T00:39:21-05:00",
+  "palabras": "",
+  "lead": "El expresidente del Concejo de Medellín advierte que, tras perder la Presidencia, el petrismo va por alcaldías y gobernaciones",
+  "seccion": "politica",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "La FM",
+  "titulo": "Asesinan en la cárcel La Picota de Bogotá a alias ‘Kike’",
+  "enlace": "https://www.lafm.com.co/orden-publico/asesinan-en-la-carcel-la-picota-de-bogota-a-alias-kike-senalado-jefe-de-la-banda-los-del-sur-420061",
+  "fecha": "2026-12-13T08:20:00-05:00",
+  "palabras": "Orden Público,Homicidios,Asesinado,Cárcel La Picota,Sicarios,organizaciones criminales,estructuras criminales,actividad criminal,Delincuentes capturados,Fiscalía General de la Nación,Inpec",
+  "lead": "Jorge Enrique Rincón Riaño cumplía una condena de 45 años de prisión y fue atacado con armas blancas por otros internos en el área de sanidad, pocos minuto...",
+  "seccion": "alto",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "La FM",
+  "titulo": "Trabajar en el Inpec se convirtió en una ruleta rusa",
+  "enlace": "https://www.lafm.com.co/orden-publico/inpec-barranquilla-sicarios-guardian-ataque-atentado-420060",
+  "fecha": "2026-12-13T08:12:00-05:00",
+  "palabras": "Orden Público,Inpec,atentado,Barranquilla,Atlántico",
+  "lead": "La violencia persigue a los guardianes del Inpec: sicarios asesinaron a la hermana de un dragoneante en Barranquilla",
+  "seccion": "internacional",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "La FM",
+  "titulo": "\"Las auditorías siempre son bienvenidas\": Augusto Beltrán, nuevo presidente de Fedegán",
+  "enlace": "https://www.lafm.com.co/economia/fedegan-nuevo-presidente-augusto-beltran-auditoria-forense-fondo-ganadero-lafaurie-420058",
+  "fecha": "2026-12-13T07:57:00-05:00",
+  "palabras": "Economía,Fedegan,Ganaderos,ganadería,Exportaciones,productos agropecuarios,Producción de Leche,Ministerio de agricultura",
+  "lead": "En entrevista con La FM Fin de Semana, Augusto Beltrán Segrera, el nuevo presidente se refirió a los principales retos de su gestión, entre ellos la unidad...",
+  "seccion": "politica",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "La FM",
+  "titulo": "Turista fue arrollado por una lancha en playas de Cartagena",
+  "enlace": "https://www.lafm.com.co/actualidad/cartagena-turista-arrollado-lancha-playas-420056",
+  "fecha": "2026-12-13T07:51:00-05:00",
+  "palabras": "Actualidad,Playas,Cartagena,alcaldía de cartagena,Dumek Turbay,Lancha",
+  "lead": "El alcalde de Cartagena, Dumek Turbay, informó que un turista fue arrollado por una lancha en Playa Blanca.",
+  "seccion": "politica",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "La FM",
+  "titulo": "Ataque con drones en Bolívar deja cinco soldados heridos",
+  "enlace": "https://www.lafm.com.co/orden-publico/cinco-heridos-atentado-drones-eln-santa-rosa-sur-bolivar-ejercito-colombia-420051",
+  "fecha": "2026-12-13T07:44:00-05:00",
+  "palabras": "Orden Público,Bolívar,Ejército Nacional,Drones,ataque explosivo,Ataque a uniformados,ELN,Heridos,Bucaramanga,Fuerzas Militares",
+  "lead": "Uno de los militares heridos fue trasladado hacia un centro médico en Bucaramanga debido a la gravedad de las heridas.",
+  "seccion": "alto",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "La FM",
+  "titulo": "Gobierno nacional defiende su ofensiva contra la violencia",
+  "enlace": "https://www.lafm.com.co/politica/colombia-viceministro-interior-respaldo-gobierno-420053",
+  "fecha": "2026-12-13T07:19:00-05:00",
+  "palabras": "Política,Viceministro del Interior,Huila,Gobierno,Colombia",
+  "lead": "El viceministro hizo un llamado a rodear al presidente de la república y respaldar las medidas encaminadas a defender la democracia.",
+  "seccion": "politica",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "La FM",
+  "titulo": "Legalizan captura del quinto policía implicado en la muerte de Donovan Balanta",
+  "enlace": "https://www.lafm.com.co/orden-publico/donovan-balanta-muerte-bogota-policias-capturados-420052",
+  "fecha": "2026-12-13T06:52:00-05:00",
+  "palabras": "Orden Público,Homicidios,imputan cargos,Asesinado,violaciones,Víctimas,Delincuentes capturados,Órdenes de captura,Funcionarios denunciados,investigados,Defensoría del Pueblo",
+  "lead": "El patrullero Nahumer Hernando Vergel Lozano, quien permaneció prófugo desde octubre, deberá responder por los delitos de homicidio agravado y tortura agra...",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "La FM",
+  "titulo": "Seis militares muertos y cuatro heridos en ataque en Ábrego",
+  "enlace": "https://www.lafm.com.co/orden-publico/seis-militares-asesinados-cuatro-heridos-ataques-drones-ejercito-colombia-420050",
+  "fecha": "2026-12-13T06:41:00-05:00",
+  "palabras": "Orden Público,Drones,atentado,ataque explosivo,Ejército Nacional,Ataque a uniformados,Muertos,Norte de Santander,Catatumbo,ELN,disidencias,Ministerio de Defensa",
+  "lead": "Este es el tercer ataque con drones explosivos en lo corrido de esta semana, por lo cual se mantiene la alerta en todo el departamento.",
+  "seccion": "alto",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "La FM",
+  "titulo": "Final Liba Betplay: Santa Fe recibe a Bucaramanga en Bogotá",
+  "enlace": "https://www.lafm.com.co/deportes/final-liga-betplay-santa-fe-recibe-a-bucaramanga-420049",
+  "fecha": "2026-12-13T04:16:00-05:00",
+  "palabras": "Deportes,Liga BetPlay,Independiente Santa Fe,Atlético Bucaramanga,final",
+  "lead": "Los Cardenales iniciará de locales y requerirán sumar para asegurar ventaja en la gran final que se dará en el Américo Montanini de Bucaramanga.",
+  "seccion": "deportes",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "La FM",
+  "titulo": "Seis heridos tras atentado contra CAI en Ipiales, Nariño",
+  "enlace": "https://www.lafm.com.co/orden-publico/sube-cifra-heridos-ataque-ipiales-420048",
+  "fecha": "2026-12-13T03:03:00-05:00",
+  "palabras": "Orden Público,Ataque a la fuerza publica,explosión,Ipiales,Heridos",
+  "lead": "Entre los pacientes atendidos hay dos menores de edad.",
+  "seccion": "alto",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "La FM",
+  "titulo": "INS pide investigar irregularidades en contratación",
+  "enlace": "https://www.lafm.com.co/actualidad/ins-reporta-hallazgos-contratacion-420047",
+  "fecha": "2026-12-13T02:20:00-05:00",
+  "palabras": "Actualidad,Irregularidades en contratos,Corrupción,Gustavo Petro,Investigaciones",
+  "lead": "Las denuncias ya fueron interpuestas ante los entes de control para investigar los hechos.",
+  "seccion": "politica",
   "nueva": true,
   "tambien": []
  }
