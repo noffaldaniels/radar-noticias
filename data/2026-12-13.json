@@ -2911,7 +2911,7 @@
   "palabras": "Atlético Bucaramanga, Bucaramanga, Independiente Santa Fe, Santander, Blu Radio, Noticias de hoy, Fútbol, Federación Colombiana de Fútbol,  Bucaramanga",
   "lead": "on goles de Fabry Castro y Emerson Batalla, el conjunto santandereano tomó ventaja en la serie final.",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -2921,6 +2921,39 @@
   "fecha": "2026-12-13T21:20:00-05:00",
   "palabras": "",
   "lead": "El campeón de la Liga Colombiana 2026-2 se conocerá el próximo miércoles 16 de diciembre, cuando Bucaramanga y Santa Fe disputen el partido definitivo en suelo santandereano.",
+  "seccion": "otras",
+  "nueva": false,
+  "tambien": []
+ },
+ {
+  "medio": "Blu Radio",
+  "titulo": "Salario mínimo 2027: esta es la fecha límite para que el Gobierno anuncie el aumento en Colombia",
+  "enlace": "https://www.bluradio.com/economia/salario-minimo-2027-esta-es-la-fecha-limite-para-que-el-gobierno-anuncie-el-aumento-en-colombia-so35",
+  "fecha": "2026-12-13T21:40:49-05:00",
+  "palabras": "Salario mínimo, Gobierno nacional, Aumento del salario mínimo, de cuánto es el Salario mínimo 2027, en cuánto quedó el Salario mínimo 2027, fecha límite para definir el Salario mínimo 2027",
+  "lead": "La Ley 278 de 1996 contempla los plazos que deben seguir los representantes del Gobierno, los empresarios y las centrales obreras durante la negociación del salario mínimo 2027.",
+  "seccion": "politica",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "“Dimos un paso, pero falta otro”: Peirano tras la victoria de Bucaramanga sobre Santa Fe en la final",
+  "enlace": "https://caracol.com.co/2026/12/14/dimos-un-paso-pero-falta-otro-peirano-tras-la-victoria-de-bucaramanga-sobre-santa-fe-en-la-final/",
+  "fecha": "2026-12-13T21:51:49-05:00",
+  "palabras": "",
+  "lead": "El entrenador destacó el comportamiento defensivo de su equipo y aseguró que las derrotas durante los cuadrangulares le dejaron aprendizajes.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "“Los hinchas de Santa Fe deben estar dolidos como nosotros, solo queda confiar y pelearla”: Repetto",
+  "enlace": "https://caracol.com.co/2026/12/14/los-hinchas-de-santa-fe-deben-estar-dolidos-como-nosotros-solo-queda-confiar-y-pelearla-repetto/",
+  "fecha": "2026-12-13T21:49:45-05:00",
+  "palabras": "",
+  "lead": "El entrenador de Independiente Santa Fe aceptó que su equipo jugó un segundo tiempo muy flojo y por ello el Atlético Bucaramanga tomó ventaja en la final.",
   "seccion": "otras",
   "nueva": true,
   "tambien": []
