@@ -321,6 +321,13 @@
    "quien": "Periodista de Mañanas Blu",
    "que": "No han convocado todavía a sesiones extraordinarias, ¿cierto? No, señor, no han convocado, no conocemos de un llamado para sesiones extraordinarias.",
    "resaltar": false
+  },
+  {
+   "medio": "Caracol Radio",
+   "hora": "06:40",
+   "quien": "Oscar Darío Pérez, Representante a la Cámara por Antioquia, Centro Democrático",
+   "que": "Confirmó la votación de la reforma tributaria en el Congreso con 33 votos a favor, 10 en contra y 4 ausencias, y que la bancada del Centro Democrático votó en contra debido al impacto en la economía y a la postura sobre la sobretasa a la renta.",
+   "resaltar": true
   }
  ],
  "avisos": [
