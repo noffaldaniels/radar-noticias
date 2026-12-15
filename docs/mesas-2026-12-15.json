@@ -174,6 +174,27 @@
    "quien": "Periodista de Mañanas Blu",
    "que": "Presidente Gustavo Petro anuncia recorte de más de 3,2 billones de pesos en el gasto público para el próximo año.",
    "resaltar": false
+  },
+  {
+   "medio": "Caracol Radio",
+   "hora": "06:02",
+   "quien": "Periodista de 6AM con Julio Sánchez Cristo",
+   "que": "Reportó que la detonación de un artefacto explosivo durante un concierto en el polideportivo de Inzá, Cauca, dejó más de 40 personas heridas, sin reportar víctimas fatales preliminarmente.",
+   "resaltar": false
+  },
+  {
+   "medio": "Caracol Radio",
+   "hora": "06:03",
+   "quien": "Julio Sánchez Cristo, director de 6AM",
+   "que": "Reveló que la bancada del Centro Democrático recibió la orden directa de votar en bloque y positivo la reforma tributaria del Gobierno, impartida por Gabriel Vallejo y Honorio Enríquez por disposición del expresidente Álvaro Uribe.",
+   "resaltar": true
+  },
+  {
+   "medio": "Caracol Radio",
+   "hora": "06:04",
+   "quien": "Julio Sánchez Cristo, director de 6AM",
+   "que": "Detalló que la votación interna del Centro Democrático para apoyar la ponencia del Gobierno cerró con 33 votos por el 'sí', 10 por votar en 'libertad' y 4 ausentes, asegurando 47 votos de bancada.",
+   "resaltar": true
   }
  ],
  "avisos": [
