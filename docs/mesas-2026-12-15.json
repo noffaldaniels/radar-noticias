@@ -237,6 +237,27 @@
    "quien": "Periodista de 6AM con Julio Sánchez Cristo",
    "que": "Embajadores y cónsules recibieron mensaje directamente desde el grupo de información y prensa de la Cancillería.",
    "resaltar": false
+  },
+  {
+   "medio": "Blu Radio",
+   "hora": "06:11",
+   "quien": "Abelardo de la Espriella, presidente de la República",
+   "que": "Anunció la ruptura de relaciones diplomáticas con Cuba y Nicaragua, dando 24 horas a sus diplomáticos para salir del país. Asimismo, señaló que busca reducir el Estado en un 40% mediante facultades especiales y reincorporar uniformados retirados para cubrir un déficit de 60.000 militares y 40.000 policías.",
+   "resaltar": false
+  },
+  {
+   "medio": "Blu Radio",
+   "hora": "06:14",
+   "quien": "Carlos Meisel, congresista del Centro Democrático",
+   "que": "Expresó que a su colectividad le interesa moderar la sobretasa corporativa contemplada en la ley de rescate fiscal. También manifestó preocupación por la no deducción de dependientes en el impuesto de renta de personas naturales.",
+   "resaltar": true
+  },
+  {
+   "medio": "Blu Radio",
+   "hora": "06:15",
+   "quien": "Jaime Alberto Cabal, presidente de Fenalco",
+   "que": "Presentó la contrapropuesta de los empresarios para el incremento del salario mínimo en 8,86%, mejorando un 30,8% su oferta inicial. Por su parte, las centrales obreras redujeron su propuesta del 16% al 14,4%.",
+   "resaltar": false
   }
  ],
  "avisos": [
