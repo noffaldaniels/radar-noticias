@@ -83,6 +83,27 @@
    "quien": "Alejandro Éder, alcalde de Cali",
    "que": "Hizo un llamado al Gobierno Nacional y a la Fuerza Pública para recuperar el control territorial en el norte del Cauca y sur del Valle, alertando por la masacre en Padilla, a solo 35 kilómetros de Cali.",
    "resaltar": false
+  },
+  {
+   "medio": "Blu Radio",
+   "hora": "05:42",
+   "quien": "Periodista de Mañanas Blu",
+   "que": "Se radicó la ponencia para segundo debate de la ley de ajuste fiscal sin la firma del Centro Democrático; el texto incluye IVA del 19 % a sueros comerciales, nuevo cobro en la luz desde julio y mantiene el desmonte de subsidios al diésel y al SOAT.",
+   "resaltar": true
+  },
+  {
+   "medio": "Blu Radio",
+   "hora": "05:45",
+   "quien": "Nicolás Barguil, Presidente de la Cámara",
+   "que": "Anunció que la Ley de Rescate entra en su recta final con mensaje de urgencia y anticipó que muy probablemente se convocará a sesiones extraordinarias para culminar su trámite.",
+   "resaltar": false
+  },
+  {
+   "medio": "Blu Radio",
+   "hora": "05:46",
+   "quien": "Sofía Vargas, Periodista de Mañanas Blu",
+   "que": "Informó que la brecha en la negociación del salario mínimo se sitúa en $97.000 (5,54 puntos porcentuales), con una propuesta de incremento de los empresarios del 8,86 % frente a una exigencia del 14,4 % de las centrales obreras.",
+   "resaltar": false
   }
  ],
  "avisos": []
