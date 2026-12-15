@@ -104,6 +104,20 @@
    "quien": "Sofía Vargas, Periodista de Mañanas Blu",
    "que": "Informó que la brecha en la negociación del salario mínimo se sitúa en $97.000 (5,54 puntos porcentuales), con una propuesta de incremento de los empresarios del 8,86 % frente a una exigencia del 14,4 % de las centrales obreras.",
    "resaltar": false
+  },
+  {
+   "medio": "Caracol Radio",
+   "hora": "05:40",
+   "quien": "Periodista de 6AM con Julio Sánchez Cristo",
+   "que": "De 136 personas capturadas en Santander durante la operación 'Mano de Hierro', 49 recibieron medida de aseguramiento y 34 quedaron en libertad por falta de pruebas contundentes de la Fiscalía.",
+   "resaltar": false
+  },
+  {
+   "medio": "Caracol Radio",
+   "hora": "05:42",
+   "quien": "Periodista de 6AM con Julio Sánchez Cristo",
+   "que": "Soldados del Gaula Militar Tolima, el CTI y la Policía capturaron en el norte del departamento a cuatro integrantes del Bloque Magdalena Medio del Clan del Golfo. Los capturados cobraban extorsiones de hasta 30 millones de pesos mensuales a comerciantes, ganaderos y cafeteros.",
+   "resaltar": true
   }
  ],
  "avisos": []
