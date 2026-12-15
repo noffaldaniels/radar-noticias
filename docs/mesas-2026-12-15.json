@@ -195,6 +195,27 @@
    "quien": "Julio Sánchez Cristo, director de 6AM",
    "que": "Detalló que la votación interna del Centro Democrático para apoyar la ponencia del Gobierno cerró con 33 votos por el 'sí', 10 por votar en 'libertad' y 4 ausentes, asegurando 47 votos de bancada.",
    "resaltar": true
+  },
+  {
+   "medio": "La FM",
+   "hora": "06:11",
+   "quien": "Miller Arias, periodista de Noticias La FM con Juan Lozano",
+   "que": "Reportó un ataque con explosión y disparos en el polideportivo de Inzá (Cauca) durante el cierre de la versión 62 de sus ferias, dejando una cifra superior a 60 heridos trasladados a Popayán y La Plata (Huila).",
+   "resaltar": false
+  },
+  {
+   "medio": "La FM",
+   "hora": "06:12",
+   "quien": "Paula Quintero, periodista de Noticias La FM con Juan Lozano",
+   "que": "Informó que el presidente Abelardo de la Espriella rompió formalmente relaciones diplomáticas con Cuba y Nicaragua, otorgando 24 horas a sus diplomáticos para salir de Colombia por violaciones de derechos humanos y cobijo a criminales.",
+   "resaltar": false
+  },
+  {
+   "medio": "La FM",
+   "hora": "06:14",
+   "quien": "Iván Cancino, ministro de Justicia",
+   "que": "Confirmó que avanza a tiempo récord la solicitud de extradición a Estados Unidos de las 4 personas capturadas por el atentado contra el presidente, vinculadas a una red narcoterrorista y a movimientos de drones fuera de Colombia.",
+   "resaltar": false
   }
  ],
  "avisos": [
