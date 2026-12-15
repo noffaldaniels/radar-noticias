@@ -118,6 +118,27 @@
    "quien": "Periodista de 6AM con Julio Sánchez Cristo",
    "que": "Soldados del Gaula Militar Tolima, el CTI y la Policía capturaron en el norte del departamento a cuatro integrantes del Bloque Magdalena Medio del Clan del Golfo. Los capturados cobraban extorsiones de hasta 30 millones de pesos mensuales a comerciantes, ganaderos y cafeteros.",
    "resaltar": true
+  },
+  {
+   "medio": "La FM",
+   "hora": "05:50",
+   "quien": "Juan Camilo Amansarade, secretario de Seguridad de Medellín",
+   "que": "Reportó la expulsión del país de 89 ciudadanos extranjeros, en su mayoría venezolanos, tras un megaoperativo de control migratorio en el que se detectó que 41 de ellos registraban antecedentes por homicidio, hurto, extorsión y receptación.",
+   "resaltar": false
+  },
+  {
+   "medio": "La FM",
+   "hora": "05:51",
+   "quien": "Gustavo Petro, expresidente de la República",
+   "que": "Denunció que las aerolíneas Clic y Satena le impidieron viajar a Quibdó por figurar en la lista Clinton (OFAC) y solicitó interponer una denuncia penal por presunto abuso de poder contra el director de la Aeronáutica Civil.",
+   "resaltar": false
+  },
+  {
+   "medio": "La FM",
+   "hora": "05:54",
+   "quien": "James Padilla García, alcalde de Armenia",
+   "que": "Informó la ejecución de 800 mejoramientos de vivienda con 32.000 millones de pesos propios, dentro del plan del Gobierno Nacional que asignará 30.000 mejoramientos con una inversión aproximada de 700.000 millones de pesos para seis departamentos afectados por sismo.",
+   "resaltar": false
   }
  ],
  "avisos": [
