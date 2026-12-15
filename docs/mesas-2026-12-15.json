@@ -41,6 +41,27 @@
    "quien": "Esmeralda, periodista de 6AM con Julio Sánchez Cristo",
    "que": "Informó que más de 50 núcleos familiares se han desplazado hacia Ocaña huyendo de ataques armados en municipios como El Tarra, Tibú y El Carmen. Reportó además que en Norte de Santander ya se contabilizan 75 ataques con drones en medio del conflicto entre el ELN y las FARC.",
    "resaltar": false
+  },
+  {
+   "medio": "La FM",
+   "hora": "05:32",
+   "quien": "Donald Trump, presidente de Estados Unidos",
+   "que": "Aseguró que Rusia y Ucrania buscan lograr un acuerdo de paz y anunció un cese de hostilidades por tres días durante la Navidad.",
+   "resaltar": false
+  },
+  {
+   "medio": "La FM",
+   "hora": "05:34",
+   "quien": "Delcy Rodríguez, presidenta encargada de Venezuela",
+   "que": "Firmó un decreto de indulto presidencial que beneficia a más de 1.000 personas procesadas o condenadas, de las cuales más de 300 estaban privadas de la libertad y más de 200 recibirán medidas adicionales.",
+   "resaltar": false
+  },
+  {
+   "medio": "La FM",
+   "hora": "05:38",
+   "quien": "Iván Cancino, ministro de Justicia",
+   "que": "Anunció el inicio del trámite para extraditar a cuatro de los cinco capturados por el fallido atentado contra el presidente Abelardo de la Espriella, ocurrido en Pasto el 9 de diciembre.",
+   "resaltar": false
   }
  ],
  "avisos": []
