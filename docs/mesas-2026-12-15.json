@@ -20,6 +20,27 @@
    "quien": "Periodista de Mañanas Blu",
    "que": "El Gobierno anunció un nuevo recorte de 3.2 billones de pesos al gasto público para alcanzar un ajuste acumulado de 17 billones, con la meta de reducir el Estado en un 40 %.",
    "resaltar": false
+  },
+  {
+   "medio": "Caracol Radio",
+   "hora": "05:31",
+   "quien": "Julio Sánchez Cristo, director de 6AM con Julio Sánchez Cristo",
+   "que": "Informó que la Corte Constitucional negó la solicitud de Colpensiones de aplazar la reforma pensional a 2028, ratificando su entrada en vigencia para el 1 de abril. Advirtió que, según advirtió la propia entidad a la Corte, 52 de los 84 requerimientos tecnológicos y operativos aún no están implementados.",
+   "resaltar": false
+  },
+  {
+   "medio": "Caracol Radio",
+   "hora": "05:34",
+   "quien": "Brandon, periodista de 6AM con Julio Sánchez Cristo",
+   "que": "Reportó que 14 personas fueron asesinadas en Padilla, Cauca, en un ataque atribuido por el Ministerio de Defensa al frente Dagoberto Ramos de las disidencias de alias 'Iván Mordisco'. La zona fue militarizada y las autoridades ofrecieron una recompensa de hasta 100 millones de pesos.",
+   "resaltar": false
+  },
+  {
+   "medio": "Caracol Radio",
+   "hora": "05:35",
+   "quien": "Esmeralda, periodista de 6AM con Julio Sánchez Cristo",
+   "que": "Informó que más de 50 núcleos familiares se han desplazado hacia Ocaña huyendo de ataques armados en municipios como El Tarra, Tibú y El Carmen. Reportó además que en Norte de Santander ya se contabilizan 75 ataques con drones en medio del conflicto entre el ELN y las FARC.",
+   "resaltar": false
   }
  ],
  "avisos": []
