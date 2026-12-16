@@ -7,7 +7,7 @@
   "palabras": "MiLoto",
   "lead": "Resultado MiLoto sorteo 659 del martes 15 de diciembre de 2026: números ganadores y nuevo acumulado de $230 millones",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -18,7 +18,7 @@
   "palabras": "",
   "lead": "El pronunciamiento se produjo luego de las declaraciones y cuestionamientos difundidos en redes sociales sobre el futuro de los terrenos vinculados a estos acuerdos, suscritos durante 2024 por un valor conjunto de $710.000 millones.",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -29,7 +29,7 @@
   "palabras": "",
   "lead": "La bancada del Pacto Histórico tuvo varios encontronazos con los ministros y altos funcionarios del Gobierno que asistieron al debate.",
   "seccion": "politica",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -40,7 +40,7 @@
   "palabras": "",
   "lead": "El partido liderado por Juan Fernando Cristo prepara alianzas con sectores progresistas para las elecciones territoriales de 2027.",
   "seccion": "politica",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -51,7 +51,7 @@
   "palabras": "",
   "lead": "La proyección de recaudo se redujo de $80 billones a $53 billones",
   "seccion": "politica",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -62,7 +62,7 @@
   "palabras": "",
   "lead": "El Ministerio de Relaciones Exteriores mantendrá sus funciones administrativas.",
   "seccion": "politica",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -73,7 +73,7 @@
   "palabras": "",
   "lead": "El Abelardo De La Espriella presentó el reporte junto al secretario jurídico de la Presidencia, Andrés Barreto González.",
   "seccion": "politica",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -84,6 +84,28 @@
   "palabras": "Orden Público,Fiscalía General de la Nación,Narcotráfico,Verónica Alcocer,Investigaciones,Indagación preliminar,Acusaciones,Abogados,interceptaciones telefónicas,Estupefacientes,investigados",
   "lead": "La Fiscalía abrió investigación por presunto narcotráfico contra Verónica Alcocer tras señalamientos de Eva Ferrer; su abogado niega y critica pruebas.",
   "seccion": "otras",
+  "nueva": false,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "Gobierno cita al Congreso a sesiones extras para discutir Ley de Rescate Fiscal y Autonomía del CNE",
+  "enlace": "https://caracol.com.co/2026/12/16/gobierno-cita-al-congreso-a-sesiones-extras-para-discutir-ley-de-rescate-fiscal-y-autonomia-del-cne/",
+  "fecha": "2026-12-16T00:57:44-05:00",
+  "palabras": "",
+  "lead": "Senado y Cámara están citados del 17 al 21 de diciembre para avanzar en dos iniciativas del interés del gobierno.",
+  "seccion": "politica",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "La FM",
+  "titulo": "Ley de Rescate Fiscal no avanza en el Congreso",
+  "enlace": "https://www.lafm.com.co/economia/ley-rescate-fiscal-debate-congreso-quorum-420385",
+  "fecha": "2026-12-16T00:25:00-05:00",
+  "palabras": "Economía,Resultados Registraduría 2023,medidas fiscales,Senado de la República,Reforma tributaria,Congreso de la República,Centro Democrático,Ministerio de Hacienda y Crédito Público,Recaudo tributario,Beneficios tributarios,debate político",
+  "lead": "Las diferencias entre congresistas y las dificultades para reunir el cuórum retrasaron la discusión del proyecto.",
+  "seccion": "politica",
   "nueva": true,
   "tambien": []
  }
