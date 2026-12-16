@@ -3153,7 +3153,7 @@
   "palabras": "Noticias de hoy, Sincelejo",
   "lead": "La captura del mandatario municipal se produce en el marco de las indagaciones que adelantan las autoridades para establecer posibles responsabilidades en la celebración y ejecución de estos contratos.",
   "seccion": "politica",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -3164,7 +3164,7 @@
   "palabras": "",
   "lead": "En los hechos también habría sido mencionado Sneyder Pinilla, protagonista del escándalo de corrupción de la UNGRD, quien presuntamente se habría reunido con Bolaños en una cárcel.",
   "seccion": "politica",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -3174,6 +3174,61 @@
   "fecha": "2026-12-16T14:44:00-05:00",
   "palabras": "Entretenimiento,Zipaquirá,Catedral de sal de Zipaquirá,Diciembre,Navidad,Gastronomía,artesanías,Novena de Aguinaldos,Eventos presenciales,sector turístico",
   "lead": "Bazar Zipa 2026 llega del 16 al 20 dic. a Zipaquirá: más de 40 emprendimientos, música y novenas, meta 30.000 visitantes y ruta a la Catedral de Sal.",
+  "seccion": "otras",
+  "nueva": false,
+  "tambien": []
+ },
+ {
+  "medio": "Blu Radio",
+  "titulo": "Mujer atentó contra su propia vida tras encontrar a su hijo muerto en Envigado, Antioquia",
+  "enlace": "https://www.bluradio.com/regiones/antioquia/mujer-atento-contra-su-propia-vida-tras-encontrar-a-su-hijo-muerto-en-envigado-antioquia-rg10",
+  "fecha": "2026-12-16T15:13:19-05:00",
+  "palabras": "Antioquia, Noticias de hoy, Envigado",
+  "lead": "La mujer ingirió un jarabe y pastillas por lo que fue trasladada a un centro asistencial donde permanece bajo observación médica.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "Capturaron a Yahir Acuña, alcalde de Sincelejo, por presuntas denuncias en contratación de bomberos",
+  "enlace": "https://caracol.com.co/2026/12/16/capturaron-a-yahir-acuna-alcalde-de-sincelejo-por-presuntas-denuncias-en-contratacion-de-bomberos/",
+  "fecha": "2026-12-16T15:02:41-05:00",
+  "palabras": "",
+  "lead": "La Fiscalía General de la Nación confirmó su captura por presuntas irregularidades en el manejo de $6.146 millones correspondientes a la sobretasa bomberil",
+  "seccion": "politica",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "Embajada de Corea del Sur rinde homenaje a veteranos colombianos que lucharon en los años 50",
+  "enlace": "https://caracol.com.co/2026/12/16/embajada-de-corea-del-sur-rinde-homenaje-a-veteranos-colombianos-que-lucharon-en-los-50s/",
+  "fecha": "2026-12-16T15:05:24-05:00",
+  "palabras": "",
+  "lead": "El reconocimiento exaltó el sacrificio de ocho veteranos antioqueños que participaron en el conflicto de los años cincuenta. Durante la ceremonia se entregó la medalla “Embajador de la Paz” y se destacó la histórica alianza entre Colombia y Corea del Sur.",
+  "seccion": "politica",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "Gobernación de Bolívar entregó cuatro vías pavimentadas en El Pozón y La Candelaria",
+  "enlace": "https://caracol.com.co/2026/12/16/gobernacion-de-bolivar-entrego-cuatro-vias-pavimentadas-en-el-pozon-y-la-candelaria/",
+  "fecha": "2026-12-16T15:05:46-05:00",
+  "palabras": "",
+  "lead": "Las obras representaron una inversión superior a los $6.805 millones e incluyeron 1.263 metros de vías, andenes y bordillos",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "Cepeda señala a fiscal de practicar pruebas ilegales en su contra en caso de financiación de campaña",
+  "enlace": "https://caracol.com.co/2026/12/16/cepeda-senala-a-fiscal-de-practicar-pruebas-ilegales-en-su-contra-en-caso-de-financiacion-de-campana/",
+  "fecha": "2026-12-16T15:03:09-05:00",
+  "palabras": "",
+  "lead": "A través de un memorial, Cepeda solicitó a la Sala de Instrucción de la Corte que verifique si el fiscal estaría excediendo sus competencias.",
   "seccion": "otras",
   "nueva": true,
   "tambien": []
