@@ -2141,7 +2141,7 @@
   "palabras": "Valle de Aburrá",
   "lead": "En Piedras Blancas, aunque sí hay ahorro, faltan casi 70 litros para cumplir la meta.",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -2152,7 +2152,7 @@
   "palabras": "Chontico Día, Resultados del chance, Chances y Loterías",
   "lead": "El chance Chontico Día juega todos los días a las 1 p. m.. Revise aquí el número ganador hoy jueves 17 de diciembre de 2026.",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -2163,7 +2163,7 @@
   "palabras": "Paisita día, Resultados del chance, Chances y Loterías",
   "lead": "El chance Paisita Día juega todos los días después del mediodía. Consulte aquí el número ganador del sorteo de hoy, jueves 17 de diciembre de 2026.",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -2174,7 +2174,7 @@
   "palabras": "Atlético Bucaramanga, Bucaramanga, Fútbol, Santander, Copa Sudamericana, Blu Radio, Noticias de hoy, Bucaramanga",
   "lead": "La serie contra Deportivo Cali será determinante: son dos partidos y solamente uno de los equipos conseguirá el tiquete a la fase de grupos de la Copa Sudamericana.",
   "seccion": "deportes",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -2185,7 +2185,7 @@
   "palabras": "",
   "lead": "El perro Mortadela sufre de moquillo y requiere atención prioritaria.",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -2196,7 +2196,7 @@
   "palabras": "",
   "lead": "Repase acá los mejores futbolistas por posición en Colombia a lo largo del año, según el análisis de Sofascore.",
   "seccion": "deportes",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -2207,7 +2207,7 @@
   "palabras": "",
   "lead": "La gobernadora del Tolima aseguró que la fuerza pública impedirá que las disidencias de las Farc ejerzan control territorial en la zona.",
   "seccion": "tolima",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -2218,7 +2218,7 @@
   "palabras": "",
   "lead": "Los representantes de Goldsmith confirmaron su muerte el jueves mediante un comunicado, en el que señalan que “falleció de forma inesperada” tras una “breve enfermedad”.",
   "seccion": "alto",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -2229,7 +2229,7 @@
   "palabras": "Política,Reforma tributaria,Proyecto de ley,Votaciones,Cámara de Representantes,Senado de la República,medidas fiscales,debate político,Congreso de la República",
   "lead": "Las plenarias podrían sesionar toda la noche del jueves y la madrugada del viernes para evacuar todo el articulado.",
   "seccion": "politica",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -2240,6 +2240,413 @@
   "palabras": "Sociedad,enfermedades,Alcaldía de Bogotá,Ministerio de Salud,Navidad",
   "lead": "Las autoridades de salud precisaron que se han incrementado los casos de enfermedades gastrointestinales.",
   "seccion": "politica",
+  "nueva": false,
+  "tambien": []
+ },
+ {
+  "medio": "Blu Radio",
+  "titulo": "¿Qué tan confiable es la inteligencia artificial para diagnosticar y reparar las fallas de un carro?",
+  "enlace": "https://www.bluradio.com/motor/estos-son-los-riesgos-de-utilizar-la-inteligencia-artificial-para-solucionar-las-fallas-de-su-carro-so35",
+  "fecha": "2026-12-17T12:25:14-05:00",
+  "palabras": "Vehículos, Carros, Inteligencia Artificial",
+  "lead": "Desde interpretar los testigos del tablero hasta solucionar problemas del motor, la inteligencia artificial comienza a cambiar la forma en que los conductores atienden las averías.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Blu Radio",
+  "titulo": "Sinuano Día, resultado del último sorteo hoy jueves 17 de diciembre de 2026: número ganador",
+  "enlace": "https://www.bluradio.com/economia/juegos-de-azar/sinuano-dia-resultado-del-ultimo-sorteo-hoy-jueves-17-de-diciembre-de-2026-numero-ganador-so35",
+  "fecha": "2026-12-17T13:25:24-05:00",
+  "palabras": "Sinuano día, Resultados del chance, Chances y Loterías",
+  "lead": "El chance Sinuano Día realiza sus sorteos todos los días a las 2:30 p. m. Conozca el resultado de la jornada, las últimas cifras y los documentos necesarios para reclamar un premio.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Blu Radio",
+  "titulo": "Caribeña Día, resultado del último sorteo hoy jueves 17 de diciembre de 2026: número ganador",
+  "enlace": "https://www.bluradio.com/economia/juegos-de-azar/caribena-dia-resultado-del-ultimo-sorteo-hoy-jueves-17-de-diciembre-de-2026-numero-ganador-so35",
+  "fecha": "2026-12-17T13:25:25-05:00",
+  "palabras": "Caribeña día, Resultados del chance, Chances y Loterías",
+  "lead": "El chance Caribeña Día se juega de lunes a sábado a las 2:30 p. m. Consulte el resultado de la jornada, las últimas cifras, las modalidades de apuesta y los requisitos para cobrar un premio.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Blu Radio",
+  "titulo": "¿Está en riesgo el arroz colombiano? Gremios alertan por acuerdo comercial con Estados Unidos",
+  "enlace": "https://www.bluradio.com/economia/esta-en-riesgo-el-arroz-colombiano-gremios-alertan-por-acuerdo-comercial-con-estados-unidos-pr30",
+  "fecha": "2026-12-17T12:22:05-05:00",
+  "palabras": "Arroz, Estados Unidos",
+  "lead": "Los productores advierten que un cambio en las condiciones de importación podría afectar sus cosechas, mientras esperan claridad sobre las medidas pactadas y el futuro de la desgravación arancelaria.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Blu Radio",
+  "titulo": "Cerro Matoso espera decisión de Supersociedades que definiría su futuro operativo",
+  "enlace": "https://www.bluradio.com/regiones/caribe/cerro-matoso-espera-decision-de-supersociedades-que-definiria-su-futuro-operativo-rg10",
+  "fecha": "2026-12-17T12:31:27-05:00",
+  "palabras": "Noticias de hoy, Gas natural, Superintendencia de Sociedades, Minería, Córdoba",
+  "lead": "Este viernes, la Superintendencia de Sociedades deberá decidir si reconoce un fallo de un Tribunal de Canadá, que autorizó a Canacol la terminación anticipada de 19 contratos de suministro de gas en el país.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Blu Radio",
+  "titulo": "\"Es la punta del iceberg\": exalcalde de Sincelejo por contratos firmados en gobierno de Yahir Acuña",
+  "enlace": "https://www.bluradio.com/nacion/es-la-punta-del-iceberg-exalcalde-de-sincelejo-por-contratos-firmados-en-gobierno-de-yahir-acuna-rg10",
+  "fecha": "2026-12-17T12:27:16-05:00",
+  "palabras": "Sincelejo, Noticias de hoy",
+  "lead": "La controversia gira en torno a recursos que la administración anterior dejó presupuestados en 2023 para dotar a la ciudad de un carro escalera mediante subasta pública. El exalcalde Andrés Gómez explicó que, al asumir el cargo Yahir Acuña, modificó el esquema para eludir el Secop y suscribió un…",
+  "seccion": "politica",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Blu Radio",
+  "titulo": "Defensoría y Conferencia Episcopal piden frenar la violencia durante Navidad y fin de año",
+  "enlace": "https://www.bluradio.com/nacion/defensoria-y-conferencia-episcopal-piden-frenar-la-violencia-durante-navidad-y-fin-de-ano-rg10",
+  "fecha": "2026-12-17T12:24:20-05:00",
+  "palabras": "Defensoría del Pueblo, Navidad, violencia",
+  "lead": "Entidades hicieron un llamado a grupos armados para que respeten la vida, detengan los ataques con explosivos y drones, permitan acceso humanitario y pongan fin al reclutamiento de menores.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Blu Radio",
+  "titulo": "Bazar Zipa 2026: así es el mercado navideño de inspiración europea en Zipaquirá",
+  "enlace": "https://www.bluradio.com/turismo/bazar-zipa-2026-asi-es-el-mercado-navideno-de-inspiracion-europea-en-zipaquira-so35",
+  "fecha": "2026-12-17T12:33:51-05:00",
+  "palabras": "",
+  "lead": "Hasta el 20 de diciembre, la Capital Salinera ofrece gastronomía, emprendimiento y música en el centro histórico. En 2025, el evento recibió más de 85.000 visitantes.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Blu Radio",
+  "titulo": "Funcionarios de embajada en China se habrían reunido con gobierno de ese país sin autorización",
+  "enlace": "https://www.bluradio.com/nacion/funcionarios-de-embajada-en-china-se-habrian-reunido-con-gobierno-de-ese-pais-sin-autorizacion-rg10",
+  "fecha": "2026-12-17T12:47:43-05:00",
+  "palabras": "Cancillería, China",
+  "lead": "Desde la embajada de Colombia en China pusieron en conocimiento de la Cancillería una información según la cual dos funcionarios habrían sostenido reuniones con la cancillería china sin autorización.",
+  "seccion": "internacional",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Blu Radio",
+  "titulo": "Juzgado avala traslado de 2 procesados Aremca a resguardo indígena y casa por cárcel para procesada",
+  "enlace": "https://www.bluradio.com/judicial/juzgado-avala-traslado-de-2-procesados-aremca-a-resguardo-indigena-y-casa-por-carcel-para-procesada-rg10",
+  "fecha": "2026-12-17T12:53:27-05:00",
+  "palabras": "Fiscalía General de la Nación",
+  "lead": "En el caso de Luis Alfredo Soto Caraballo, señalado de actuar como enlace de terceros y Andrés David Sáez Miranda,señalado coordinador, el juzgado dispuso que la medida de aseguramiento intramural se cumpla en el Centro Espiritual de Resocialización de Tuchín, Córdoba, dentro del territorio del…",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Blu Radio",
+  "titulo": "Universidad San José anuncia demandas por más de $200.000 millones: “Bandidos tendrán que pagarlas”",
+  "enlace": "https://www.bluradio.com/nacion/universidad-san-jose-anuncia-demandas-por-mas-de-200-000-millones-bandidos-tendran-que-pagarlas-rg10",
+  "fecha": "2026-12-17T13:07:35-05:00",
+  "palabras": "Juliana Guerrero, Ministerio de Educación",
+  "lead": "Francisco Pareja, fundador y representante de la institución, anunció acciones legales por presunto daño reputacional y competencia desleal.",
+  "seccion": "politica",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Blu Radio",
+  "titulo": "La jueza a cargo del caso de Nicolás Maduro se muestra escéptica sobre su inmunidad en EE. UU.",
+  "enlace": "https://www.bluradio.com/mundo/la-jueza-a-cargo-del-caso-de-nicolas-maduro-se-muestra-esceptica-sobre-su-inmunidad-en-ee-uu-cb20",
+  "fecha": "2026-12-17T13:35:23-05:00",
+  "palabras": "Nicolás Maduro, Estados Unidos",
+  "lead": "La magistrada Analisa Torres señaló a la defensa de Maduro durante una audiencia que, entre 2019 y 2025, Washington no reconoció al exlíder chavista como presidente venezolano.",
+  "seccion": "internacional",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Blu Radio",
+  "titulo": "Nueva tarjeta de crédito en Colombia funciona con ahorros como respaldo: así puede solicitarla",
+  "enlace": "https://www.bluradio.com/economia/nueva-tarjeta-de-credito-en-colombia-funciona-con-ahorros-como-respaldo-asi-puede-solicitarla-so35",
+  "fecha": "2026-12-17T13:33:51-05:00",
+  "palabras": "Tarjetas de crédito, BBVA",
+  "lead": "La propuesta permite realizar todo el proceso de contratación desde una aplicación móvil y ofrece beneficios como rentabilidad sobre los recursos depositados en la cuenta asociada.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "Universidad Nacional confirma que Ismael Peña estará en la Rectoría hasta febrero de 2029",
+  "enlace": "https://caracol.com.co/2026/12/17/universidad-nacional-confirma-que-ismael-pena-estara-en-la-rectoria-hasta-febrero-de-2029/",
+  "fecha": "2026-12-17T13:26:21-05:00",
+  "palabras": "",
+  "lead": "El Consejo Superior Universitario precisó que los tres años del periodo rectoral de Peña se cuentan desde el 19 de febrero de 2026, fecha en la que asumió el cargo mediante una posesión jurídicamente eficaz.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "A la cárcel presunto homicida de estudiante en el sur de Barranquilla",
+  "enlace": "https://caracol.com.co/2026/12/17/a-la-carcel-presunto-homicida-de-estudiante-en-el-sur-de-barranquilla/",
+  "fecha": "2026-12-17T13:22:07-05:00",
+  "palabras": "",
+  "lead": "El hecho ocurrido el pasado mes de octubre en Barranquilla.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "Liga Colombiana 2026-ll: Estos fueron los jugadores más destacados del semestre",
+  "enlace": "https://caracol.com.co/2026/12/17/liga-colombiana-2026-ll-estos-fueron-los-jugadores-mas-destacados-del-semestre/",
+  "fecha": "2026-12-17T13:18:30-05:00",
+  "palabras": "",
+  "lead": "Un jugador del equipo campeón figura entre los mejores del semestre.",
+  "seccion": "deportes",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "“Mi hija fue declarada muerta y después descubrieron que tenía signos vitales”: ocurrió en Cartagena",
+  "enlace": "https://caracol.com.co/2026/12/17/mi-hija-fue-declarada-muerta-y-despues-descubrieron-que-tenia-signos-vitales-ocurrio-en-cartagena/",
+  "fecha": "2026-12-17T13:13:18-05:00",
+  "palabras": "",
+  "lead": "Noah Victoria Hurtado finalmente no logró sobrevivir pero, además, su cuerpo fue entregado a otra familia",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "Nuevos detalles de Sandra Ramírez: no tiene esquema de seguridad completo y JEP prepararía visita",
+  "enlace": "https://caracol.com.co/2026/12/17/nuevos-detalles-de-sandra-ramirez-no-tiene-esquema-de-seguridad-completo-y-jep-prepararia-visita/",
+  "fecha": "2026-12-17T12:26:01-05:00",
+  "palabras": "",
+  "lead": "Lily Rueda, magistrada de la JEP, ha asegurado que la ex Farc Sandra Ramírez cuenta con el riesgo más alto en el país y que, por ese motivo, sus citaciones serían virtuales.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "El Valle alcanza un 34% de áreas protegidas y supera la meta mundial de la ONU",
+  "enlace": "https://caracol.com.co/2026/12/17/el-valle-alcanza-un-34-de-areas-protegidas-y-supera-la-meta-mundial-de-la-onu/",
+  "fecha": "2026-12-17T13:09:59-05:00",
+  "palabras": "",
+  "lead": "La reserva se puede representar oportunidades económicas para sus habitantes con alternativas sostenibles",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "Tres homicidios con arma de fuego se registraron en el área metropolitana de Bucaramanga",
+  "enlace": "https://caracol.com.co/2026/12/17/tres-homicidios-con-arma-de-fuego-se-registraron-en-el-area-metropolitana-de-bucaramanga/",
+  "fecha": "2026-12-17T12:48:34-05:00",
+  "palabras": "",
+  "lead": "Los tres hechos ocurrieron este miércoles 16 de diciembre. En uno de los ataques también resultó herido un joven de 20 años.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "Justin Trudeau habló por primera vez de cómo comenzó su relación con la estrella del pop Katy Perry",
+  "enlace": "https://caracol.com.co/2026/12/17/justin-trudeau-hablo-por-primera-vez-de-como-comenzo-su-relacion-con-la-estrella-del-pop-katy-perry/",
+  "fecha": "2026-12-17T12:51:05-05:00",
+  "palabras": "",
+  "lead": "El ex primer ministro canadiense contó cómo conoció a la estrella del pop y reflexionó sobre las ventajas de iniciar una relación en una etapa más madura de la vida.",
+  "seccion": "politica",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "Vacuna contra el dengue para niños de 9 y 10 años ya está disponible en todas las comunas de Cali",
+  "enlace": "https://caracol.com.co/2026/12/17/vacuna-contra-el-dengue-para-ninos-de-9-y-10-anos-ya-esta-disponible-en-todas-las-comunas-de-cali/",
+  "fecha": "2026-12-17T12:46:00-05:00",
+  "palabras": "",
+  "lead": "Conozca cuáles son las IPS habilitadas para su aplicación.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "800 uniformados garantizarán la seguridad durante la despedida de Teófilo Gutiérrez en Barranquilla",
+  "enlace": "https://caracol.com.co/2026/12/17/800-uniformados-garantizaran-la-seguridad-durante-la-despedida-de-teofilo-gutierrez-en-barranquilla/",
+  "fecha": "2026-12-17T12:38:31-05:00",
+  "palabras": "",
+  "lead": "Las autoridades activarán la alerta amarilla y un Puesto de Mando Unificado.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "Cali vivirá la quinta edición de los Juegos Paradistritales 2026",
+  "enlace": "https://caracol.com.co/2026/12/17/cali-vivira-la-quinta-edicion-de-los-juegos-paradistritales-2026/",
+  "fecha": "2026-12-17T12:31:21-05:00",
+  "palabras": "",
+  "lead": "La ciudad tendrá seis días de competencias en distintas disciplinas adaptadas, con presencia en 10 comunas.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "América de Cali disputará la Copa Libertadores 2027",
+  "enlace": "https://caracol.com.co/2026/12/17/america-de-cali-disputara-la-copa-libertadores-2027/",
+  "fecha": "2026-12-17T12:23:19-05:00",
+  "palabras": "",
+  "lead": "El conjunto escarlata estará nuevamente en la Copa Libertadores 2027, y lo hará gracias a la consagración de Independiente Santa Fe como campeón de la Liga BetPlay II-2026.",
+  "seccion": "deportes",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "El Dorado necesita una red aeroportuaria integrada para responder al crecimiento del país",
+  "enlace": "https://caracol.com.co/2026/12/17/el-dorado-necesita-una-red-aeroportuaria-integrada-para-responder-al-crecimiento-del-pais/",
+  "fecha": "2026-12-17T12:17:57-05:00",
+  "palabras": "",
+  "lead": "La modernización del principal aeropuerto de Colombia, la financiación de nuevas obras y la consolidación de un segundo hub fueron algunos de los desafíos planteados durante el foro El Nuevo Dorado: la gran apuesta país.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "José Gaviria afirmó que la industria musical estaría tratando legalizar y controlar el uso de la IA",
+  "enlace": "https://caracol.com.co/2026/12/17/jose-gaviria-afirmo-que-la-industria-musical-estaria-tratando-legalizar-y-controlar-el-uso-de-la-ia/",
+  "fecha": "2026-12-17T12:14:38-05:00",
+  "palabras": "",
+  "lead": "José Gaviria habló en 6AM W y se refirió a los límites que hay para el uso de IA en las canciones.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "Muertes por tuberculosis en Medellín superan a los homicidios en lo corrido de 2026",
+  "enlace": "https://caracol.com.co/2026/12/17/muertes-por-tuberculosis-en-medellin-superan-a-los-homicidios-en-lo-corrido-de-2026/",
+  "fecha": "2026-12-17T12:13:39-05:00",
+  "palabras": "",
+  "lead": "Aunque las muertes bajaron un 20 % frente al año anterior, cerca de 10 de cada 100 pacientes en Medellín pierden la vida.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "“Vivienda” es elegida palabra del año 2026 por la fundéu rae",
+  "enlace": "https://caracol.com.co/2026/12/17/vivienda-es-elegida-palabra-del-ano-2026-por-la-fundeu-rae/",
+  "fecha": "2026-12-17T12:13:26-05:00",
+  "palabras": "",
+  "lead": "La crisis habitacional y las dificultades para acceder a una casa han marcado la actualidad española durante este año. El término se ha impuesto a otras once candidatas, entre ellas «algoritmo», «migrante» y «guerra híbrida».",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "Identifican soldado asesinado en atentado contra el Ejército en Yumbo; presidente anuncia respuesta",
+  "enlace": "https://caracol.com.co/2026/12/17/identifican-soldado-asesinado-en-atentado-contra-el-ejercito-en-yumbo-presidente-anuncia-respuesta/",
+  "fecha": "2026-12-17T12:12:31-05:00",
+  "palabras": "",
+  "lead": "El ataque dejó otros tres uniformados heridos. Abelardo de la Espriella aseguró que los responsables serán perseguidos por la Fuerza Pública",
+  "seccion": "alto",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "G50 entregará diagnóstico de cultura ciudadana para Ibagué",
+  "enlace": "https://caracol.com.co/2026/12/17/g50-entregara-diagnostico-de-cultura-ciudadana-para-ibague/",
+  "fecha": "2026-12-17T12:12:31-05:00",
+  "palabras": "",
+  "lead": "Este diagnóstico es el resultado de meses de observación directa y de escucha permanente a la ciudadanía, un ejercicio que hoy le da a Ibagué una base sólida para actuar con conocimiento de causa en materia de cultura ciudadana.",
+  "seccion": "tolima",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "La FM",
+  "titulo": "Aranceles de EE. UU.: flores y confecciones quedan exentas",
+  "enlace": "https://www.lafm.com.co/economia/acuerdo-arancelario-colombia-estados-unidos-sectores-beneficiados-y-alertas-del-agro-420551",
+  "fecha": "2026-12-17T13:28:00-05:00",
+  "palabras": "Economía,Acuerdos internacionales,Tratado de libre comercio,Aranceles,Importaciones,Exportaciones,Comercio internacional,Régimen aduanero,Negociación,Impuestos,Estados Unidos",
+  "lead": "El acuerdo aún debe firmarse y contempla compromisos agrícolas que preocupan a la SAC.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "La FM",
+  "titulo": "¿Cuándo comenzará a regir la reducción de aranceles entre Colombia y Estados Unidos?",
+  "enlace": "https://www.lafm.com.co/economia/reduccion-aranceles-colombia-estados-unidos-fecha-inicio-420545",
+  "fecha": "2026-12-17T12:52:00-05:00",
+  "palabras": "Economía,Aranceles,Estados Unidos,Colombia,Comercio exterior,Abelardo de la Espriella,Donald Trump",
+  "lead": "El acuerdo, negociado en cuatro meses, rige desde 2027 y protege más de un millón de empleos, según el Gobierno.",
+  "seccion": "politica",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "La FM",
+  "titulo": "JEP verificó que Sandra Ramírez está en Tierra Grata, Cesar",
+  "enlace": "https://www.lafm.com.co/politica/comision-jep-verifico-que-sandra-ramirez-esta-en-tierra-grata-cesar-420550",
+  "fecha": "2026-12-17T12:51:00-05:00",
+  "palabras": "Política,JurisdicciónEspecialParalaPaz,medidas cautelares,Intento de fuga,expulsión,Reincorporación,Control en fronteras,violaciones,Delitos graves,Vigilancia,conflicto armado",
+  "lead": "Las víctimas de las Farc reclaman medidas urgentes para evitar que Sandra Ramírez salga del país y evada la justicia.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "La FM",
+  "titulo": "Colombia recibe ayuda de Chile para enfrentar incendios forestales",
+  "enlace": "https://www.lafm.com.co/sociedad/colombia-recibe-chile-enfrentar-incendios-forestales-fenomeno-nino-420548",
+  "fecha": "2026-12-17T12:23:00-05:00",
+  "palabras": "Sociedad,Incendios forestales en Colombia,incendios forestales,Donaciones,Bomberos,Defensa Civil,Desastres naturales,Acuerdos internacionales,Cambio climático",
+  "lead": "Chile donó a Colombia más de $460 millones en equipos para combatir incendios forestales; serán entregados a Bomberos y Defensa Civil antes de la temporada...",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "La FM",
+  "titulo": "Asobancaria propone rebancarizar colombianos que están por fuera del crédito formal",
+  "enlace": "https://www.lafm.com.co/economia/asobancaria-propone-rebancarizar-hasta-5-millones-de-colombianos-que-estan-por-fuera-del-credito-formal-420547",
+  "fecha": "2026-12-17T12:21:00-05:00",
+  "palabras": "Economía,Asobancaria,alivios financieros,reporte en central de riesgos,centrales de riesgo,Educación financiera,Tasas de interés,Intereses,Reincorporación,Propuestas,metas financieras",
+  "lead": "El plan contempla acuerdos para ponerse al día, educación financiera y ahorro; cumplir lo pactado permitiría pedir préstamos de bajo monto en bancos poster...",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "La FM",
+  "titulo": "Greenpeace advierte sobre desafíos ambientales de Colombia",
+  "enlace": "https://www.lafm.com.co/sociedad/greenpeace-advierte-desafios-ambientales-colombia-deforestacion-nino-crisis-energetica-420546",
+  "fecha": "2026-12-17T12:15:00-05:00",
+  "palabras": "Sociedad,deforestación,Fenómeno de El Niño,Incendios forestales en Colombia,Cambio climático,Greenpeace,Biodiversidad,Parques Nacionales Naturales de Colombia,Ecosistema,Sequía,Descarbonizar economía",
+  "lead": "Greenpeace advierte que 2026 dejó deforestación amazónica y El Niño; pese a la Ley de Ganadería sin deforestar, 2027 exige reglamentar y prevenir.",
+  "seccion": "otras",
   "nueva": true,
   "tambien": []
  }
