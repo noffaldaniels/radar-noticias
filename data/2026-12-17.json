@@ -2086,7 +2086,7 @@
   "palabras": "",
   "lead": "El concejal de Cúcuta, Víctor Caicedo, interpuso una denuncia por el asesinato de Loba, la última víctima de estos atentados.",
   "seccion": "politica",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -2097,7 +2097,7 @@
   "palabras": "",
   "lead": "Es así como nacen iniciativas como Conexión con la Seguridad Social, un programa desarrollado por la caja de compensación.",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -2108,7 +2108,7 @@
   "palabras": "Actualidad,Fenómeno de El Niño,Calor,Ideam,Temperatura,Lluvias,Costa Pacífica,Colombia",
   "lead": "La ola de calor en Colombia daría una tregua hacia el 21 de diciembre con lluvias en el centro y sur.",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -2119,7 +2119,7 @@
   "palabras": "Deportes,América de Cali,Atlético Nacional,Copa Libertadores,Atlético Bucaramanga,Deportivo Cali,Deportivo Independiente Medellín,Copa Conmebol Sudamericana,Conmebol,sorteos,Estadio Atanasio Girardot,Fútbol",
   "lead": "Los enfrentamientos de ambas competiciones se llevaran cabo entre febrero y marzo del próximo año.",
   "seccion": "deportes",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -2130,6 +2130,116 @@
   "palabras": "Sociedad,El Campín,Estadio El Campín,Bogotá,Alcaldía de Bogotá",
   "lead": "La acción judicial fue radicada el pasado 14 de diciembre ante los juzgados administrativos de Bogotá.",
   "seccion": "otras",
+  "nueva": false,
+  "tambien": []
+ },
+ {
+  "medio": "Blu Radio",
+  "titulo": "Reportan altas temperaturas y bajo nivel de ahorro de agua en Valle de Aburrá",
+  "enlace": "https://www.bluradio.com/regiones/antioquia/reportan-altas-temperaturas-y-bajo-nivel-de-ahorro-de-agua-en-valle-de-aburra-rg10",
+  "fecha": "2026-12-17T12:02:06-05:00",
+  "palabras": "Valle de Aburrá",
+  "lead": "En Piedras Blancas, aunque sí hay ahorro, faltan casi 70 litros para cumplir la meta.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Blu Radio",
+  "titulo": "Chontico Día: resultado del último sorteo hoy jueves 17 de diciembre de 2026",
+  "enlace": "https://www.bluradio.com/economia/juegos-de-azar/chontico-dia-resultado-del-ultimo-sorteo-hoy-jueves-17-de-diciembre-de-2026-so35",
+  "fecha": "2026-12-17T12:01:52-05:00",
+  "palabras": "Chontico Día, Resultados del chance, Chances y Loterías",
+  "lead": "El chance Chontico Día juega todos los días a las 1 p. m.. Revise aquí el número ganador hoy jueves 17 de diciembre de 2026.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Blu Radio",
+  "titulo": "Paisita Día, resultado del último sorteo de hoy jueves 17 de diciembre de 2026",
+  "enlace": "https://www.bluradio.com/economia/juegos-de-azar/paisita-dia-resultado-del-ultimo-sorteo-de-hoy-jueves-17-de-diciembre-de-2026-so35",
+  "fecha": "2026-12-17T12:01:53-05:00",
+  "palabras": "Paisita día, Resultados del chance, Chances y Loterías",
+  "lead": "El chance Paisita Día juega todos los días después del mediodía. Consulte aquí el número ganador del sorteo de hoy, jueves 17 de diciembre de 2026.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Blu Radio",
+  "titulo": "Atlético Bucaramanga volverá a la Copa Sudamericana: enfrentará al Deportivo Cali",
+  "enlace": "https://www.bluradio.com/regiones/santanderes/atletico-bucaramanga-volvera-a-la-copa-sudamericana-enfrentara-al-deportivo-cali-rg10",
+  "fecha": "2026-12-17T11:58:45-05:00",
+  "palabras": "Atlético Bucaramanga, Bucaramanga, Fútbol, Santander, Copa Sudamericana, Blu Radio, Noticias de hoy, Bucaramanga",
+  "lead": "La serie contra Deportivo Cali será determinante: son dos partidos y solamente uno de los equipos conseguirá el tiquete a la fase de grupos de la Copa Sudamericana.",
+  "seccion": "deportes",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "Protección Animal desmiente maltrato a perro “Mortadela” en el refugio asignado en Bogotá",
+  "enlace": "https://caracol.com.co/2026/12/17/proteccion-animal-desmiente-maltrato-a-perro-mortadela-en-el-refugio-asignado-en-bogota/",
+  "fecha": "2026-12-17T12:10:14-05:00",
+  "palabras": "",
+  "lead": "El perro Mortadela sufre de moquillo y requiere atención prioritaria.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "Equipo ideal de la temporada 2026 en la Liga Colombiana: Sin Rodallega, sin James y sin Cuadrado",
+  "enlace": "https://caracol.com.co/2026/12/17/equipo-ideal-de-la-temporada-2026-en-la-liga-colombiana-sin-rodallega-sin-james-y-sin-cuadrado/",
+  "fecha": "2026-12-17T12:04:26-05:00",
+  "palabras": "",
+  "lead": "Repase acá los mejores futbolistas por posición en Colombia a lo largo del año, según el análisis de Sofascore.",
+  "seccion": "deportes",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "Pancartas de las disidencias anuncian restricciones de movilidad en el sur del Tolima",
+  "enlace": "https://caracol.com.co/2026/12/17/pancartas-de-las-disidencias-anuncian-restricciones-de-movilidad-en-el-sur-del-tolima/",
+  "fecha": "2026-12-17T12:01:09-05:00",
+  "palabras": "",
+  "lead": "La gobernadora del Tolima aseguró que la fuerza pública impedirá que las disidencias de las Farc ejerzan control territorial en la zona.",
+  "seccion": "tolima",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "Murió Harvey Goldsmith, el legendario promotor británico detrás de Live Aid, a los 80 años",
+  "enlace": "https://caracol.com.co/2026/12/17/murio-harvey-goldsmith-el-legendario-promotor-britanico-detras-de-live-aid-a-los-80-anos/",
+  "fecha": "2026-12-17T11:55:20-05:00",
+  "palabras": "",
+  "lead": "Los representantes de Goldsmith confirmaron su muerte el jueves mediante un comunicado, en el que señalan que “falleció de forma inesperada” tras una “breve enfermedad”.",
+  "seccion": "alto",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "La FM",
+  "titulo": "Maratónica jornada en el Congreso para la aprobación de la Ley de Rescate Económico",
+  "enlace": "https://www.lafm.com.co/politica/ley-de-rescate-economico-maratonica-jornada-congreso-aprobacion-proyecto-420544",
+  "fecha": "2026-12-17T12:02:00-05:00",
+  "palabras": "Política,Reforma tributaria,Proyecto de ley,Votaciones,Cámara de Representantes,Senado de la República,medidas fiscales,debate político,Congreso de la República",
+  "lead": "Las plenarias podrían sesionar toda la noche del jueves y la madrugada del viernes para evacuar todo el articulado.",
+  "seccion": "politica",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "La FM",
+  "titulo": "Alerta por aumento de casos de diarrea en Bogotá: hay más virus circulando",
+  "enlace": "https://www.lafm.com.co/sociedad/aumentan-casos-diarrea-bogota-enfermedades-gastrointestinales-secretaria-de-salud-hace-recomendaciones-420543",
+  "fecha": "2026-12-17T09:00:00-05:00",
+  "palabras": "Sociedad,enfermedades,Alcaldía de Bogotá,Ministerio de Salud,Navidad",
+  "lead": "Las autoridades de salud precisaron que se han incrementado los casos de enfermedades gastrointestinales.",
+  "seccion": "politica",
   "nueva": true,
   "tambien": []
  }
