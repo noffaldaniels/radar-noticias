@@ -2064,7 +2064,7 @@
   "palabras": "",
   "lead": "La familia de Gilberto Calao pide identificar a quienes ordenaron y pagaron el crimen. Hay un capturado, pero los autores intelectuales siguen sin ser identificados",
   "seccion": "politica",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -2075,7 +2075,7 @@
   "palabras": "",
   "lead": "El gremio consideró que la sanción de arresto es innecesaria. Además expresó solidaridad, aprecio y respaldo a la ministra.",
   "seccion": "politica",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -2086,6 +2086,50 @@
   "palabras": "",
   "lead": "La agricultura sigue reportando cifras negativas",
   "seccion": "otras",
+  "nueva": false,
+  "tambien": []
+ },
+ {
+  "medio": "Blu Radio",
+  "titulo": "Colegios públicos de Bogotá tendrán nuevo horario: así cambiará la jornada escolar",
+  "enlace": "https://www.bluradio.com/regiones/bogota/colegios-publicos-de-bogota-tendran-nuevo-horario-asi-cambiara-la-jornada-escolar-so35",
+  "fecha": "2026-12-18T11:30:42-05:00",
+  "palabras": "Alcaldía Mayor de Bogotá, Colegios distritales, Carlos Fernando Galán",
+  "lead": "El cambio quedó establecido mediante el Decreto 562 de 2026 y se aplicará de manera gradual. La propuesta busca ampliar el tiempo de aprendizaje y dar más espacio a actividades deportivas, artísticas y culturales.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "¿Qué significa que la perspectiva crediticia de Colombia cambie de estable a negativa según Moody’s?",
+  "enlace": "https://caracol.com.co/2026/12/18/que-significa-que-la-perspectiva-crediticia-de-colombia-cambie-de-estable-a-negativa-segun-moodys/",
+  "fecha": "2026-12-18T11:30:10-05:00",
+  "palabras": "",
+  "lead": "Colombia mantuvo su nota crediticia de Baa3 pero la calificadora internacional cambio su perspectiva de estable a negativa por los riesgos que enfrenta el país en endeudamiento y parte fiscal. Conozca todos los detalles aquí.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "Ejército destruyó tres laboratorios de cocaína del ELN en Tibú, Norte de Santander",
+  "enlace": "https://caracol.com.co/2026/12/18/ejercito-destruyo-tres-laboratorios-de-cocaina-del-eln-en-tibu-norte-de-santander/",
+  "fecha": "2026-12-18T11:28:45-05:00",
+  "palabras": "",
+  "lead": "Las estructuras estaban en zona rural del municipio.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "La FM",
+  "titulo": "De La Espriella y Zelenski: escudo antidrones para Colombia",
+  "enlace": "https://www.lafm.com.co/politica/de-la-espriella-zelenski-escudo-antidrones-colombia-420657",
+  "fecha": "2026-12-18T11:14:00-05:00",
+  "palabras": "Política,Abelardo de la Espriella,Ucrania,Cancilleria de Colombia,Ministerio de Defensa,Diplomacia,Política internacional,Ayuda humanitaria,Víctimas,Ataque aéreo,relaciones",
+  "lead": "Los ministros de Defensa de Colombia y Ucrania quedaron a cargo de la iniciativa antidrones con tecnología ucraniana",
+  "seccion": "politica",
   "nueva": true,
   "tambien": []
  }
