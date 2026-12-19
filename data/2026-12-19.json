@@ -986,7 +986,7 @@
   "palabras": "Podcast, Programas completos",
   "lead": "En Blu Jeans del sábado, 19 de diciembre de 2026, encuentre información, noticias, música, entretenimiento y mucho más.",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -997,7 +997,7 @@
   "palabras": "Policía Nacional, Licor adulterado, Antioquia, Noticias de hoy",
   "lead": "Según el reporte de las autoridades, el licor incautado tendría un valor superior a los mil 330 millones de pesos, de acuerdo con el avalúo realizado por Rentas Departamentales de Antioquia.",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -1008,7 +1008,7 @@
   "palabras": "Blu Radio, Santander, Noticias de hoy, Policía Nacional, Policía de Tránsito",
   "lead": "El hallazgo se produjo durante un operativo de registro y control a un bus de servicio interdepartamental que cubría la ruta Bogotá-Cúcuta.",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -1019,7 +1019,7 @@
   "palabras": "Dorado Mañana, Resultados del chance, Chances y Loterías",
   "lead": "Consulte el resultado del último sorteo de Dorado Mañana de este sábado 19 de diciembre de 2026. Aquí podrá conocer el número ganador, las últimas cifras, la quinta balota y el plan de premios de este popular juego de chance en Colombia.",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -1030,7 +1030,7 @@
   "palabras": "",
   "lead": "El Gobierno de Yamil Arana entregó recomendaciones",
   "seccion": "politica",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -1041,7 +1041,7 @@
   "palabras": "",
   "lead": "El registro, obtenido mediante cámaras trampa, amplía la distribución conocida de esta especie en el departamento y evidencia la conectividad de los bosques del sur del Huila.",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -1052,6 +1052,171 @@
   "palabras": "Internacional,España,Colombia,Hallazgo de cuerpos,desaparecido",
   "lead": "Tenía 39 años y su pareja la reportó desaparecida un día antes, tras una discusión.",
   "seccion": "otras",
+  "nueva": false,
+  "tambien": []
+ },
+ {
+  "medio": "Blu Radio",
+  "titulo": "Revelan las últimas palabras de mamá de niño de 11 años antes de morir tras caer de un piso 13",
+  "enlace": "https://www.bluradio.com/mundo/revelan-las-ultimas-palabras-de-mama-de-nino-de-11-anos-antes-de-morir-tras-caer-de-un-piso-13-rs15",
+  "fecha": "2026-12-19T12:38:03-05:00",
+  "palabras": "Viral, Redes sociales, Muerte menores, Chile",
+  "lead": "La mujer criaba sola a su hijo y afrontaba los gastos de sus terapias. Las autoridades continúan investigando las circunstancias de la tragedia y no descartan hipótesis.",
+  "seccion": "internacional",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Blu Radio",
+  "titulo": "¿Qué regalar en Navidad? Las claves para elegir un detalle que realmente tenga significado",
+  "enlace": "https://www.bluradio.com/sociedad/que-regalar-en-navidad-las-claves-para-elegir-un-detalle-que-realmente-tenga-significado-pr30",
+  "fecha": "2026-12-19T11:40:04-05:00",
+  "palabras": "Navidad",
+  "lead": "Paula Baquero González explica que más allá del precio, los gustos personales y los recuerdos pueden marcar la diferencia a la hora de elegir un regalo de Navidad.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Blu Radio",
+  "titulo": "Chontico Día, resultado del último sorteo hoy sábado 19 de diciembre de 2026",
+  "enlace": "https://www.bluradio.com/economia/juegos-de-azar/chontico-dia-resultado-del-ultimo-sorteo-hoy-sabado-19-de-diciembre-de-2026-so35",
+  "fecha": "2026-12-19T12:15:09-05:00",
+  "palabras": "Chontico Día, Resultados del chance, Chances y Loterías",
+  "lead": "El chance Chontico Día juega todos los días a las 1 p. m.. Revise aquí el número ganador hoy sábado 19 de diciembre de 2026.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Blu Radio",
+  "titulo": "Paisita Día, resultado del último sorteo hoy sábado 19 de diciembre de 2026: número ganador",
+  "enlace": "https://www.bluradio.com/economia/juegos-de-azar/paisita-dia-resultado-del-ultimo-sorteo-hoy-sabado-19-de-diciembre-de-2026-numero-ganador-so35",
+  "fecha": "2026-12-19T12:15:12-05:00",
+  "palabras": "Paisita día, Resultados del chance, Chances y Loterías",
+  "lead": "Consulte aquí el resultado del sorteo de este sábado 19 de diciembre de 2026 y conozca las cifras ganadoras de la jornada.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Blu Radio",
+  "titulo": "Capturan en Entrerríos, Antioquia, a hombre investigado por homicidio de ganadero en Sucre",
+  "enlace": "https://www.bluradio.com/regiones/antioquia/capturan-en-entrerrios-antioquia-a-hombre-investigado-por-homicidio-de-ganadero-en-sucre-rg10",
+  "fecha": "2026-12-19T11:49:30-05:00",
+  "palabras": "Policía Nacional, Antioquia, Noticias de hoy",
+  "lead": "El detenido habría cambiado de residencia para evadir a las autoridades. Es señalado de estar vinculado al asesinato de Luis Eduardo Vergara Pérez, ocurrido en agosto de 2026.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Blu Radio",
+  "titulo": "Este es el pueblo más caliente de Colombia durante diciembre: superó los 41 grados",
+  "enlace": "https://www.bluradio.com/nacion/este-es-el-pueblo-mas-caliente-de-colombia-durante-diciembre-supero-los-41-grados-so35",
+  "fecha": "2026-12-19T11:27:50-05:00",
+  "palabras": "Colombia, Diciembre, Ola de calor, Fenómeno de El Niño",
+  "lead": "El Ideam reportó nuevos récords de temperatura en siete departamentos y advirtió sobre posibles olas de calor.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Blu Radio",
+  "titulo": "Sigue ofensiva en el Nordeste de Antioquia: dos presuntos integrantes del ELN fueron capturados",
+  "enlace": "https://www.bluradio.com/regiones/antioquia/sigue-ofensiva-en-el-nordeste-de-antioquia-dos-presuntos-integrantes-del-eln-fueron-capturados-rg10",
+  "fecha": "2026-12-19T11:59:02-05:00",
+  "palabras": "Ejército Nacional, ELN, Antioquia, Noticias de hoy",
+  "lead": "En el operativo fueron incautados dos fusiles, una pistola y munición. Tres de los militares heridos durante otro hecho en zona rural ya fueron dados de alta.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Blu Radio",
+  "titulo": "Errores que debe evitar al comprar regalos de Navidad: Casa Blu del 19 de diciembre de 2026",
+  "enlace": "https://www.bluradio.com/casa-blu/errores-que-debe-evitar-al-comprar-regalos-de-navidad-casa-blu-del-19-de-diciembre-de-2026-pr30",
+  "fecha": "2026-12-19T11:53:44-05:00",
+  "palabras": "Podcast, Programas completos",
+  "lead": "Haga de su casa un hogar en Casa Blu este sábado, 19 de diciembre de 2026.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Blu Radio",
+  "titulo": "Senado fue convocado a sesión extraordinaria este domingo por la Ley de Rescate Económico",
+  "enlace": "https://www.bluradio.com/nacion/senado-fue-convocado-a-sesion-extraordinaria-este-domingo-por-la-ley-de-rescate-economico-rg10",
+  "fecha": "2026-12-19T11:42:35-05:00",
+  "palabras": "Senado de la República, Reforma tributaria",
+  "lead": "El presidente del Congreso, Honorio Henríquez, convocó a una plenaria extraordinaria del Senado este 20 de diciembre a las 8 p. m. para avanzar en el trámite de conciliación de la reforma tributaria.",
+  "seccion": "politica",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "La FM",
+  "titulo": "¿Cómo rezar la novena de Navidad este 19 de diciembre?",
+  "enlace": "https://www.lafm.com.co/sociedad/novena-de-navidad-dia-4-oraciones-del-19-de-diciembre-420737",
+  "fecha": "2026-12-19T12:28:00-05:00",
+  "palabras": "Sociedad,Novena de Aguinaldos,Navidad,Año nuevo,Diciembre",
+  "lead": "Novena de Navidad, día 4: conozca las oraciones, consideraciones y gozos para rezar hoy, 19 de diciembre, y prepararse para la Navidad.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "La FM",
+  "titulo": "4x1.000 tendría cambios: así funcionaría la nueva exención en 2027",
+  "enlace": "https://www.lafm.com.co/economia/4x1000-exencion-fiscal-cambios-ley-rescate-reforma-tributaria-420736",
+  "fecha": "2026-12-19T12:28:00-05:00",
+  "palabras": "Economía,Reforma tributaria,Bancos colombianos,Abelardo de la Espriella,Ministerio de Hacienda y Crédito Público,Impuestos,Nequi,Bancolombia,Davivienda,pagos digitales",
+  "lead": "El beneficio cubriría traslados entre cuentas de un mismo titular, aunque estén en bancos distintos.",
+  "seccion": "politica",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "La FM",
+  "titulo": "De La Espriella respaldó toma de seguridad en Buenaventura",
+  "enlace": "https://www.lafm.com.co/orden-publico/buenaventura-de-la-espriella-pide-frenar-disputas-entre-criminales-420735",
+  "fecha": "2026-12-19T12:15:00-05:00",
+  "palabras": "Orden Público,Grupos delincuenciales,Buenaventura,Valle del Cauca,Abelardo de la Espriella",
+  "lead": "En su cuenta de X, el presidente Abelardo De La Espriella, se refirió a los resultados de la megatoma de seguridad en Buenaventura, Valle.",
+  "seccion": "politica",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "La FM",
+  "titulo": "Senado cita plenaria para conciliar la Ley de Rescate Fiscal",
+  "enlace": "https://www.lafm.com.co/politica/senado-cita-plenaria-domingo-anuncio-conciliacion-ley-rescate-fiscal-420734",
+  "fecha": "2026-12-19T11:50:00-05:00",
+  "palabras": "Política,Congreso de la República,Reforma tributaria,Senado de la República,Cámara de Representantes,Gobierno,medidas fiscales,Proyecto de ley,Medidas económicas,Recaudo fiscal",
+  "lead": "El Senado sesionará este domingo para anunciar la conciliación de la Ley de Rescate Fiscal, aprobada con textos distintos con la Cámara",
+  "seccion": "politica",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "La FM",
+  "titulo": "¿Qué estaciones de TransMilenio están habilitadas en la avenida 68?",
+  "enlace": "https://www.lafm.com.co/sociedad/transmilenio-avenida-68-rutas-y-estaciones-habilitadas-desde-hoy-420733",
+  "fecha": "2026-12-19T11:09:00-05:00",
+  "palabras": "Sociedad,TransMilenio,Transporte público,megaproyecto,obras en vías,Alcaldía de Bogotá",
+  "lead": "Cabe mencionar que esta apertura es parcial, ya que solo operan los grupos 3, 4 y 5, pero es el primer paso de una megaobra que se espera que transforme la...",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "La FM",
+  "titulo": "Operativo en Buenaventura deja 21 capturas y droga incautada",
+  "enlace": "https://www.lafm.com.co/politica/presidente-abelardo-de-la-espriella-operativo-21-capturas-4-toneladas-droga-incautacion-buenaventura-bandas-criminales-420732",
+  "fecha": "2026-12-19T11:06:00-05:00",
+  "palabras": "Política,Buenaventura,estructuras criminales,organizaciones criminales,Grupos Armados Residuales,Capturados,Narcotráfico,Desplazamiento forzado,Homicidios,Fuerzas Militares,Delitos graves",
+  "lead": "Operativo en Buenaventura deja 21 capturas y la incautación de cuatro toneladas de droga, armas y explosivos, reportó el presidente De La Espriella.",
+  "seccion": "politica",
   "nueva": true,
   "tambien": []
  }
