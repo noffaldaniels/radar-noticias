@@ -942,7 +942,7 @@
   "palabras": "Clan del Golfo, Valdivia, Noticias de hoy",
   "lead": "Mientras algunos ilegales les piden salir de sus casas, otros les estarían ordenando permanecer en sus viviendas.",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -953,7 +953,7 @@
   "palabras": "",
   "lead": "Aseguran que el plan de choque del Gobierno Nacional permitió reducir los casos de pacientes afectados por la falta de medicamentos y procedimientos médicos.",
   "seccion": "politica",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -964,7 +964,7 @@
   "palabras": "",
   "lead": "Se trata del primer vuelo chárter de la aerolínea World Atlantic Airlines",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -975,6 +975,83 @@
   "palabras": "Internacional,Venezuela,presos,Detenidos,Tortura,Persecución,Crímenes de lesa humanidad,Nicolás Maduro,Delcy Rodríguez",
   "lead": "Richard Amador, colombo-venezolano liberado tras cinco años preso en Venezuela, relató las torturas y los maltratos que sufrió en prisión.",
   "seccion": "internacional",
+  "nueva": false,
+  "tambien": []
+ },
+ {
+  "medio": "Blu Radio",
+  "titulo": "¿De dónde vienen los villancicos de Navidad?: En Blu Jeans, 19 de diciembre de 2026",
+  "enlace": "https://www.bluradio.com/en-blu-jeans/de-donde-vienen-los-villancicos-de-navidad-en-blu-jeans-19-de-diciembre-de-2026-pr30",
+  "fecha": "2026-12-19T10:44:00-05:00",
+  "palabras": "Podcast, Programas completos",
+  "lead": "En Blu Jeans del sábado, 19 de diciembre de 2026, encuentre información, noticias, música, entretenimiento y mucho más.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Blu Radio",
+  "titulo": "Incautan 7.800 botellas de licor adulterado en Medellín: cargamento superaba los $1.330 millones",
+  "enlace": "https://www.bluradio.com/regiones/antioquia/incautan-7-800-botellas-de-licor-adulterado-en-medellin-cargamento-superaba-los-1-330-millones-rg10",
+  "fecha": "2026-12-19T10:40:05-05:00",
+  "palabras": "Policía Nacional, Licor adulterado, Antioquia, Noticias de hoy",
+  "lead": "Según el reporte de las autoridades, el licor incautado tendría un valor superior a los mil 330 millones de pesos, de acuerdo con el avalúo realizado por Rentas Departamentales de Antioquia.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Blu Radio",
+  "titulo": "¡Caen 17 litros de Ketamina en Santander! Capturan a costarricense con alijo cuando iba a Cúcuta",
+  "enlace": "https://www.bluradio.com/regiones/santanderes/caen-17-litros-de-ketamina-en-santander-capturan-a-costarricense-con-alijo-cuando-iba-a-cucuta-rg10",
+  "fecha": "2026-12-19T10:40:49-05:00",
+  "palabras": "Blu Radio, Santander, Noticias de hoy, Policía Nacional, Policía de Tránsito",
+  "lead": "El hallazgo se produjo durante un operativo de registro y control a un bus de servicio interdepartamental que cubría la ruta Bogotá-Cúcuta.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Blu Radio",
+  "titulo": "Dorado Mañana, resultado del último sorteo hoy sábado 19 de diciembre de 2026",
+  "enlace": "https://www.bluradio.com/economia/juegos-de-azar/dorado-manana-resultado-del-ultimo-sorteo-hoy-sabado-19-de-diciembre-de-2026-so35",
+  "fecha": "2026-12-19T10:49:22-05:00",
+  "palabras": "Dorado Mañana, Resultados del chance, Chances y Loterías",
+  "lead": "Consulte el resultado del último sorteo de Dorado Mañana de este sábado 19 de diciembre de 2026. Aquí podrá conocer el número ganador, las últimas cifras, la quinta balota y el plan de premios de este popular juego de chance en Colombia.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "Campaña “Bolívar se prepara” busca mejorar respuesta del departamento a Fenómeno del Niño",
+  "enlace": "https://caracol.com.co/2026/12/19/campana-bolivar-se-prepara-busca-mejorar-respuesta-del-departamento-a-fenomeno-del-nino/",
+  "fecha": "2026-12-19T10:38:07-05:00",
+  "palabras": "",
+  "lead": "El Gobierno de Yamil Arana entregó recomendaciones",
+  "seccion": "politica",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "Confirman un nuevo individuo de jaguar en Pitalito y San Agustín, Huila",
+  "enlace": "https://caracol.com.co/2026/12/19/confirman-un-nuevo-individuo-de-jaguar-en-pitalito-y-san-agustin-huila/",
+  "fecha": "2026-12-19T10:34:02-05:00",
+  "palabras": "",
+  "lead": "El registro, obtenido mediante cámaras trampa, amplía la distribución conocida de esta especie en el departamento y evidencia la conectividad de los bosques del sur del Huila.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "La FM",
+  "titulo": "Hallan sin vida a colombiana de 39 años en un río de España: esto se sabe del caso",
+  "enlace": "https://www.lafm.com.co/internacional/colombiana-hallada-sin-vida-espana-rio-urmea-420731",
+  "fecha": "2026-12-19T10:53:00-05:00",
+  "palabras": "Internacional,España,Colombia,Hallazgo de cuerpos,desaparecido",
+  "lead": "Tenía 39 años y su pareja la reportó desaparecida un día antes, tras una discusión.",
+  "seccion": "otras",
   "nueva": true,
   "tambien": []
  }
