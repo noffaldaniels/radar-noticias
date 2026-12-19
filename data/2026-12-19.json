@@ -7,7 +7,7 @@
   "palabras": "Lotería de Medellín, Resultado de loterías de hoy",
   "lead": "Consulte el número ganador del premio mayor de $16.000 millones, la serie y la lista completa de premios secos del sorteo del viernes 18 de diciembre.",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -18,7 +18,7 @@
   "palabras": "Lotería de Santander, Resultado de loterías de hoy",
   "lead": "El sorteo 5101 de la Lotería de Santander jugó un premio mayor de $6.500 millones y otros premios. Conozca los resultados completos.",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -29,7 +29,7 @@
   "palabras": "Lotería de Risaralda, Resultado de loterías de hoy",
   "lead": "Consulte los resultados completos y el premio mayor del sorteo 2980 de la Lotería de Risaralda.",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -40,7 +40,7 @@
   "palabras": "Sinuano noche, Resultados del chance",
   "lead": "El chance Sinuano Noche cuenta con una programación diaria y sus resultados se convierten en una de las consultas habituales entre los jugadores de la región Caribe colombiana.",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -51,7 +51,7 @@
   "palabras": "Caribeña noche, Resultados del chance",
   "lead": "El chance Caribeña Noche realiza sus sorteos en jornada nocturna. Este viernes 18 de diciembre de 2026 los jugadores pueden consultar los resultados.",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -62,7 +62,7 @@
   "palabras": "Super Astro Luna, Resultados del chance",
   "lead": "El Super Astro Luna juega todos los días, incluidos domingos y festivos. Consulte el resultado del último sorteo, las cifras ganadoras y el signo zodiacal que acompañó la combinación de este viernes 18 de diciembre.",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -73,7 +73,7 @@
   "palabras": "MiLoto",
   "lead": "Resultado MiLoto sorteo 661 del viernes 18 de diciembre de 2026: números ganadores y nuevo acumulado de $330 millones",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -84,7 +84,7 @@
   "palabras": "Podcast, Programas completos",
   "lead": "La recapitulación de las noticias más importantes en Colombia y el mundo, con las voces de expertos e informes especiales.",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -95,7 +95,7 @@
   "palabras": "Noticias de hoy, Barranquilla, Aeropuerto Ernesto Cortissoz, España, Alejandro Char",
   "lead": "El alcalde de Barranquilla, Alejandro Char, le dio la bienvenida a los viajeros. Dijo que se trata de un hito en la historia de la capital del Atlántico.",
   "seccion": "politica",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -106,7 +106,7 @@
   "palabras": "Música",
   "lead": "La elección fue una charanga que terminó mezclándose con el dancehall y otros sonidos del Caribe colombiano.",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -117,7 +117,7 @@
   "palabras": "Latam Airlines, Aeropuerto Internacional El Dorado",
   "lead": "La aerolínea confirmó que las 152 personas que viajaban a bordo, junto con los pilotos y la tripulación, se encontraban en buenas condiciones",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -128,7 +128,7 @@
   "palabras": "Cámara de Representantes",
   "lead": "Tras cuatro días de discusión, la plenaria de la Cámara de Representantes aprobó la Ley de Rescate Fiscal.",
   "seccion": "politica",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -139,7 +139,7 @@
   "palabras": "",
   "lead": "Cerca de una docena de artículos fueron votados de manera diferente con respecto al Senado, por lo que ambas corporaciones deberán ponerse de acuerdo a más tardar el próximo lunes.",
   "seccion": "politica",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -150,7 +150,7 @@
   "palabras": "",
   "lead": "El gobernador de Boyacá aseguró que la amistad con él fue el “único pecado” del rector saliente y reveló que dos reconocidos políticos boyacenses habrían intentado evitar su elección. También recordó la trayectoria de varios excompañeros de universidad que llegaron a importantes cargos nacionales.",
   "seccion": "politica",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -161,7 +161,7 @@
   "palabras": "",
   "lead": "La alta corte confirmó la pérdida de investidura de la cabildante del Nuevo Liberalismo, quien fue elegida para el periodo 2024-2027. La decisión está relacionada con un contrato celebrado con el Ministerio del Interior dentro del año anterior a las elecciones territoriales de 2023.",
   "seccion": "politica",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -172,7 +172,7 @@
   "palabras": "",
   "lead": "Más de 50 participantes ofrecen sus preparaciones tradicionales hasta el 26 de diciembre",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -183,6 +183,754 @@
   "palabras": "Actualidad,Terremoto en Colombia,terremoto,Temblor,Servicio Geológico Colombiano,Chaparral,Tolima,Valle del Cauca,Cundinamarca,Gobernación de Santander",
   "lead": "Estos son los últimos movimientos que reportó la entidad y lo que dejó la semana sísmica en el país.",
   "seccion": "tolima",
+  "nueva": false,
+  "tambien": []
+ },
+ {
+  "medio": "Blu Radio",
+  "titulo": "El Bagre se quedó sin bomberos en plena temporada de alerta por incendios forestales: no les pagan",
+  "enlace": "https://www.bluradio.com/regiones/antioquia/el-bagre-se-quedo-sin-bomberos-en-plena-temporada-de-alerta-por-incendios-forestales-no-les-pagan-rg10",
+  "fecha": "2026-12-19T06:46:59-05:00",
+  "palabras": "Noticias de hoy, Antioquia, Fenómeno de El Niño",
+  "lead": "Los socorristas advirtieron que no reactivarán sus labores hasta que desde la Administración Municipal no se salden los recursos pendientes.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Blu Radio",
+  "titulo": "Con niños robot y barrios ficticios: así prueban los carros autónomos antes de salir a las calles",
+  "enlace": "https://www.bluradio.com/motor/con-ninos-robot-y-barrios-ficticios-asi-prueban-los-carros-autonomos-antes-de-salir-a-las-calles-so35",
+  "fecha": "2026-12-19T07:46:14-05:00",
+  "palabras": "Autos inteligentes, Inteligencia Artificial, Vehículos",
+  "lead": "En Estados Unidos existe un circuito de más de 32 hectáreas dedicado a recrear los escenarios más difíciles que puede enfrentar un conductor en el día a día.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Blu Radio",
+  "titulo": "Colombia en alerta por las altas temperaturas: Noticias de la Mañana, 19 de diciembre 2026",
+  "enlace": "https://www.bluradio.com/noticias-de-la-manana/colombia-en-alerta-por-las-altas-temperaturas-noticias-de-la-manana-19-de-diciembre-2026-pr30",
+  "fecha": "2026-12-19T08:16:14-05:00",
+  "palabras": "Podcast, Programas completos",
+  "lead": "En Noticias de la Mañana del sábado, 19 de diciembre de 2026. Conozca los hechos que son noticia en Colombia y el mundo con el servicio informativo de Blu Radio.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Blu Radio",
+  "titulo": "Esta es la fecha clave para la Ley de Rescate Económico tras ser aprobada: le falta un trámite",
+  "enlace": "https://www.bluradio.com/nacion/esta-es-la-fecha-clave-para-la-ley-de-rescate-economico-tras-ser-aprobada-le-falta-un-tramite-so35",
+  "fecha": "2026-12-19T07:38:23-05:00",
+  "palabras": "Reforma tributaria, Gobierno nacional",
+  "lead": "La Ley de Rescate Económico superó las votaciones en Cámara y Senado, pero todavía tiene pendiente un procedimiento que definirá su futuro.",
+  "seccion": "politica",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Blu Radio",
+  "titulo": "Calor extremo en el Caribe: sensación térmica supera los 40 °C este fin de semana",
+  "enlace": "https://www.bluradio.com/regiones/caribe/calor-extremo-en-el-caribe-sensacion-termica-supera-los-40-c-este-fin-de-semana-rg10",
+  "fecha": "2026-12-19T07:56:00-05:00",
+  "palabras": "Noticias de hoy, Barranquilla, Ideam, Ola de calor, Caribe",
+  "lead": "En algunas partes de la región como la ciudad de Valledupar, las temperaturas pueden alcanzar los 40 grados celsius. En Barranquilla el Ideam prevé que el termómetro llegué a los 37 grados.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Blu Radio",
+  "titulo": "Niños de 2 y 8 años, nuevas víctimas de la pirotecnia en Antioquia: ambos manipularon elementos",
+  "enlace": "https://www.bluradio.com/regiones/antioquia/ninos-de-2-y-8-anos-nuevas-victimas-de-la-pirotecnia-en-antioquia-ambos-manipularon-elementos-rg10",
+  "fecha": "2026-12-19T08:19:45-05:00",
+  "palabras": "Medellín, Quemados con pólvora, Noticias de hoy",
+  "lead": "A pesar de las campañas institucionales para evitar la quema de pólvora en Antioquia, ascendió a 16 la cifra de menores de edad afectados por la pirotecnia, con dos nuevos casos que se registraron en las últimas horas.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Blu Radio",
+  "titulo": "Reportan fuerte temblor de magnitud 5,3: tuvo réplica de 5,5",
+  "enlace": "https://www.bluradio.com/mundo/reportan-fuerte-temblor-de-magnitud-5-3-tuvo-replica-de-5-5-so35",
+  "fecha": "2026-12-19T08:15:08-05:00",
+  "palabras": "Guatemala, Temblor hoy",
+  "lead": "Ambos movimientos tuvieron una profundidad de 35 kilómetros y se sintieron en varias ciudades.",
+  "seccion": "internacional",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Blu Radio",
+  "titulo": "Investigador de Google renuncia y advierte sobre los riesgos de la inteligencia artificial",
+  "enlace": "https://www.bluradio.com/tecnologia/un-chernobil-de-la-ia-la-preocupante-advertencia-de-investigador-que-renuncio-a-google-cb20",
+  "fecha": "2026-12-19T09:19:25-05:00",
+  "palabras": "Inteligencia Artificial, Google",
+  "lead": "El investigador de DeepMind pide ralentizar el desarrollo de esta tecnología hasta comprender mejor su funcionamiento y sus posibles consecuencias.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Blu Radio",
+  "titulo": "Juicio por la muerte de Diego Maradona: cuándo se conocerá el veredicto y qué penas piden",
+  "enlace": "https://www.bluradio.com/deportes/futbol/muerte-de-maradona-justicia-argentina-definira-si-hubo-responsables-en-la-muerte-del-10-cb20",
+  "fecha": "2026-12-19T09:13:43-05:00",
+  "palabras": "Diego Maradona, Muerte Maradona, Argentina",
+  "lead": "Tras un primer juicio anulado, 51 audiencias y más de 70 testigos, la justicia argentina determinará la responsabilidad de seis profesionales de la salud.",
+  "seccion": "deportes",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Blu Radio",
+  "titulo": "Renta Ciudadana confirmó cuándo entregará los pagos de enero 2027: fechas y calendario",
+  "enlace": "https://www.bluradio.com/economia/renta-ciudadana-confirmo-cuando-entregara-los-pagos-de-enero-2027-fechas-y-calendario-so35",
+  "fecha": "2026-12-19T08:53:44-05:00",
+  "palabras": "Renta ciudadana, Prosperidad Social, Devolución del IVA",
+  "lead": "Prosperidad Social anunció el periodo de entrega de recursos para los hogares beneficiarios del programa y la Compensación del IVA.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Blu Radio",
+  "titulo": "Expresidente Uribe cuestiona nuevo impuesto a la riqueza aprobado en la Cámara",
+  "enlace": "https://www.bluradio.com/nacion/expresidente-uribe-cuestiona-nuevo-impuesto-a-la-riqueza-aprobado-en-la-camara-cb20",
+  "fecha": "2026-12-19T09:01:38-05:00",
+  "palabras": "Álvaro Uribe Vélez, Cámara de Representantes, Reforma tributaria",
+  "lead": "El expresidente Álvaro Uribe lanzó críticas al nuevo impuesto al patrimonio y aseguró que podría provocar la salida de capitales de Colombia.",
+  "seccion": "politica",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Blu Radio",
+  "titulo": "Hallan sin vida a niña indígena de dos años que estaba desaparecida en Dabeiba, Antioquia",
+  "enlace": "https://www.bluradio.com/regiones/antioquia/hallan-sin-vida-a-nina-indigena-de-dos-anos-que-estaba-desaparecida-en-dabeiba-antioquia-rg10",
+  "fecha": "2026-12-19T09:04:25-05:00",
+  "palabras": "Noticias de hoy, Antioquia, Fiscalía General de la Nación",
+  "lead": "La menor fue encontrada en un río, en el sector de Pavarandó, en límites entre los municipios de Mutatá y Dabeiba, entre el Occidente y el Urabá antioqueño.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Blu Radio",
+  "titulo": "¿Qué hay detrás de los villancicos más populares? Experto revela su origen",
+  "enlace": "https://www.bluradio.com/sociedad/que-hay-detras-de-los-villancicos-mas-populares-experto-revela-su-origen-pr30",
+  "fecha": "2026-12-19T10:00:11-05:00",
+  "palabras": "Villancicos, Navidad, Novena de Aguinaldo, Novenas de Navidad",
+  "lead": "Bernardo Nieto Sotomayor compartió las historias y curiosidades detrás de algunos de los cantos navideños más conocidos en el mundo.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Blu Radio",
+  "titulo": "Barranquilla lista para la despedida de Teo: 800 policías y PMU garantizarán la seguridad",
+  "enlace": "https://www.bluradio.com/regiones/caribe/barranquilla-lista-para-la-despedida-de-teo-800-policias-y-pmu-garantizaran-la-seguridad-rg10",
+  "fecha": "2026-12-19T09:36:11-05:00",
+  "palabras": "Teófilo Gutiérrez, Estadio Metropolitano de Barranquilla, Abelardo De La Espriella, Alejandro Char, Barranquilla",
+  "lead": "La Alcaldía también activó la alerta amarilla en toda la red hospitalaria. La puertas del Metropolitano se abrirán a las 2 de la tarde.",
+  "seccion": "politica",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Blu Radio",
+  "titulo": "Procuraduría formula cargos contra subcontralor de Bucaramanga por presunto doble vínculo laboral",
+  "enlace": "https://www.bluradio.com/regiones/santanderes/procuraduria-formula-cargos-contra-subcontralor-de-bucaramanga-por-presunto-doble-vinculo-laboral-rg10",
+  "fecha": "2026-12-19T09:51:34-05:00",
+  "palabras": "Bucaramanga, Noticias de hoy, Blu Radio, Santander, Procuraduría General de la Nación",
+  "lead": "El proceso disciplinario busca establecer si el funcionario habría incumplido sus obligaciones laborales y funcionales al mantener dos vinculaciones desde enero de 2026.",
+  "seccion": "politica",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Blu Radio",
+  "titulo": "MIO Cable retoma operaciones en Cali: así será el regreso del transporte aéreo en la comuna 20",
+  "enlace": "https://www.bluradio.com/regiones/pacifico/mio-cable-retoma-operaciones-en-cali-asi-sera-el-regreso-del-transporte-aereo-en-la-comuna-20-rg10",
+  "fecha": "2026-12-19T10:08:24-05:00",
+  "palabras": "MIO, Cali",
+  "lead": "La recuperación implicó estudios técnicos en sus 14 pilonas, intervenciones en la infraestructura electromecánica y la importación de repuestos desde Alemania para reparar las cabinas.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Blu Radio",
+  "titulo": "Cuatro capturados por homicidio y tráfico de drogas: así operaba “La Iluminada” en Kennedy",
+  "enlace": "https://www.bluradio.com/regiones/bogota/cuatro-capturados-por-homicidio-y-trafico-de-drogas-asi-operaba-la-iluminada-en-kennedy-rg10",
+  "fecha": "2026-12-19T09:43:30-05:00",
+  "palabras": "Kennedy, Asesinatos",
+  "lead": "Seis allanamientos permitieron capturar a cuatro presuntos integrantes de ‘La Iluminada’, organización investigada por comercializar marihuana y bazuco en el barrio Boitá.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Blu Radio",
+  "titulo": "Contratos serán revisados uno a uno en las 33 regionales del ICBF",
+  "enlace": "https://www.bluradio.com/nacion/contratos-seran-revisados-uno-a-uno-en-las-33-regionales-del-icbf-rg10",
+  "fecha": "2026-12-19T09:54:58-05:00",
+  "palabras": "ICBF",
+  "lead": "Carolina Restrepo pidió verificar las contrataciones de personal en todas las regionales del Instituto, con especial seguimiento al área de Comunicaciones. El anuncio se conoce después de que la funcionaria presentara ante la Fiscalía una denuncia por presuntas irregularidades en contratos que…",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "De casa histórica a sede internacional de 22 ciudades: así renace Madame Augustine en Santa Marta",
+  "enlace": "https://caracol.com.co/2026/12/19/de-casa-historica-a-sede-internacional-de-22-ciudades-asi-renace-madame-augustine-en-santa-marta/",
+  "fecha": "2026-12-19T10:26:10-05:00",
+  "palabras": "",
+  "lead": "La antigua Casa Madame Augustine fue preabierta como sede de la Secretaría Técnica de la Alianza Iberoamérica 500+, impulsada por CAF y la Secretaría General Iberoamericana.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "Carlos Tévez tendrá su despedida en La Bombonera: conozca los detalles del homenaje",
+  "enlace": "https://caracol.com.co/2026/12/19/carlos-tevez-tendra-su-despedida-en-la-bombonera-conozca-los-detalles-del-homenaje/",
+  "fecha": "2026-12-19T10:24:07-05:00",
+  "palabras": "",
+  "lead": "Leyendas del fútbol mundial acompañarán al ídolo de Boca Juniors en una jornada especial el próximo 20 de diciembre.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "Dos mujeres fueron asesinadas con arma de fuego en Norte de Santander",
+  "enlace": "https://caracol.com.co/2026/12/19/dos-mujeres-fueron-asesinadas-con-arma-de-fuego-en-norte-de-santander/",
+  "fecha": "2026-12-19T10:15:06-05:00",
+  "palabras": "",
+  "lead": "Los hechos se presentaron en Ocaña y El Zulia.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "Dos muertos por accidentes de motocicletas en Cartagena",
+  "enlace": "https://caracol.com.co/2026/12/19/dos-muertos-por-accidentes-de-motocicletas-en-cartagena/",
+  "fecha": "2026-12-19T10:12:11-05:00",
+  "palabras": "",
+  "lead": "Los casos tuvieron lugar en El Pozón y Olaya",
+  "seccion": "alto",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "Presidente De La Espriella anunció 21 capturas en ofensiva contra bandas criminales en Buenaventura",
+  "enlace": "https://caracol.com.co/2026/12/19/presidente-de-la-espriella-anuncio-21-capturas-en-ofensiva-contra-bandas-criminales-en-buenaventura/",
+  "fecha": "2026-12-19T10:07:42-05:00",
+  "palabras": "",
+  "lead": "Operativos dejaron más de cuatro toneladas de drogas y 75 kilos de explosivos incautados.",
+  "seccion": "politica",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "Lluvias y temperaturas de hasta 40°C: así estará el clima del fin de semana 19 y 20 de diciembre",
+  "enlace": "https://caracol.com.co/2026/12/19/lluvias-y-temperaturas-de-hasta-40c-asi-estara-el-clima-del-fin-de-semana-19-y-20-de-diciembre/",
+  "fecha": "2026-12-19T09:38:13-05:00",
+  "palabras": "",
+  "lead": "Le contamos cómo estará el clima este fin de semana en Colombia, según el pronóstico del IDEAM. Conozca cuáles son las regiones donde se esperan fuertes lluvias, precipitaciones ligeras a moderadas y tiempo seco.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "Dos presuntos integrantes del ELN fueron capturados en Anorí, tenían dos fusiles y una pistola",
+  "enlace": "https://caracol.com.co/2026/12/19/dos-presuntos-integrantes-del-eln-fueron-capturados-en-anori-tenian-dos-fusiles-y-una-pistola/",
+  "fecha": "2026-12-19T10:04:17-05:00",
+  "palabras": "",
+  "lead": "A los detenidos en el área urbana de esa población del Nordeste también les halló una bandera del grupo ilegal.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "Pitbull, uno de los artistas que cantará en Barranquilla durante el Carnaval 2027",
+  "enlace": "https://caracol.com.co/2026/12/19/pitbull-uno-de-los-artistas-que-cantara-en-barranquilla-durante-el-carnaval-2027/",
+  "fecha": "2026-12-19T09:48:59-05:00",
+  "palabras": "",
+  "lead": "El artista se presentará el 6 de febrero en el Estadio Metropolitano.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "Tres heridos por explosivos lanzados desde drones en El Tarra, Norte de Santander",
+  "enlace": "https://caracol.com.co/2026/12/19/tres-heridos-por-explosivos-lanzados-desde-drones-en-el-tarra-norte-de-santander/",
+  "fecha": "2026-12-19T09:57:15-05:00",
+  "palabras": "",
+  "lead": "A una vivienda de la zona rural lanzaron cuatro artefactos.",
+  "seccion": "alto",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "Este domingo serán implosionados dos edificios afectados por el terremoto en Cali",
+  "enlace": "https://caracol.com.co/2026/12/19/este-domingo-seran-implosionados-dos-edificios-afectados-por-el-terremoto-en-cali/",
+  "fecha": "2026-12-19T09:47:40-05:00",
+  "palabras": "",
+  "lead": "Las autoridades tienen listo el operativo de seguridad y movilidad para la demolición controlada de Ana Pilar y Multifamiliar Laureles.",
+  "seccion": "alto",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "Investigan doble homicidio en Galapa, Atlántico: sicarios se movilizaban en una moto",
+  "enlace": "https://caracol.com.co/2026/12/19/investigan-doble-homicidio-en-galapa-atlantico-sicarios-se-movilizaban-en-una-moto/",
+  "fecha": "2026-12-19T09:38:29-05:00",
+  "palabras": "",
+  "lead": "Las víctimas se encontraban en inmediaciones de una cancha de fútbol.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "Asciende el número de lesionados por pólvora en Norte de Santander",
+  "enlace": "https://caracol.com.co/2026/12/19/asciende-el-numero-de-lesionados-por-polvora-en-norte-de-santander/",
+  "fecha": "2026-12-19T09:36:34-05:00",
+  "palabras": "",
+  "lead": "Ya son 16 los menores de edad afectados durante la temporada de fin de año.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "Frontier Airlines inicia vuelos directos entre Cartagena y Orlando- Florida",
+  "enlace": "https://caracol.com.co/2026/12/19/frontier-airlines-inicia-vuelos-directos-entre-cartagena-y-orlando-florida/",
+  "fecha": "2026-12-19T09:32:49-05:00",
+  "palabras": "",
+  "lead": "La aerolínea estadounidense puso en marcha una nueva conexión internacional desde el aeropuerto Rafael Núñez, con una frecuencia inicial de un vuelo por semana",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "Vuelo inaugural entre Madrid – Barranquilla aterrizó con 290 pasajeros de varios países",
+  "enlace": "https://caracol.com.co/2026/12/19/vuelo-inaugural-entre-madrid-barranquilla-aterrizo-con-290-pasajeros-de-varios-paises/",
+  "fecha": "2026-12-19T09:32:11-05:00",
+  "palabras": "",
+  "lead": "Este vuelo tendrá tres frecuencias semanales, los lunes, viernes y domingos.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "El papa León XIV recibió en audiencia privada al rey Juan Carlos I",
+  "enlace": "https://caracol.com.co/2026/12/19/el-papa-leon-xiv-recibio-en-audiencia-privada-al-rey-juan-carlos-i/",
+  "fecha": "2026-12-19T09:30:43-05:00",
+  "palabras": "",
+  "lead": "El rey llegó al vaticano alrededor del medio dia hora local en un carro con banderines de España y salió de la Santa Sede a las 13.21 escoltado por policías italianos.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "Dos ataques con explosivos contra establecimientos comerciales en menos de 24 horas en Campoalegre",
+  "enlace": "https://caracol.com.co/2026/12/19/dos-ataques-con-explosivos-contra-establecimientos-comerciales-en-menos-de-24-horas-en-campoalegre/",
+  "fecha": "2026-12-19T09:25:53-05:00",
+  "palabras": "",
+  "lead": "El hecho ocurrió durante la madrugada de este sábado y dejó daños en la fachada del establecimiento. Es el segundo ataque con explosivos registrado en este municipio en menos de un día.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "Vancouver Whitecaps de Édier Ocampo y Thomas Muller se consagra campeón de la MLS",
+  "enlace": "https://caracol.com.co/2026/12/19/vancouver-whitecaps-de-edier-ocampo-y-thomas-muller-se-consagra-campeon-de-la-mls/",
+  "fecha": "2026-12-19T08:37:20-05:00",
+  "palabras": "",
+  "lead": "Se trata del primer título del Vancouver bajo el format de la Major League Soccer (MLS).",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "Renta Ciudadana iniciará pagos en Bolívar el 18 de enero de 2027",
+  "enlace": "https://caracol.com.co/2026/12/19/renta-ciudadana-iniciara-pagos-en-bolivar-el-18-de-enero-de-2027/",
+  "fecha": "2026-12-19T09:23:11-05:00",
+  "palabras": "",
+  "lead": "Será la primera transferencia del año",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "Concejal de Circasia, Quindío que fue robado y herido lamenta que sindicado haya quedado en libertad",
+  "enlace": "https://caracol.com.co/2026/12/19/concejal-de-circasia-quindio-que-fue-robado-y-herido-lamenta-que-sindicado-haya-quedado-en-libertad/",
+  "fecha": "2026-12-19T09:18:37-05:00",
+  "palabras": "",
+  "lead": "A pesar de que la Policía capturó y recuperó los elementos hurtados, un juez de control de garantías dejó en libertad al sindicado, aunque sigue vinculado al proceso",
+  "seccion": "politica",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "Uribe cuestionó el impuesto al patrimonio que revivió en la Cámara para la Ley de Financiamiento",
+  "enlace": "https://caracol.com.co/2026/12/19/uribe-cuestiono-el-impuesto-al-patrimonio-en-ley-de-financiamiento-que-revivio-en-la-camara/",
+  "fecha": "2026-12-19T08:57:27-05:00",
+  "palabras": "",
+  "lead": "Se trata de un nuevo impuesto a la riqueza para patrimonios superiores a $4.000 millones.",
+  "seccion": "politica",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "Destruyen dos cilindros con explosivos en zona rural de Cúcuta",
+  "enlace": "https://caracol.com.co/2026/12/19/destruyen-dos-cilindros-con-explosivos-en-zona-rural-de-cucuta/",
+  "fecha": "2026-12-19T09:06:36-05:00",
+  "palabras": "",
+  "lead": "El Ejército realizó una detonación controlada en la vía a Carmen de Tonchalá.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "Zona de Casebanco en la vereda San Juan de la China en Ibagué tiene por primera vez internet",
+  "enlace": "https://caracol.com.co/2026/12/19/zona-de-casebanco-en-la-vereda-san-juan-de-la-china-en-ibague-tiene-por-primera-vez-internet/",
+  "fecha": "2026-12-19T09:06:22-05:00",
+  "palabras": "",
+  "lead": "Esta iniciativa, liderada por la Secretaría de Tecnologías de la Información, Innovación y Transformación Digital de Ibagué, permite llevar internet comunitario a la zona rural.",
+  "seccion": "tolima",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "El sabor de la tradición: comienza HOY el Festival de la Hoja en el barrio La Joya en Bucaramanga",
+  "enlace": "https://caracol.com.co/2026/12/19/el-sabor-de-la-tradicion-comienza-hoy-el-festival-de-la-hoja-en-el-barrio-la-joya-en-bucaramanga/",
+  "fecha": "2026-12-19T09:06:00-05:00",
+  "palabras": "",
+  "lead": "El evento gastronómico se realizará este 19 y 20 de diciembre. Habrá tamales, envueltos, mute, carnes y música, con la participación de emprendedores de la comunidad.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "¿Cuánto sería la quincena del salario mínimo 2027? Desglose 1 SMMLV con descuento salud y pensión",
+  "enlace": "https://caracol.com.co/2026/12/19/cuanto-seria-la-quincena-del-salario-minimo-2027-desglose-1-smmlv-con-descuento-salud-y-pension/",
+  "fecha": "2026-12-19T08:59:28-05:00",
+  "palabras": "",
+  "lead": "Así quedará el cálculo para la quincena de los trabajadores en Colombia a partir del salario mínimo en 2027.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "Teófilo Gutiérrez HOY le dice adió al fútbol: prográmese con la hora de su partido de despedida",
+  "enlace": "https://caracol.com.co/2026/12/19/teofilo-gutierrez-hoy-le-dice-adio-al-futbol-programese-con-la-hora-de-su-partido-de-despedida/",
+  "fecha": "2026-12-19T08:51:32-05:00",
+  "palabras": "",
+  "lead": "El histórico delantero barranquillero tendrá su partido de despedida este sábado en el renovado estadio Metropolitano.",
+  "seccion": "deportes",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "Aumentan a 19 los muertos por naufragio de embarcación en Lampedusa: nueve eran menores",
+  "enlace": "https://caracol.com.co/2026/12/19/aumentan-a-17-los-muertos-por-naufragio-de-embarcacion-en-lampedusa-ocho-eran-menores/",
+  "fecha": "2026-12-19T07:33:38-05:00",
+  "palabras": "",
+  "lead": "Los guardacostas italianos revelaron que los migrantes procedían de Etiopía, Ghana, Nigeria, Sudán y Somalia",
+  "seccion": "alto",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "Fue hallada sin vida una niña indígena de dos años que estaba desaparecida en Dabeiba",
+  "enlace": "https://caracol.com.co/2026/12/19/fue-hallada-sin-vida-una-nina-indigena-de-dos-anos-que-estaba-desaparecida-en-dabeiba/",
+  "fecha": "2026-12-19T07:59:59-05:00",
+  "palabras": "",
+  "lead": "Al parecer, la menor que estaba al cuidado de una adolescente de 13 años estaba desaparecida desde el pasado 14 de diciembre.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "“La libertad de los ciudadanos no se condiciona”: Adriana Matiz, gobernadora del Tolima",
+  "enlace": "https://caracol.com.co/2026/12/19/la-libertad-de-los-ciudadanos-no-se-condiciona-adriana-matiz-gobernadora-del-tolima/",
+  "fecha": "2026-12-19T07:19:46-05:00",
+  "palabras": "",
+  "lead": "Matiz anunció que en el año 2027 se realizarán consejos de seguridad territoriales para articular de manera clara y precisa con la Fuerza Pública y las autoridades regionales priorización de inversión en seguridad.",
+  "seccion": "tolima",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "Alejo Arante presenta su canción “Este 24” dedicado a quienes ya no están en festividades navideñas",
+  "enlace": "https://caracol.com.co/2026/12/19/alejo-arante-presenta-su-cancion-este-24-dedicado-a-quienes-ya-no-estan-en-festividades-navidenas/",
+  "fecha": "2026-12-19T08:25:36-05:00",
+  "palabras": "",
+  "lead": "El artista bumangués dedicó esta canción a un familiar que perdió durante 2026 y con quien compartía mucho tiempo.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "Santander enfrenta una Navidad en alerta por incendios forestales: 78 municipios en riesgo",
+  "enlace": "https://caracol.com.co/2026/12/19/santander-enfrenta-una-navidad-en-alerta-por-incendios-forestales-78-municipios-en-riesgo/",
+  "fecha": "2026-12-19T08:00:00-05:00",
+  "palabras": "",
+  "lead": "Las altas temperaturas y la reducción de las lluvias mantienen al 85% del departamento en alerta, 33 municipios en alerta roja.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "Jose Mourinho apunta contra una figura del Real Madrid: “Un jugador no puede condicionar”",
+  "enlace": "https://caracol.com.co/2026/12/19/jose-mourinho-apunta-contra-una-figura-del-real-madrid-un-jugador-no-puede-condicionar/",
+  "fecha": "2026-12-19T08:10:10-05:00",
+  "palabras": "",
+  "lead": "El técnico portugués se refirió a la posible salida de un jugador de la plantilla de cara a la temporada 2027.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "Acuerdo comercial entre Colombia y Estados Unidos abriría oportunidades para Boyacá",
+  "enlace": "https://caracol.com.co/2026/12/19/acuerdo-comercial-entre-colombia-y-estados-unidos-abriria-oportunidades-para-boyaca/",
+  "fecha": "2026-12-19T08:10:01-05:00",
+  "palabras": "",
+  "lead": "La baja diversificación de los productos y la escasa participación en el mercado estadounidense siguen siendo retos para los exportadores boyacenses.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "Este es el municipio más pequeño de Santander: Tiene menos de 2.000 habitantes ¿Lo conoce?",
+  "enlace": "https://caracol.com.co/2026/12/19/este-es-el-municipio-mas-pequeno-de-santander-tiene-menos-de-2000-habitantes-lo-conoce/",
+  "fecha": "2026-12-19T07:37:44-05:00",
+  "palabras": "",
+  "lead": "Este municipio es conocido como el “pueblo fantasma” por su tranquilidad y por tener un casco urbano con menor cantidad de habitantes.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "Con correo fraudulento de la Alcaldía de Ibagué estarían tratando de tumbar a los ciudadanos",
+  "enlace": "https://caracol.com.co/2026/12/19/alertan-que-correo-fraudulento-de-la-alcaldia-de-ibague-podria-generar-problemas-de-ciberseguridad/",
+  "fecha": "2026-12-19T06:09:07-05:00",
+  "palabras": "",
+  "lead": "Desde la Alcaldía de Ibagué recomiendan a las personas que hayan abierto algún enlace o se descargado el archivo adjunto de este correo, reportar de inmediato a la Secretaría de las Tecnologías de la Información, Innovación y Transformación Digital de la Alcaldía de Ibagué.",
+  "seccion": "tolima",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "Más de 30.000 pasaportes esperan entrega en consulados y la Cancillería dice que no hay congestión",
+  "enlace": "https://caracol.com.co/2026/12/19/mas-de-30000-pasaportes-esperan-entrega-en-consulados-y-la-cancilleria-dice-que-no-hay-congestion/",
+  "fecha": "2026-12-19T07:00:00-05:00",
+  "palabras": "",
+  "lead": "Las dos ciudades que más pasaportes tienen son Nueva York y Miami con más de 2.000 pendientes cada una.",
+  "seccion": "politica",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "Ha existido temor de reconocer la presencia del Clan del Golfo: secretario de Seguridad del Tolima",
+  "enlace": "https://caracol.com.co/2026/12/19/ha-existido-temor-de-reconocer-la-presencia-del-clan-del-golfo-secretario-de-seguridad-del-tolima/",
+  "fecha": "2026-12-19T06:59:13-05:00",
+  "palabras": "",
+  "lead": "Según Alfredo Bocanegra Varón hay serios indicciones de que este grupo armado está operando en varias zonas del departamento.",
+  "seccion": "tolima",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "Once Caldas vs. América HOY: hora y cómo seguir EN VIVO la final de la Copa Colombia",
+  "enlace": "https://caracol.com.co/2026/12/19/once-caldas-vs-america-hoy-hora-y-como-seguir-en-vivo-la-final-de-la-copa-colombia/",
+  "fecha": "2026-12-19T06:49:41-05:00",
+  "palabras": "",
+  "lead": "Ambos equipos en búsqueda de conquistar por primera vez la Copa Colombia, en el último partido de la temporada del fútbol colombiano.",
+  "seccion": "deportes",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "¿Cuál es la edad máxima para afiliarse a Colpensiones? Requisitos para traslado y puntos clave",
+  "enlace": "https://caracol.com.co/2026/12/19/cual-es-la-edad-maxima-para-afiliarse-a-colpensiones-requisitos-para-traslado-y-puntos-clave/",
+  "fecha": "2026-12-19T06:45:18-05:00",
+  "palabras": "",
+  "lead": "Le contamos todo lo que debe saber sobre la afiliación a Colpensiones o si quiere trasladarse a este fondo de pensiones.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "Aumenta a 110 las familias desplazadas en Valdivia, Antioquia",
+  "enlace": "https://caracol.com.co/2026/12/19/aumenta-a-110-las-familias-desplazadas-en-valdivia-antioquia/",
+  "fecha": "2026-12-19T05:45:21-05:00",
+  "palabras": "",
+  "lead": "El censo indica que son 340 los campesinos que se autoalbergaron en veredas aledañas al corregimiento de Puerto Valdivia.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "🔴Día 4 Novena de Navidad 2026: orden completo, consideraciones cuarto día y oración al Niño Jesús",
+  "enlace": "https://caracol.com.co/2026/12/19/dia-4-novena-de-navidad-2026-orden-completo-consideraciones-cuarto-dia-y-oracion-al-nino-jesus/",
+  "fecha": "2026-12-19T06:00:00-05:00",
+  "palabras": "",
+  "lead": "La Novena de Aguinaldos para este sábado, 19 de diciembre de 2026, con su cuarto día. Le contamos el orden completo, las consideraciones del día y el PDF de la novena completa.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "Se habilitó la Autopista Norte después de permanecer 12 horas cerrada",
+  "enlace": "https://caracol.com.co/2026/12/19/se-habilito-la-autopista-norte-despues-de-permanecer-12-horas-cerrada/",
+  "fecha": "2026-12-19T02:21:32-05:00",
+  "palabras": "",
+  "lead": "La movilidad en la vía que comunica a Bogotá con Chía se vio seriamente afectada.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "La FM",
+  "titulo": "¿Por qué Venezuela pide en extradición a Angélica Monsalve? Esta es la denuncia en su contra",
+  "enlace": "https://www.lafm.com.co/actualidad/angelica-monsalve-extradicion-venezuela-caso-fiscalia-general-de-la-nacion-420729",
+  "fecha": "2026-12-19T10:04:00-05:00",
+  "palabras": "Actualidad,extradición,Venezuela,Estafa,hurto,Picaleña,Cárcel,Fiscalía General de la Nación",
+  "lead": "La exfiscal Angélica Monsalve está en la cárcel La Picaleña de Ibagué. Venezuela la requiere en extradición por una denuncia de un empresario iraní.",
+  "seccion": "internacional",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "La FM",
+  "titulo": "Cuál fue la falla que causó la emergencia en vuelo de Latam",
+  "enlace": "https://www.lafm.com.co/actualidad/vuelo-de-latam-cucuta-bogota-causa-de-la-emergencia-aerea-420722",
+  "fecha": "2026-12-19T10:03:00-05:00",
+  "palabras": "Actualidad,Emergencia,aerolineas,Latam,aeropuerto",
+  "lead": "Vuelo de Latam Cúcuta-Bogotá aterrizó de emergencia en El Dorado por despresurización. El capitán explicó qué ocurrió.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "La FM",
+  "titulo": "Qué hace de Natagaima uno de los pueblos más calientes de Colombia",
+  "enlace": "https://www.lafm.com.co/sociedad/asi-es-vivir-en-natagaima-tolima-el-pueblo-donde-el-calor-supera-los-42-grados-420724",
+  "fecha": "2026-12-19T09:55:00-05:00",
+  "palabras": "Sociedad,Temporada seca,Temperatura,Sequía,Incendios forestales en Colombia,Alerta roja,Cortes de agua",
+  "lead": "Natagaima, Tolima, registra temperaturas de hasta 43,5 grados. Alcaldesa advierte sobre pérdidas de cultivos, animales y problemas de agua.",
+  "seccion": "tolima",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "La FM",
+  "titulo": "Policía reforzará la vigilancia en la Vía Panamericana",
+  "enlace": "https://www.lafm.com.co/orden-publico/via-panamericana-sera-militarizada-tras-orden-presidencial-cuales-seran-puntos-prioridades-420721",
+  "fecha": "2026-12-19T09:38:00-05:00",
+  "palabras": "Orden Público,Vía Panamericana,Abelardo de la Espriella,Valle del Cauca,Secretaría de Movilidad,Cierres viales",
+  "lead": "Con un plan de choque buscan enfrentar a las diferentes estructuras criminales que tienen presencia en la Vía Panamericana.",
+  "seccion": "politica",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "La FM",
+  "titulo": "Exfiscal Angélica Monsalve confirmó que fue trasladada a la cárcel La Picaleña de Ibagué",
+  "enlace": "https://www.lafm.com.co/politica/exfiscal-angelica-monsalve-confirmo-traslado-a-carcel-la-picalena-de-ibague-420725",
+  "fecha": "2026-12-19T08:38:00-05:00",
+  "palabras": "Política,extradición,Venezuela,Orden de detención,Fiscalía General de la Nación,Corte Suprema de Justicia,Ministerio de Justicia,Cárcel La Picota,Procesos judiciales",
+  "lead": "La exfiscal delegada es requerida por parte de la justicia venezolana por delitos como estafa y hurto a en empresario de ese país.",
+  "seccion": "tolima",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "La FM",
+  "titulo": "Luz verde para demoler 36 edificios en Cali tras terremoto",
+  "enlace": "https://www.lafm.com.co/actualidad/terremoto-en-cali-demolicion-de-36-edificios-y-cierres-viales-este-domingo-420712",
+  "fecha": "2026-12-19T08:09:00-05:00",
+  "palabras": "Actualidad,Terremoto en Colombia,Cali, Colombia,Valle del Cauca",
+  "lead": "Las autoridades en Cali anunciaron la demolición de 36 edificaciones que resultaron afectadas tras el terremoto del pasado 10 de agosto.",
+  "seccion": "alto",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "La FM",
+  "titulo": "Uribe cuestionó el impuesto a la riqueza aprobado en Cámara",
+  "enlace": "https://www.lafm.com.co/politica/alvaro-uribe-cuestiono-impuesto-riqueza-aprobado-camara-de-representantes-420717",
+  "fecha": "2026-12-19T08:00:00-05:00",
+  "palabras": "Política,Reforma tributaria,Impuestos,Álvaro Uribe,Cámara de Representantes,Contribuyentes,obligaciones tributarias,Recaudo tributario,medidas fiscales,Impuesto de Renta,Proyecto de ley",
+  "lead": "Álvaro Uribe criticó el nuevo impuesto a la riqueza aprobado por la Cámara y explicó por qué considera que afectaría la inversión y el empleo.",
+  "seccion": "politica",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "La FM",
+  "titulo": "¿Qué impuestos cambiarían con la Ley de Rescate Fiscal?",
+  "enlace": "https://www.lafm.com.co/economia/ley-de-rescate-fiscal-impuestos-que-cambiarian-y-propuestas-hundidas-420715",
+  "fecha": "2026-12-19T07:48:00-05:00",
+  "palabras": "Economía,Reforma tributaria,Impuesto de Renta,Impuestos,Recaudo tributario,medidas fiscales,Plan de austeridad",
+  "lead": "Ley de Rescate Fiscal: conozca qué impuestos y cambios aprobaron Senado y Cámara, qué propuestas quedaron por fuera y a quiénes afectarían.",
+  "seccion": "politica",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "La FM",
+  "titulo": "Notarías ajustarán sus horarios durante Navidad y Año Nuevo",
+  "enlace": "https://www.lafm.com.co/actualidad/notarias-ajustaran-sus-horarios-durante-navidad-y-ano-nuevo-420710",
+  "fecha": "2026-12-19T05:25:00-05:00",
+  "palabras": "Actualidad,Superintendencia de Notariado y Registro,Notarías,Horario laboral,Navidad,Año nuevo,Escritura,Trámites,fin de año,Diciembre",
+  "lead": "La atención al público tendrá jornadas reducidas el 24 y 31 de diciembre. Además, algunos despachos podrán suspender sus servicios el 26 de diciembre y el...",
+  "seccion": "otras",
   "nueva": true,
   "tambien": []
  }
