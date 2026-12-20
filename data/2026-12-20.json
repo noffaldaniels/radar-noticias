@@ -920,7 +920,7 @@
   "palabras": "",
   "lead": "Una llamada ciudadana a la Línea 123 permitió desmantelar un punto de acopio de estupefacientes en una vivienda del barrio Samper Mendoza.",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -931,6 +931,61 @@
   "palabras": "",
   "lead": "Julio Jaramillo, que ya asistía a las reuniones del Concejo para oponerse a las medidas de control de alquileres, dijo que continuará participando en estas sesiones.",
   "seccion": "politica",
+  "nueva": false,
+  "tambien": []
+ },
+ {
+  "medio": "Blu Radio",
+  "titulo": "El significado de los villancicos en las novenas navideñas: En Blu Jeans, 20 de diciembre de 2026",
+  "enlace": "https://www.bluradio.com/en-blu-jeans/el-significado-de-los-villancicos-en-las-novenas-navidenas-en-blu-jeans-20-de-diciembre-de-2026-so35",
+  "fecha": "2026-12-20T10:50:14-05:00",
+  "palabras": "Programas completos, Podcast",
+  "lead": "En Blu Jeans del domingo, 20 de diciembre de 2026, encuentre información, noticias, música, entretenimiento y mucho más.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "Mis Preguntas, con Roberto Pombo: ¿Cuáles son los libros recomendados para este fin de año?",
+  "enlace": "https://caracol.com.co/2026/12/20/mis-preguntas-con-roberto-pombo-cuales-son-los-libros-recomendados-para-este-fin-de-ano/",
+  "fecha": "2026-12-20T11:02:46-05:00",
+  "palabras": "",
+  "lead": "En este capítulo de Mis Preguntas, Roberto Pombo se pregunta cuáles son los mejores libros para leer durante las vacaciones.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "En Cartagena 300 actores viales fueron beneficiados con campaña del DATT",
+  "enlace": "https://caracol.com.co/2026/12/20/en-cartagena-300-actores-viales-fueron-beneficiados-con-campana-del-datt/",
+  "fecha": "2026-12-20T10:51:40-05:00",
+  "palabras": "",
+  "lead": "Se entregaron cascos, descuentos en el SOAT, revisiones técnico-mecánicas, mercados y orientación para ponerse al día con las obligaciones",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "Los postres tradicionales que acompañan las celebraciones de Navidad en Colombia",
+  "enlace": "https://caracol.com.co/2026/12/20/los-postres-tradicionales-que-acompanan-las-celebraciones-de-navidad-en-colombia/",
+  "fecha": "2026-12-20T10:45:13-05:00",
+  "palabras": "",
+  "lead": "La chef e investigadora Ruth Olivella Ríos hizo un recorrido por la gastronomía de distintas regiones del país y explicó cómo las prácticas religiosas y las costumbres familiares han contribuido a conservar algunas recetas.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "La FM",
+  "titulo": "¿Estados Unidos tendría el control de Cuba si cae el régimen?",
+  "enlace": "https://www.lafm.com.co/internacional/estados-unidos-gobernaria-cuba-caida-regimen-como-seria-transicion-420787",
+  "fecha": "2026-12-20T11:01:00-05:00",
+  "palabras": "Internacional,Política internacional,Cuba,Estados Unidos,Diplomacia,Conflicto diplomático,debate político,Activistas,Oposición",
+  "lead": "Su planteamiento incluye una participación directa de Estados Unidos durante el proceso de transición, incluso con presencia militar temporal.",
+  "seccion": "internacional",
   "nueva": true,
   "tambien": []
  }
