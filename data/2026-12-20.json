@@ -942,7 +942,7 @@
   "palabras": "Programas completos, Podcast",
   "lead": "En Blu Jeans del domingo, 20 de diciembre de 2026, encuentre información, noticias, música, entretenimiento y mucho más.",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -953,7 +953,7 @@
   "palabras": "",
   "lead": "En este capítulo de Mis Preguntas, Roberto Pombo se pregunta cuáles son los mejores libros para leer durante las vacaciones.",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -964,7 +964,7 @@
   "palabras": "",
   "lead": "Se entregaron cascos, descuentos en el SOAT, revisiones técnico-mecánicas, mercados y orientación para ponerse al día con las obligaciones",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -975,7 +975,7 @@
   "palabras": "",
   "lead": "La chef e investigadora Ruth Olivella Ríos hizo un recorrido por la gastronomía de distintas regiones del país y explicó cómo las prácticas religiosas y las costumbres familiares han contribuido a conservar algunas recetas.",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -986,6 +986,402 @@
   "palabras": "Internacional,Política internacional,Cuba,Estados Unidos,Diplomacia,Conflicto diplomático,debate político,Activistas,Oposición",
   "lead": "Su planteamiento incluye una participación directa de Estados Unidos durante el proceso de transición, incluso con presencia militar temporal.",
   "seccion": "internacional",
+  "nueva": false,
+  "tambien": []
+ },
+ {
+  "medio": "Blu Radio",
+  "titulo": "Hoteles de Cali ya reportan ocupación del 100 % para Navidad y Año Nuevo",
+  "enlace": "https://www.bluradio.com/regiones/pacifico/hoteles-de-cali-ya-reportan-ocupacion-del-100-para-navidad-y-ano-nuevo-rg10",
+  "fecha": "2026-12-20T11:14:46-05:00",
+  "palabras": "Cali, Hoteles, Navidad, Año Nuevo",
+  "lead": "De acuerdo con las proyecciones de la Secretaría de Turismo, la ciudad espera un crecimiento cercano al 9 % en la actividad turística, en comparación con diciembre de 2025.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Blu Radio",
+  "titulo": "Estudio científico revela cómo luce el hombre perfecto: 45 rasgos físicos de su apariencia ideal",
+  "enlace": "https://www.bluradio.com/sociedad/estudio-cientifico-revela-como-luce-el-hombre-perfecto-45-rasgos-fisicos-de-su-apariencia-ideal-rs15",
+  "fecha": "2026-12-20T11:44:38-05:00",
+  "palabras": "Viral, Redes sociales, Estudio científico",
+  "lead": "Una investigación publicada en la revista Body Image identificó dos ideales de belleza masculina a partir de las opiniones de hombres y mujeres sobre las características físicas más atractivas.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Blu Radio",
+  "titulo": "Video muestra momento exacto de implosiones de los edificios en Laureles y Ana Pilar, en Cali",
+  "enlace": "https://www.bluradio.com/regiones/pacifico/video-muestra-momento-exacto-de-implosiones-de-los-edificios-en-laureles-y-ana-pilar-en-cali-rg10",
+  "fecha": "2026-12-20T12:15:50-05:00",
+  "palabras": "Cali, Terremoto hoy",
+  "lead": "Para la implosión de los edificios se utilizaron 60 kilos de material explosivo: 40 kilos en Laureles y otros 20 kilos en Ana Pilar. Se empleó explosivo Indugel Plus AP y detonadores electrónicos.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Blu Radio",
+  "titulo": "Murió uno de los cinco soldados heridos con explosivos en Anorí: llevaba un año en el Ejército",
+  "enlace": "https://www.bluradio.com/regiones/antioquia/murio-uno-de-los-cinco-soldados-heridos-con-explosivos-en-anori-llevaba-un-ano-en-el-ejercito-rg10",
+  "fecha": "2026-12-20T11:25:32-05:00",
+  "palabras": "Ejército Nacional, Antioquia, Noticias de hoy",
+  "lead": "El soldado profesional Ricardo Andrés Suárez falleció tras permanecer bajo atención médica por la gravedad de las heridas que sufrió en el ataque, incluso tuvo amputaciones.",
+  "seccion": "alto",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Blu Radio",
+  "titulo": "¿Qué le pasó a niña de 2 años hallada sin vida en río de Mutatá? Ofrecieron millonaria recompensa",
+  "enlace": "https://www.bluradio.com/regiones/antioquia/que-le-paso-a-nina-de-2-anos-hallada-sin-vida-en-rio-de-mutata-ofrecieron-millonaria-recompensa-rg10",
+  "fecha": "2026-12-20T11:36:28-05:00",
+  "palabras": "Gobernación de Antioquia, Dabeiba, Noticias de hoy",
+  "lead": "Una de las hipótesis que se investiga es que pudo haber caído accidentalmente al afluente donde posteriormente fue encontrado su cuerpo, pero no se descartan otras líneas investigativas.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Blu Radio",
+  "titulo": "Masacre en Quinchía, Risaralda: Alcaldía convocó consejo de seguridad tras ataque que dejó 8 muertos",
+  "enlace": "https://www.bluradio.com/nacion/masacre-en-quinchia-risaralda-alcaldia-convoco-consejo-de-seguridad-tras-ataque-que-dejo-8-muertos-so35",
+  "fecha": "2026-12-20T11:34:42-05:00",
+  "palabras": "Risaralda, Asesinatos",
+  "lead": "Las autoridades adelantan un consejo de seguridad en Quinchía tras el ataque armado que dejó ocho víctimas mortales en el corregimiento de Irra.",
+  "seccion": "alto",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Blu Radio",
+  "titulo": "Dos capturados tras hurto a reconocido acordeonero en el norte de Barranquilla",
+  "enlace": "https://www.bluradio.com/regiones/caribe/dos-capturados-tras-hurto-a-reconocido-acordeonero-en-el-norte-de-barranquilla-rg10",
+  "fecha": "2026-12-20T12:08:10-05:00",
+  "palabras": "Noticias de hoy, Barranquilla, Policía Nacional, Vallenato, Robos",
+  "lead": "Según la Policía, los capturados interceptaron al músico Arturo Lanao cuando estaba dentro de un establecimiento comercial. Las prendas recuperadas están avaluadas en 63 millones de pesos.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Blu Radio",
+  "titulo": "¡Ojo con las vueltas en diciembre! Así puede identificar billetes falsos y evitar fraudes",
+  "enlace": "https://www.bluradio.com/nacion/ojo-con-las-vueltas-en-diciembre-asi-puede-identificar-billetes-falsos-y-evitar-fraudes-so35",
+  "fecha": "2026-12-20T12:08:20-05:00",
+  "palabras": "Diciembre",
+  "lead": "El aumento de las compras de fin de año exige revisar el efectivo y reforzar los controles en tiendas y pequeños comercios.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Blu Radio",
+  "titulo": "Incendios forestales consumieron más de 30 hectáreas de vegetación en Santander",
+  "enlace": "https://www.bluradio.com/regiones/santanderes/incendios-forestales-consumieron-mas-de-30-hectareas-de-vegetacion-en-santander-rg10",
+  "fecha": "2026-12-20T12:36:13-05:00",
+  "palabras": "Blu Radio, Santander, Noticias de hoy, Fenómeno de El Niño, Incendios forestales",
+  "lead": "La Gobernación de Santander hizo un llamado a las alcaldías para garantizar y fortalecer los convenios con los cuerpos de bomberos, asegurando personal, recursos y capacidad operativa para responder oportunamente a las emergencias.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Blu Radio",
+  "titulo": "“Aquí no hay ninguna buena noticia”: Carlos Meisel advierte problemas en la Ley de Rescate Fiscal",
+  "enlace": "https://www.bluradio.com/nacion/aqui-no-hay-ninguna-buena-noticia-carlos-meisel-advierte-problemas-en-la-ley-de-rescate-fiscal-so35",
+  "fecha": "2026-12-20T12:42:22-05:00",
+  "palabras": "Centro Democrático, Reforma tributaria",
+  "lead": "El senador explicó los puntos pendientes de conciliación y pidió al Gobierno reducir el gasto estatal tras el ajuste tributario.",
+  "seccion": "politica",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Blu Radio",
+  "titulo": "Chontico Día, resultado del último sorteo de este domingo 20 de diciembre de 2026: número ganador",
+  "enlace": "https://www.bluradio.com/economia/juegos-de-azar/chontico-dia-resultado-del-ultimo-sorteo-de-este-domingo-20-de-diciembre-de-2026-numero-ganador-so35",
+  "fecha": "2026-12-20T12:37:41-05:00",
+  "palabras": "Chontico Día, Resultados del chance, Chances y Loterías",
+  "lead": "El Chontico Día realiza sus sorteos todos los días a la 1:00 p. m. Consulte el resultado de este domingo 20 de diciembre de 2026, conozca las cifras ganadoras y revise las modalidades de apuesta y los requisitos para reclamar premios.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Blu Radio",
+  "titulo": "Paisita Día, resultado del último sorteo de este domingo 20 de diciembre de 2026: número ganador",
+  "enlace": "https://www.bluradio.com/economia/juegos-de-azar/paisita-dia-resultado-del-ultimo-sorteo-de-este-domingo-20-de-diciembre-de-2026-numero-ganador-so35",
+  "fecha": "2026-12-20T12:45:33-05:00",
+  "palabras": "Paisita día, Resultados del chance, Chances y Loterías",
+  "lead": "El chance Paisita Día realiza sus sorteos todos los días después del mediodía. Consulte el resultado de este domingo 20 de diciembre de 2026, las cifras ganadoras, la quinta balota y los requisitos para reclamar premios.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "Menor resultó muerto con impactos de bala durante riña en el barrio San Francisco",
+  "enlace": "https://caracol.com.co/2026/12/20/menor-resulto-muerto-con-impactos-de-bala-durante-rina-en-el-barrio-san-francisco/",
+  "fecha": "2026-12-20T12:46:18-05:00",
+  "palabras": "",
+  "lead": "El fallecido era de nacionalidad venezolana",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "Vik-Sha, la tecnología colombiana que produce agua mineral sin extraerla de los manantiales",
+  "enlace": "https://caracol.com.co/2026/12/20/vik-sha-la-tecnologia-colombiana-que-produce-agua-mineral-sin-extraerla-de-los-manantiales/",
+  "fecha": "2026-12-20T12:43:11-05:00",
+  "palabras": "",
+  "lead": "La empresa colombiana Ügua desarrolló una máquina que incorpora seis minerales esenciales e hidrógeno molecular al agua mediante procesos físicos y químicos. La compañía espera instalar estos equipos en diferentes espacios del país en 2027.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "Nueva disputa entre Gobierno y expresidente: ¿Gritaron Petro o Teo en el estadio de Barranquilla?",
+  "enlace": "https://caracol.com.co/2026/12/20/nueva-disputa-entre-gobierno-y-expresidente-gritaron-petro-o-teo-en-el-estadio-de-barranquilla/",
+  "fecha": "2026-12-20T12:19:16-05:00",
+  "palabras": "",
+  "lead": "La disputa es por unos gritos que se escucharon durante la reinauguración del escenario y el partido de despedida de Teófilo Gutiérrez.",
+  "seccion": "politica",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "Policía de Cartagena capturó dos hombres por presunto por ilegal de armas de fuego",
+  "enlace": "https://caracol.com.co/2026/12/20/policia-de-cartagena-capturo-dos-hombres-por-presunto-por-ilegal-de-armas-de-fuego/",
+  "fecha": "2026-12-20T12:34:50-05:00",
+  "palabras": "",
+  "lead": "‘El Corte’ y ‘El Pelao’ de 24 y 19 años quedaron disposición de la fiscalía",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "Ingeniero confirmó que los edificios implosionados en Cali cayeron en la dirección prevista",
+  "enlace": "https://caracol.com.co/2026/12/20/ingeniero-confirmo-que-los-edificios-implosionados-en-cali-cayeron-en-la-direccion-prevista/",
+  "fecha": "2026-12-20T12:27:57-05:00",
+  "palabras": "",
+  "lead": "Las estructuras Ana Pilar y Multifamiliar Laureles fueron demolidas sin afectar edificaciones vecinas",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "Feria de Cali 2026: estos son los artistas que llegarán a Tienda Vieja Cantina",
+  "enlace": "https://caracol.com.co/2026/12/20/feria-de-cali-2026-estos-son-los-artistas-que-llegaran-a-tienda-vieja-cantina/",
+  "fecha": "2026-12-20T12:25:34-05:00",
+  "palabras": "",
+  "lead": "Orquesta Aragón, Henry Fiol y Los Nuevos 50 de Joselito hacen parte de la programación musical para celebrar la Feria de Cali.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "Fue suspendido conductor de plataforma Uber por presuntamente drogar a una pasajera",
+  "enlace": "https://caracol.com.co/2026/12/20/fue-suspendido-conductor-de-plataforma-uber-por-presuntamente-drogar-a-una-pasajera/",
+  "fecha": "2026-12-20T12:02:00-05:00",
+  "palabras": "",
+  "lead": "El abogado, Jack Housni denunció el caso a través de sus redes sociales.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "“Me escopolaminaron, me agredieron y me robaron”: joven denunció brutal agresión en Bucaramanga",
+  "enlace": "https://caracol.com.co/2026/12/20/me-escopolaminaron-me-agredieron-y-me-robaron-joven-denuncio-brutal-agresion-en-bucaramanga/",
+  "fecha": "2026-12-20T12:11:50-05:00",
+  "palabras": "",
+  "lead": "El ciudadano denunció que perdió el conocimiento luego de compartir con personas que acababa de conocer. Despertó golpeado y sin sus pertenencias. Piden ayuda para identificar a los responsables.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "Despedida de Teófilo Gutiérrez y estreno del Supermetro: así se vivió The Last Dance en Barranquilla",
+  "enlace": "https://caracol.com.co/2026/12/20/despedida-de-teofilo-gutierrez-y-estreno-del-supermetro-asi-se-vivio-the-last-dance-en-barranquilla/",
+  "fecha": "2026-12-20T12:09:54-05:00",
+  "palabras": "",
+  "lead": "Más de 55.000 espectadores acompañaron la inauguración oficial del Supermetro y el adiós de Teófilo Gutiérrez.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "Cinco zonas de hielo de la Sierra Nevada de El Cocuy y Güicán están en riesgo de desaparecer",
+  "enlace": "https://caracol.com.co/2026/12/20/cinco-zonas-de-hielo-de-la-sierra-nevada-de-el-cocuy-y-guican-estan-en-riesgo-de-desaparecer/",
+  "fecha": "2026-12-20T11:59:04-05:00",
+  "palabras": "",
+  "lead": "El IDEAM identificó cinco zonas de hielo amenazadas por las condiciones climáticas en la Sierra Nevada.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "Las inundaciones por desborde de ríos se extienden en Paraguay y dejan ya 25 muertos",
+  "enlace": "https://caracol.com.co/2026/12/20/las-inundaciones-por-desborde-de-rios-se-extienden-en-paraguay-y-dejan-ya-25-muertos/",
+  "fecha": "2026-12-20T11:38:22-05:00",
+  "palabras": "",
+  "lead": "El caudal del río Paraguay, que atraviesa de norte a sur el país y es el principal corredor para el comercio local, superó desde este sábado en Concepción la marca histórica de 8,66 metros",
+  "seccion": "alto",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "Teófilo Gutiérrez se despidió del fútbol entre leyendas, goles y ovaciones en Barranquilla",
+  "enlace": "https://caracol.com.co/2026/12/20/teofilo-gutierrez-se-despidio-del-futbol-entre-leyendas-goles-y-ovaciones-en-barranquilla/",
+  "fecha": "2026-12-20T11:34:16-05:00",
+  "palabras": "",
+  "lead": "El delantero tuvo su último baile en el estadio Metropolitano, acompañado por figuras del Junior, River Plate y la Selección Colombia.",
+  "seccion": "deportes",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "Luis Quiñones respondió al interés del Junior: ¿Se quedará en el América de Cali?",
+  "enlace": "https://caracol.com.co/2026/12/20/luis-quinones-respondio-al-interes-del-junior-se-quedara-en-el-america-de-cali/",
+  "fecha": "2026-12-20T11:20:35-05:00",
+  "palabras": "",
+  "lead": "El extremo vallecaucano fue uno de los mejores jugadores del equipo durante el presente semestre.",
+  "seccion": "deportes",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "“La inteligencia artificial nos está ganando terreno”: Miguel De Narváez en Los Protagonistas",
+  "enlace": "https://caracol.com.co/2026/12/20/la-inteligencia-artificial-nos-esta-ganando-terreno-miguel-de-narvaez-en-los-protagonistas/",
+  "fecha": "2026-12-20T11:30:00-05:00",
+  "palabras": "",
+  "lead": "El músico y productor, Miguel De Narváez hizo un repaso de su trayectoria en la música comercial y recordó las marcas y jingles en los que ha trabajado.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "Murió el militar que había quedado con heridas graves tras el ataque con explosivos en Anorí",
+  "enlace": "https://caracol.com.co/2026/12/20/murio-el-militar-que-habia-quedado-con-heridas-graves-tras-el-ataque-con-explosivos-en-anori/",
+  "fecha": "2026-12-20T11:28:39-05:00",
+  "palabras": "",
+  "lead": "El ataque ocurrió el pasado 18 de diciembre en la vereda Los Trozos y habían quedado lesionados cinco militares de la FUDRA 7.",
+  "seccion": "alto",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "Mujer sufrió quemaduras graves durante incendio en Cúcuta",
+  "enlace": "https://caracol.com.co/2026/12/20/mujer-sufrio-quemaduras-graves-durante-incendio-en-cucuta/",
+  "fecha": "2026-12-20T11:20:43-05:00",
+  "palabras": "",
+  "lead": "La emergencia se registró en una vivienda del barrio García Herreros.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "Gobierno denuncia presuntas irregularidades en contratación en Villa del Rosario",
+  "enlace": "https://caracol.com.co/2026/12/20/gobierno-denuncia-presuntas-irregularidades-en-contratacion-en-villa-del-rosario/",
+  "fecha": "2026-12-20T11:13:18-05:00",
+  "palabras": "",
+  "lead": "La Secretaría de Transparencia señaló que los recursos se habrían tramitado en menos de 19 horas.",
+  "seccion": "politica",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "La FM",
+  "titulo": "Ejército detuvo camión cargado con explosivos en Nariño",
+  "enlace": "https://www.lafm.com.co/orden-publico/ejercito-encuentra-camion-con-explosivos-que-seria-usado-en-un-atentado-en-narino-420794",
+  "fecha": "2026-12-20T12:39:00-05:00",
+  "palabras": "Orden Público,Actos terroristas,Nariño,Grupo terrorista,Abelardo de la Espriella",
+  "lead": "Las autoridades interceptaron en Nariño un camión cargado con explosivos que, al parecer, iba a ser usado en un atentado terrorista.",
+  "seccion": "politica",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "La FM",
+  "titulo": "Operativo en cárcel La Dorada deja celulares y drogas incautadas",
+  "enlace": "https://www.lafm.com.co/orden-publico/operativo-carcel-la-dorada-incautacion-celulares-armas-droga-55-millones-420781",
+  "fecha": "2026-12-20T12:29:00-05:00",
+  "palabras": "Orden Público,Cárcel,Requisas,bienes incautados,artículos decomisados,presos,Detenidos,Estupefacientes,Antinarcóticos,Gobernación de Caldas",
+  "lead": "Operativo en la cárcel de La Dorada, Caldas, permitió incautar 55 celulares, armas, drogas, licor y más de $5 millones.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "La FM",
+  "titulo": "¿Cómo superar una tusa en Navidad? Experta da consejos",
+  "enlace": "https://www.lafm.com.co/sociedad/tusa-en-navidad-consejos-para-afrontar-una-ruptura-amorosa-420789",
+  "fecha": "2026-12-20T11:34:00-05:00",
+  "palabras": "Sociedad,Navidad,fin de año,atención psicológica,Psicólogos,Autocuidado,Depresión,Insomnio,Despecho",
+  "lead": "La psicóloga, conferencista y terapeuta de pareja Paula Ucrós explicó cómo afrontar el desamor durante esta temporada.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "La FM",
+  "titulo": "Once Caldas campeón Copa Betplay: incertidumbre por futuro de Dayro Moreno",
+  "enlace": "https://www.lafm.com.co/deportes/dayro-moreno-once-caldas-titulo-copa-incertidumbre-futuro-420792",
+  "fecha": "2026-12-20T11:26:00-05:00",
+  "palabras": "Deportes,Dayro Moreno,Copa BetPlay,Goleador,Liga BetPlay,Deportes Tolima",
+  "lead": "El atacante goleador de Once Caldas cumplió 41 años en septiembre y su contrato culmina dentro de 10 días.",
+  "seccion": "tolima",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "La FM",
+  "titulo": "¿Cuánto invertirán en ampliar la terminal de cruceros de Cartagena?",
+  "enlace": "https://www.lafm.com.co/economia/cruceros-en-cartagena-tendran-una-terminal-mas-amplia-con-nueva-inversion-420784",
+  "fecha": "2026-12-20T09:31:00-05:00",
+  "palabras": "Economía,Cruceros,Cartagena,Crucero,Ministerio de Transporte,comercio,Inversiones,Turismo",
+  "lead": "Cartagena busca convertirse en puerto base de cruceros con una inversión de $60.000 millones y mayor capacidad para recibir turistas y embarcaciones.",
+  "seccion": "politica",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "La FM",
+  "titulo": "Norte de Santander: El Carmen restringe festividades navideños por violencia de ELN y FARC",
+  "enlace": "https://www.lafm.com.co/orden-publico/municipio-catatumbo-restringe-festividades-fin-anio-violencia-eln-farc-420779",
+  "fecha": "2026-12-20T08:37:00-05:00",
+  "palabras": "Orden Público,Catatumbo,ELN,disidencias,ataque explosivo",
+  "lead": "La Alcaldía prohibió las aglomeraciones después de las 7:00 p. m., con excepción de las reuniones familiares del 24 y 31 de diciembre.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "La FM",
+  "titulo": "Antioquia: ofrecen $200 millones por esclarecer la muerte de niña indígena",
+  "enlace": "https://www.lafm.com.co/orden-publico/muerte-nina-indigena-antioquia-policia-recompensa-420771",
+  "fecha": "2026-12-20T06:59:00-05:00",
+  "palabras": "Orden Público,Antioquia,indígenas,Dabeiba,Menores",
+  "lead": "ntal está ofreciendo esta recompensa por información que permita esclarecer la muerte de Marly Pernía Majoré, una niña indígena de dos años.",
+  "seccion": "otras",
   "nueva": true,
   "tambien": []
  }
