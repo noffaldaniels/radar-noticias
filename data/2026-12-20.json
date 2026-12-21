@@ -1393,7 +1393,7 @@
   "palabras": "Clan del Golfo, Disidencias Farc, ELN, Valdivia, Noticias de hoy",
   "lead": "Fuera de que hay cerca de 400 personas desplazadas, una mula resultó herida y una casa fue destruida por un explosivo, en medio de la ola de violencia.",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -1404,7 +1404,7 @@
   "palabras": "Noticias de hoy, Fiscalía General de la Nación, Claro, Chocó",
   "lead": "Los daños se registraron en los sectores de El Fiera, El Abejero y Alto Consuelo. Según la compañía, los incidentes comprometen la continuidad de los servicios de telecomunicaciones, debido a que actualmente el departamento depende de una sola ruta para mantener la conexión.",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -1415,7 +1415,7 @@
   "palabras": "Ejército Nacional, Antioquia, Noticias de hoy, Minería Ilegal",
   "lead": "Los delincuentes podían sacar hasta 3.000 gramos de oro al mes en este lugar del departamento, según las estimaciones de las autoridades.",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -1426,7 +1426,7 @@
   "palabras": "Fiscalía General de la Nación, Antioquia, Noticias de hoy",
   "lead": "De acuerdo con la Fiscalía, las actividades ilícitas se habrían desarrollado entre 2023 y 2025, periodo en el que la organización habría conseguido apropiarse de 10 propiedades en el municipio de La Ceja, cuyo valor comercial supera los 1.200 millones de pesos.",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -1437,7 +1437,7 @@
   "palabras": "Santander, Noticias de hoy, Blu Radio, Fiscalía General de la Nación, Policía Nacional, Magdalena Medio",
   "lead": "Las autoridades advierten que, al parecer, mediante engaños la habría llevado hasta su vivienda, donde presuntamente cometió actos sexuales sin su consentimiento y grabó contenido íntimo.",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -1448,7 +1448,7 @@
   "palabras": "Fuerza Aeroespacial Colombiana, Antioquia, Noticias de hoy",
   "lead": "Con helicópteros Black Hawk vigilan carreteras y territorios para evitar alteraciones al orden público.",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -1459,7 +1459,7 @@
   "palabras": "Cali, Valle del Cauca, Fenómeno de El Niño",
   "lead": "Según la CVC, se prevé que las altas temperaturas continúen en el Valle. Los municipios que suelen registrar mayores índices de calor son Cali, Candelaria, Zarzal, Yumbo, Jamundí, Palmira y Cartago.",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -1470,7 +1470,7 @@
   "palabras": "Programas completos, Podcast",
   "lead": "Las noticias más relevantes de Colombia y el mundo en Sala de Prensa Blu del domingo 20 de diciembre de 2026.",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -1481,7 +1481,7 @@
   "palabras": "Sinuano día, Resultados del chance, Chances y Loterías",
   "lead": "El chance Sinuano Día realiza sus sorteos todos los días a las 2:30 p. m. Consulte el resultado de este domingo 20 de diciembre de 2026, conozca las cifras ganadoras y revise los documentos necesarios para reclamar un premio.",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -1492,7 +1492,7 @@
   "palabras": "Caribeña día, Resultados del chance, Chances y Loterías",
   "lead": "El chance Caribeña Día se juega de lunes a domingo a las 2:30 p. m. Consulte el número ganador de la jornada y conozca las modalidades de apuesta y los requisitos para reclamar premios.",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -1503,7 +1503,7 @@
   "palabras": "Fuerzas Militares, Nariño",
   "lead": "El automotor fue localizado en inmediaciones del corregimiento de Chiles, en el municipio de Cumbal. Según las autoridades, el material explosivo habría sido destinado para cometer un atentado en la zona.",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -1514,7 +1514,7 @@
   "palabras": "Catatumbo, Norte de Santander",
   "lead": "El comunicador expuso las dificultades que enfrentan los habitantes de Tibú y El Tarra, denunció la presencia de grupos armados y cuestionó las acciones del Gobierno para recuperar el control territorial.",
   "seccion": "alto",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -1525,7 +1525,7 @@
   "palabras": "Trancones Bogotá, Avenida 68, Colados en Transmilenio",
   "lead": "El ingreso irregular quedó registrado en video durante la jornada de apertura de los nuevos tramos habilitados en Bogotá.",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -1536,7 +1536,7 @@
   "palabras": "Reforma tributaria, Álvaro Uribe Vélez, Gobierno nacional, Centro Democrático",
   "lead": "El analista político Pedro Viveros señaló que el Centro Democrático terminó actuando como un partido bisagra durante el trámite de la iniciativa en el Congreso. También cuestionó la falta de una estrategia de comunicación del Gobierno para defender la reforma.",
   "seccion": "politica",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -1547,7 +1547,7 @@
   "palabras": "Programas completos, Podcast",
   "lead": "La inteligencia artificial redefine el empleo, los negocios y la vida diaria, mientras expertos explican cómo adaptarse a esta transformación tecnológica global.",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -1558,7 +1558,7 @@
   "palabras": "Estados Unidos, Cuba",
   "lead": "El mandatario de Florida, donde vive casi el 60 % de la población cubana en Estados Unidos, citó que el país ha tenido \"intentos fallidos en el pasado\" para lograr un cambio político en La Habana mediante la fuerza militar.",
   "seccion": "internacional",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -1569,7 +1569,7 @@
   "palabras": "Manchester United, Arsenal, Premier League, Mauricio Pochettino",
   "lead": "El United, el gigante inglés que ha sido veinte veces campeón de Inglaterra, sufre una novena derrota en esta liga y suma apenas 11 puntos, a dos del primer equipo situado fuera de los puestos de descenso, el Fulham (17º, 13 puntos).",
   "seccion": "deportes",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -1580,7 +1580,7 @@
   "palabras": "Abelardo De La Espriella, Gobierno nacional, Seguridad ciudadana, Disidencias Farc",
   "lead": "Jorge Mantilla, analista en temas de orden público y seguridad nacional, cuestionó la estrategia de seguridad del Gobierno y señaló que existe una distancia entre los anuncios oficiales y la realidad que viven las comunidades.",
   "seccion": "politica",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -1591,7 +1591,7 @@
   "palabras": "Motos, Motociclistas , Diciembre, Navidad",
   "lead": "Conozca qué revisar en la motocicleta antes de viajar en diciembre y cuáles son las recomendaciones sobre mantenimiento preventivo, elementos de protección y hábitos de conducción para reducir riesgos en los desplazamientos de fin de año.",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -1602,7 +1602,7 @@
   "palabras": "",
   "lead": "La entidad explicó cómo funcionará su prestación de servicio en las festividades de fin de año este 2026.",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -1613,7 +1613,7 @@
   "palabras": "",
   "lead": "Una epidemia del coronavirus MERS causó varios cientos de muertes en todo el mundo entre 2012 y 2015, principalmente en Arabia Saudita.",
   "seccion": "internacional",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -1624,7 +1624,7 @@
   "palabras": "",
   "lead": "El partido será por Bundesliga. Le contamos los detalles.",
   "seccion": "deportes",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -1635,7 +1635,7 @@
   "palabras": "",
   "lead": "El colombiano terminó el año con gol ante Werder Bremen y tendrá descanso hasta el mes de enero.",
   "seccion": "deportes",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -1646,7 +1646,7 @@
   "palabras": "",
   "lead": "Recuperar la confianza, atraer inversión, aprovechar el potencial agroalimentario y cerrar la brecha tecnológica son algunas de las oportunidades que el país podría capitalizar para fortalecer su economía y proyectar su desarrollo a largo plazo.",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -1657,7 +1657,7 @@
   "palabras": "",
   "lead": "En total fueron 19 días feriados los que disfrutaron los colombianos.",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -1668,7 +1668,7 @@
   "palabras": "",
   "lead": "El concejal Camilo Perdomo destacó la aprobación de vigencias futuras para avanzar en la recuperación de la tribuna occidental del estadio Guillermo Plazas Alcid.",
   "seccion": "politica",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -1679,7 +1679,7 @@
   "palabras": "",
   "lead": "El senador solicitó permiso para viajar a Estados Unidos en los próximos días para entregar las pruebas.",
   "seccion": "politica",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -1690,7 +1690,7 @@
   "palabras": "",
   "lead": "El hecho se registró en la mañana de este domingo 20 de diciembre",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -1701,7 +1701,7 @@
   "palabras": "",
   "lead": "Se han presentado protestas en Suan y Santa Lucía por deudas salariales.",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -1712,7 +1712,7 @@
   "palabras": "",
   "lead": "La agresión ocurrió en 2021 en el sector de Gaira. El animal sufrió quemaduras de tercer grado y requirió atención veterinaria especializada. La mujer aceptó su responsabilidad y recibió una condena de ocho meses de prisión.",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -1723,7 +1723,7 @@
   "palabras": "",
   "lead": "El alcalde, Harvis Bello Elles, puso al servicio de la comunidad un nuevo escenario deportivo en la Institución Educativa Santa Rosa de Lima, una obra que busca abrir más oportunidades para niños, jóvenes y familias del municipio",
   "seccion": "politica",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -1734,7 +1734,7 @@
   "palabras": "",
   "lead": "La Sentencia 0350, ordena entregar al municipio la documentación, los recursos y las bases de datos relacionadas con la operación de tránsito",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -1745,7 +1745,7 @@
   "palabras": "",
   "lead": "“Dejamos $1.076 millones en las cuentas”",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -1756,7 +1756,7 @@
   "palabras": "",
   "lead": "Vecinos del sector Salitre reportaron la presencia policial cerca de la carrera 60.",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -1767,7 +1767,7 @@
   "palabras": "",
   "lead": "La pareja de artistas presentó su espectáculo en el Movistar Arena durante la primera de dos noches programadas en la capital.",
   "seccion": "politica",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -1778,7 +1778,7 @@
   "palabras": "",
   "lead": "El entrenador del campeón de la Copa Colombia destacó la historia internacional del conjunto de Manizales.",
   "seccion": "deportes",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -1789,7 +1789,7 @@
   "palabras": "",
   "lead": "Las autoridades alertan por 99 incendios estructurales y cerca de 120 forestales en lo corrido del año.",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -1800,7 +1800,7 @@
   "palabras": "",
   "lead": "El tránsito opera a contraflujo en el sector de El Naranjo, en Dagua. Los trabajos se extenderían hasta el 31 de diciembre",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -1811,7 +1811,7 @@
   "palabras": "",
   "lead": "Las manifestaciones contra el gobierno israelí terminaron en enfrentamientos con la Policía en Tel Aviv.",
   "seccion": "politica",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -1822,7 +1822,7 @@
   "palabras": "",
   "lead": "La agrupación, cuya trayectoria está ligada a las celebraciones de Semana Santa, fue la encargada de abrir la gira nacional Colombia es Música Sacra, con un repertorio de marchas religiosas tradicionales del municipio.",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -1833,7 +1833,7 @@
   "palabras": "",
   "lead": "La presentación estaba prevista para el 31 de diciembre en Balneário Camboriú. La Alcaldía anunció posibles multas y acciones legales contra una productora local.",
   "seccion": "internacional",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -1844,7 +1844,7 @@
   "palabras": "Orden Público,Abelardo de la Espriella,atentado,Fiscalía General de la Nación,Informe de inteligencia,Plan terrorista,Actos terroristas,Terrorismo nacional,actos violentos,Homicidios",
   "lead": "Videos, registros digitales y allanamientos son claves en la investigación que busca esclarecer la presunta participación de alias 'Crosty' y Carla Figuero...",
   "seccion": "alto",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -1855,7 +1855,7 @@
   "palabras": "Entretenimiento,MasterChef Celebrity,Canal RCN,Pautips,final,Concurso",
   "lead": "Dos pruebas en Barranquilla, una de ellas con empate en la votación, definieron a los finalistas de MasterChef Celebrity que hoy buscan el título",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -1866,7 +1866,7 @@
   "palabras": "Internacional,Accidente,Artistas,Alkilados,celebridades",
   "lead": "La causa exacta de su muerte aún no ha sido confirmada oficialmente por un parte médico, pero los reportes de medios locales apuntan a complicaciones fisio...",
   "seccion": "internacional",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -1877,7 +1877,7 @@
   "palabras": "Orden Público,Incendio,Cuerpo de Bomberos,Alcaldía de Bogotá,Bomberos,Carlos Fernando Galán,Rescate",
   "lead": "De acuerdo con el reporte oficial de los organismos de emergencia, la activación se produjo sobre las 11:13 p. m. del sábado 19 de diciembre.",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -1888,7 +1888,7 @@
   "palabras": "Actualidad,Terremoto en Colombia,terremoto,Temblor,Servicio Geológico Colombiano,Chaparral,Tolima,Valle del Cauca,Cundinamarca,Gobernación de Santander,Chocó",
   "lead": "Estos son los últimos movimientos que reportó la entidad y lo que dejó la semana sísmica en el país.",
   "seccion": "tolima",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -1899,7 +1899,7 @@
   "palabras": "Entretenimiento,famosos,Justin Timberlake,Britney Spears,Aborto,Delitos sexuales,Denuncias por abuso,Víctimas,Documentales",
   "lead": "El episodio, dirigido por Fisher Stevens, salió al aire este jueves 18 de diciembre y ya está dando de qué hablar.",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -1910,7 +1910,7 @@
   "palabras": "Deportes,Teófilo Gutiérrez,Homenaje,Atlético Junior,Estadio Metropolitano,Barranquilla,Eventos deportivos,Escenarios deportivos,Juan Román Riquelme,Pibe Valderrama,River Plate",
   "lead": "El experimentado delantero puso fin a su carrera deportiva a los 41 años y ha manifestado su deseo de seguir vinculado al club barranquillero.",
   "seccion": "deportes",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -1921,7 +1921,7 @@
   "palabras": "Política,Gobierno,Embajadores,Cancilleria de Colombia,Cargos diplomáticos,Nombramientos,oficinas consulares,Diplomacia,Servidores públicos,Funcionarios públicos",
   "lead": "El Gobierno Nacional abriconvocatorias para elegir tres embajadores y diez cónsules generales entre funcionarios de carrera diplomática.",
   "seccion": "politica",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -1932,7 +1932,7 @@
   "palabras": "Deportes,Arsenal,Manchester United,Premier League,enfrentamiento,tabla de posiciones,resultados,Liga Inglesa",
   "lead": "El equipo de Mikel Arteta sufrió más de lo esperado después de llegar a tener dos tantos de ventaja, pero consiguió una victoria clave para agravar la situ...",
   "seccion": "deportes",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -1943,7 +1943,7 @@
   "palabras": "Orden Público,Militares,Antioquia,Ataque a la fuerza publica,Ejército Nacional",
   "lead": "Murió en Medellín soldado de 21 años herido en atentado con explosivos en Anorí; tres militares fueron dados de alta",
   "seccion": "alto",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -1954,7 +1954,7 @@
   "palabras": "Orden Público,OTAN,Acuerdos internacionales,conflicto armado,Grupos Armados Organizados,organizaciones criminales,ataque a fuerza pública,Informe de inteligencia,Terrorismo internacional,organizaciones terroristas,Política internacional",
   "lead": "Colombia y la OTAN sellan acuerdo hasta 2030 con 11 objetivos: no darán equipos antidrones, pero sí capacitación técnica y diálogo contraterrorista.",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -1965,7 +1965,7 @@
   "palabras": "Orden Público,Catatumbo,ELN,disidencias,Drones",
   "lead": "Temen escalada terrorista tras amenazas del ELN para Navidad y fin de año en la región.",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -1976,6 +1976,446 @@
   "palabras": "Actualidad,Estafa,Joven desaparecido,desaparición de personas,suplantación de identidad,Grupo Delincuencial Organizado,Extorsión,Hallazgo de cuerpos,Unidad de Búsqueda de Personas Desaparecidas,Rescate",
   "lead": "Delincuentes que se identificaron como integrantes del Tren de Aragua estafaron a la mamá de niña desaparecida en un arroyo en Soledad, Atlántico.",
   "seccion": "otras",
+  "nueva": false,
+  "tambien": []
+ },
+ {
+  "medio": "Blu Radio",
+  "titulo": "Bus con turistas perdió el control en carretera nevada y rodó colina abajo: video del accidente",
+  "enlace": "https://www.bluradio.com/mundo/bus-con-turistas-perdio-el-control-en-carretera-nevada-y-rodo-colina-abajo-video-del-accidente-so35",
+  "fecha": "2026-12-20T17:19:18-05:00",
+  "palabras": "India, Viral, Accidente de tránsito, Nevadas",
+  "lead": "El autobús circulaba por una carretera nevada cuando se salió de la vía y comenzó a rodar colina abajo, personas en el lugar registraron la dramática escena.",
+  "seccion": "internacional",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Blu Radio",
+  "titulo": "MinInterior destrabó proyectos de energía eólica en La Guajira para reactivar la Línea Colectora",
+  "enlace": "https://www.bluradio.com/regiones/caribe/mininterior-destrabo-proyectos-de-energia-eolica-en-la-guajira-para-reactivar-la-linea-colectora-rg10",
+  "fecha": "2026-12-20T17:03:27-05:00",
+  "palabras": "Energía solar, Energía eléctrica, Ministerio de Interior, La Guajira",
+  "lead": "El Ministerio del Interior informó que, en menos de 15 días, logró acuerdos con comunidades wayuu para avanzar en proyectos de energía renovable. También fueron priorizados más de 20 casos críticos y 840 familias ya cuentan con energía solar en sus viviendas.",
+  "seccion": "politica",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Blu Radio",
+  "titulo": "Centro Democrático responde a Mauricio Toro y defiende sus resultados en la Ley de Rescate Fiscal",
+  "enlace": "https://www.bluradio.com/politica/centro-democratico-responde-a-mauricio-toro-y-defiende-sus-resultados-en-la-ley-de-rescate-fiscal-rg10",
+  "fecha": "2026-12-20T17:24:43-05:00",
+  "palabras": "Centro Democrático, Mauricio Toro, Congreso de la República",
+  "lead": "El partido publicó un listado de las proposiciones que impulsó durante el trámite de la reforma, en medio de la controversia por el impuesto al patrimonio.",
+  "seccion": "politica",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Blu Radio",
+  "titulo": "Alerta sanitaria en China: OMS confirma tres casos de coronavirus MERS, uno de ellos mortal",
+  "enlace": "https://www.bluradio.com/mundo/alerta-sanitaria-en-china-oms-confirma-tres-casos-de-coronavirus-mers-uno-de-ellos-mortal-cb20",
+  "fecha": "2026-12-20T18:03:25-05:00",
+  "palabras": "China, OMS, Coronavirus",
+  "lead": "El coronavirus del MERS, detectado por primera vez en 2012 en Arabia Saudita, se considera un pariente más mortal pero menos contagioso del virus responsable del síndrome respiratorio agudo grave (SARS).",
+  "seccion": "internacional",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Blu Radio",
+  "titulo": "Motociclista robo a periodista en plena transmisión en vivo y siguió grabando durante la huida",
+  "enlace": "https://www.bluradio.com/mundo/motociclista-robo-a-periodista-en-plena-transmision-en-vivo-y-siguio-grabando-durante-la-huida-so35",
+  "fecha": "2026-12-20T18:35:34-05:00",
+  "palabras": "Brasil, Robos, Viral",
+  "lead": "Una periodista de SBT realizaba un cubrimiento desde el centro de Río de Janeiro cuando un hombre en moto la sorprendió y le robó el celular; el dispositivo siguió transmitiendo después del asalto.",
+  "seccion": "internacional",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Blu Radio",
+  "titulo": "Paisita Noche, resultado del último sorteo de este domingo 20 de diciembre de 2026",
+  "enlace": "https://www.bluradio.com/economia/juegos-de-azar/paisita-noche-resultado-del-ultimo-sorteo-de-este-domingo-20-de-diciembre-de-2026-so35",
+  "fecha": "2026-12-20T18:02:44-05:00",
+  "palabras": "Resultados del chance, Chances y Loterías, Paisita Noche",
+  "lead": "El sorteo de Paisita Noche de este domingo 20 de diciembre de 2026 ya tiene la atención de los jugadores que esperan conocer la combinación ganadora. Consulte el número de cuatro cifras, las últimas cifras y la quinta balota para verificar si su tiquete resultó premiado.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Blu Radio",
+  "titulo": "Dorado Noche, resultado del último sorteo de este domingo 20 de diciembre de 2026: número ganador",
+  "enlace": "https://www.bluradio.com/economia/juegos-de-azar/dorado-noche-resultado-del-ultimo-sorteo-de-este-domingo-20-de-diciembre-de-2026-numero-ganador-so35",
+  "fecha": "2026-12-20T18:16:21-05:00",
+  "palabras": "Resultados del chance, Chances y Loterías, Dorado Noche",
+  "lead": "El Dorado Noche de este domingo 20 de diciembre de 2026 ya tiene la atención de los apostadores. Consulte el número ganador, las últimas cifras y la quinta balota.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Blu Radio",
+  "titulo": "Ley de Rescate Económico HOY: así avanza la conciliación para definir el texto final",
+  "enlace": "https://www.bluradio.com/economia/siga-en-vivo-el-desarrollo-del-anuncio-y-votacion-de-la-conciliacion-de-la-ley-de-rescate-economico-so35",
+  "fecha": "2026-12-20T18:45:52-05:00",
+  "palabras": "Cámara de Representantes, Senado de la República",
+  "lead": "Los conciliadores no harán cambios al articulado, sólo tendrán que ponerse de acuerdo para decidir cómo quedarán los 30 artículos que tienen diferencias entre lo que se aprobó en Cámara y lo que se avaló en Senado.",
+  "seccion": "politica",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Blu Radio",
+  "titulo": "Chontico Noche, resultado del último sorteo de este domingo 20 de diciembre de 2026: número ganador",
+  "enlace": "https://www.bluradio.com/economia/juegos-de-azar/chontico-noche-resultado-del-ultimo-sorteo-de-este-domingo-20-de-diciembre-de-2026-numero-ganador-so35",
+  "fecha": "2026-12-20T19:16:59-05:00",
+  "palabras": "Resultados del chance, Chances y Loterías, Chontico Noche",
+  "lead": "El sorteo de Chontico Noche de este domingo 20 de diciembre de 2026 ya tiene la atención de los jugadores. Consulte el número ganador, las últimas cifras y la quinta balota.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Blu Radio",
+  "titulo": "Caribeña Noche, resultado del último sorteo de hoy 20 de diciembre de 2026: número ganador",
+  "enlace": "https://www.bluradio.com/economia/juegos-de-azar/caribena-noche-resultado-del-ultimo-sorteo-de-hoy-20-de-diciembre-de-2026-numero-ganador-so35",
+  "fecha": "2026-12-20T19:36:06-05:00",
+  "palabras": "Resultados del chance, Chances y Loterías, Caribeña noche",
+  "lead": "Caribeña Noche realiza sus sorteos de lunes a sábado. Consulte el número ganador, las últimas cifras y la quinta balota de este domingo 20 de diciembre de 2026.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Blu Radio",
+  "titulo": "Sinuano Noche, resultado del último sorteo de hoy 20 de diciembre de 2026: número ganador",
+  "enlace": "https://www.bluradio.com/economia/juegos-de-azar/sinuano-noche-resultado-del-ultimo-sorteo-de-hoy-20-de-diciembre-de-2026-numero-ganador-so35",
+  "fecha": "2026-12-20T19:43:42-05:00",
+  "palabras": "Sinuano noche, Resultados del chance, Chances y Loterías",
+  "lead": "Sinuano Noche realiza sorteos todos los días. Consulte el número ganador, las últimas cifras y la quinta balota de este domingo 20 de diciembre de 2026.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Blu Radio",
+  "titulo": "Super Astro Luna, resultado del último sorteo de hoy 20 de diciembre de 2026: número ganador",
+  "enlace": "https://www.bluradio.com/economia/juegos-de-azar/super-astro-luna-resultado-del-ultimo-sorteo-de-hoy-20-de-diciembre-de-2026-numero-ganador-so35",
+  "fecha": "2026-12-20T19:52:48-05:00",
+  "palabras": "Resultados del chance, Chances y Loterías, Super Astro Luna",
+  "lead": "Super Astro Luna juega todos los días, incluidos domingos y festivos. Consulte el número ganador y el signo zodiacal del sorteo de este domingo 20 de diciembre de 2026.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "Bucaramanga en alerta roja por incendios forestales: Este es el llamado que hacen las autoridades",
+  "enlace": "https://caracol.com.co/2026/12/21/bucaramanga-en-alerta-roja-por-incendios-forestales-este-es-el-llamado-que-hacen-las-autoridades/",
+  "fecha": "2026-12-20T20:25:06-05:00",
+  "palabras": "",
+  "lead": "Las altas temperaturas, el tiempo seco y el uso masivo de la pólvora han aumentado el riesgo de incendios de cobertura vegetal. Las autoridades advierten que varias emergencias estarían siendo provocadas.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "Carlos Mattos, a juicio por los ‘Paseos de La Picota’",
+  "enlace": "https://caracol.com.co/2026/12/21/carlos-mattos-a-juicio-por-los-paseos-de-la-picota/",
+  "fecha": "2026-12-20T19:33:40-05:00",
+  "palabras": "",
+  "lead": "Después de cuatro años de inacción de la Fiscalía y un fallido principio de oportunidad que pretendía cerrar el caso a cambio de camionetas, el ente acusador finalmente radicó el escrito de acusación. La audiencia se programó para marzo de 2027",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "Bucaramanga celebrará 404 años con concierto gratis en la Plaza Cívica Luis Carlos Galán Sarmiento",
+  "enlace": "https://caracol.com.co/2026/12/21/bucaramanga-celebrara-404-anos-con-concierto-gratis-en-la-plaza-civica-luis-carlos-galan-sarmiento/",
+  "fecha": "2026-12-20T19:58:21-05:00",
+  "palabras": "",
+  "lead": "La celebración será este 22 de diciembre y contará con presentaciones de Pipe Peláez, Pastor López Junior, Los Corraleros Dinastía Gutiérrez, Moly La Patrona, entre otros artistas.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "🔴EN VIVO Conciliación de la Ley de Rescate Económico HOY: Congreso busca definir el documento final",
+  "enlace": "https://caracol.com.co/2026/12/20/arranco-la-conciliacion-de-la-ley-de-rescate-economico-congreso-busca-definir-el-documento-final/",
+  "fecha": "2026-12-20T20:03:14-05:00",
+  "palabras": "",
+  "lead": "El Gobierno y congresistas buscan un acuerdo sobre los más de 30 artículos que quedaron con diferencias tras la aprobación del proyecto en Senado y Cámara.",
+  "seccion": "politica",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "¿Cómo puede proteger a su mascota de los sonidos de la pólvora? Autoridades dan recomendaciones",
+  "enlace": "https://caracol.com.co/2026/12/21/como-puede-proteger-a-su-mascota-de-los-sonidos-de-la-polvora-autoridades-dan-recomendaciones/",
+  "fecha": "2026-12-20T19:41:17-05:00",
+  "palabras": "",
+  "lead": "Le contamos también el impacto que puede tener en las mascotas los ruidos fuertes que causa el la pólvora.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "Policía Metropolitana de Cartagena frustró fuga de presos en CDT Bellavista",
+  "enlace": "https://caracol.com.co/2026/12/20/policia-metropolitana-de-cartagena-frustro-fuga-de-presos-en-cdt-bellavista/",
+  "fecha": "2026-12-20T18:45:14-05:00",
+  "palabras": "",
+  "lead": "Uniformaron detectaron un hueco que estaba siendo excavado en el interior de una celda",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "Rodrigo Contreras y su mensaje a Millonarios: “No voy a dejar de intentarlo hasta ser campeón”",
+  "enlace": "https://caracol.com.co/2026/12/21/rodrigo-contreras-y-su-mensaje-a-millonarios-no-voy-a-dejar-de-intentarlo-hasta-ser-campeon/",
+  "fecha": "2026-12-20T19:25:58-05:00",
+  "palabras": "",
+  "lead": "El delantero argentino dejó palabras reflexivas y de agradecimiento a la hinchada.",
+  "seccion": "deportes",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "¿No le llegó la prima? Estos son lo únicos casos en los que le pueden embargar el pago, según la ley",
+  "enlace": "https://caracol.com.co/2026/12/21/no-le-llego-la-prima-estos-son-lo-unicos-casos-en-los-que-le-pueden-embargar-el-pago-segun-la-ley/",
+  "fecha": "2026-12-20T19:06:45-05:00",
+  "palabras": "",
+  "lead": "Esta prestación representa un mes de salario por cada año de trabajo, cuyo monto se debe pagar en dos cuotas.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "La policía de carreteras recibe vehículos para reforzar la seguridad en Pacífico 1 para fin de año",
+  "enlace": "https://caracol.com.co/2026/12/20/la-policia-de-carreteras-recibe-vehiculos-para-reforzar-la-seguridad-en-pacifico-1-para-fin-de-ano/",
+  "fecha": "2026-12-20T18:43:56-05:00",
+  "palabras": "",
+  "lead": "La concesión entregó dos camionetas, siete motos y elementos de protección vial.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "A 44 años de prisión condenado abusador serial y sexual de cinco menores de edad en el Quindío",
+  "enlace": "https://caracol.com.co/2026/12/20/a-44-anos-de-prision-condenado-abusador-serial-y-sexual-de-cinco-menores-de-edad-en-el-quindio/",
+  "fecha": "2026-12-20T18:14:17-05:00",
+  "palabras": "",
+  "lead": "En uno de los casos el menor abusado fue asesinado por el condenado",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "En Yondó sacaron a una mujer de una casa y la asesinaron; los homicidas aún no han sido identificado",
+  "enlace": "https://caracol.com.co/2026/12/20/en-yondo-sacaron-a-una-mujer-de-una-casa-y-la-asesinaron-los-homicidas-aun-no-han-sido-identificado/",
+  "fecha": "2026-12-20T16:55:48-05:00",
+  "palabras": "",
+  "lead": "En esa población del Magdalena Medio antioqueño se registran 19 homicidios a la fecha.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "¿Por qué denunciaron a las “gerentes” del Fondo Milagro en Quindío y Risaralda? aquí les contamos",
+  "enlace": "https://caracol.com.co/2026/12/20/por-que-denunciaron-a-las-gerentes-del-fondo-milagro-en-quindio-y-risaralda-aqui-les-contamos/",
+  "fecha": "2026-12-20T17:49:20-05:00",
+  "palabras": "",
+  "lead": "Estamos hablando de Ana María Cuartas y Luz Clemencia Mejía Mejía, en Risaralda y Quindío",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "Cuatro personas fueron detenidas por presuntos casos de hurto en Cartagena",
+  "enlace": "https://caracol.com.co/2026/12/20/cuatro-personas-fueron-detenidas-por-presuntos-casos-de-hurto-en-cartagena/",
+  "fecha": "2026-12-20T17:30:38-05:00",
+  "palabras": "",
+  "lead": "Los procedimientos se cumplieron en Crespo y San Diego",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "Santa Fe busca 25.000 abonados para 2027-I: precios, cómo comprar y más detalles",
+  "enlace": "https://caracol.com.co/2026/12/20/santa-fe-busca-25000-abonados-para-2027-i-precios-como-comprar-y-mas-detalles/",
+  "fecha": "2026-12-20T17:16:28-05:00",
+  "palabras": "",
+  "lead": "El equipo Cardenal dio a conocer su plan de abonos para el próximo año.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "Decretan toque de queda y suspenden Festival del Retorno en Arenal del Sur",
+  "enlace": "https://caracol.com.co/2026/12/20/decretan-toque-de-queda-y-suspenden-festival-del-retorno-en-arenal-del-sur/",
+  "fecha": "2026-12-20T17:13:41-05:00",
+  "palabras": "",
+  "lead": "Las medidas fueron adoptadas debido al quinto ataque con drones de este año",
+  "seccion": "alto",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "¿Cómo funcionará el pico y placa regional el 27 de diciembre en Bogotá? Estas son las restricciones",
+  "enlace": "https://caracol.com.co/2026/12/20/como-funcionara-el-pico-y-placa-regional-el-27-de-diciembre-en-bogota-estas-son-las-restricciones/",
+  "fecha": "2026-12-20T17:10:32-05:00",
+  "palabras": "",
+  "lead": "La medida aplicará durante el retorno del puente de Navidad en los nueve corredores de ingreso a la capital. Conozca qué vehículos podrán entrar según el último número de la placa.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "Antiguos integrantes del Ejército en  Valle y Cauca, habrían cometido asesinatos y desapariciones",
+  "enlace": "https://caracol.com.co/2026/12/20/jep-imputa-crimenes-de-guerra-y-de-lesa-humanidad-a-22-antiguos-integrantes-del-ejercito-en-el-valle/",
+  "fecha": "2026-12-20T16:57:16-05:00",
+  "palabras": "",
+  "lead": "Los imputados pertenecieron al Gaula Valle, al Batallón de Contraguerrillas No. 57 Mártires de Puerres, al Batallón de Infantería No. 8 Batalla de Pichincha, al Batallón de Ingenieros No. 3 Agustín Codazzi, al Batallón de Alta Montaña No. 3, al Batallón de Contraguerrillas No. 94, al Batallón de Infantería No. 23 Vencedores y al Batallón de Artillería No. 3 Palacé.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "Tabla de posiciones de LaLiga: Real Madrid ganó y sigue al acecho del Barcelona",
+  "enlace": "https://caracol.com.co/2026/12/20/tabla-de-posiciones-de-laliga-real-madrid-gano-y-sigue-al-acecho-del-barcelona/",
+  "fecha": "2026-12-20T17:07:48-05:00",
+  "palabras": "",
+  "lead": "El conjunto merengue sumó tres puntos en la jornada 17 y continúa en la pelea por el liderato.",
+  "seccion": "deportes",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "Delincuente armado atracó en una barbería del barrio Daniel Lemaitre",
+  "enlace": "https://caracol.com.co/2026/12/20/delincuente-armado-atraco-en-una-barberia-del-barrio-daniel-lemaitre/",
+  "fecha": "2026-12-20T16:51:50-05:00",
+  "palabras": "",
+  "lead": "El sujeto despojó de sus pertenencias a varios clientes",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "La FM",
+  "titulo": "Coronavirus MERS en China: tres casos y un fallecimiento",
+  "enlace": "https://www.lafm.com.co/actualidad/coronavirus-mers-china-oms-tres-casos-un-fallecido-420814",
+  "fecha": "2026-12-20T19:14:00-05:00",
+  "palabras": "Actualidad,Coronavirus,OMS,China,Salud",
+  "lead": "Es la primera vez que China reporta este virus sin vínculo con viajes; hay 367 contactos identificados.",
+  "seccion": "internacional",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "La FM",
+  "titulo": "Salario mínimo 2027: así se calculará el nuevo precio del SOAT para motos y carros",
+  "enlace": "https://www.lafm.com.co/economia/aumento-salario-minimo-2027-precio-soat-motos-carros-actualizado-420813",
+  "fecha": "2026-12-20T18:33:00-05:00",
+  "palabras": "Economía,Salario Mínimo,SOAT,Aumento salarial,Motocicletas,Motociclistas,Abelardo de la Espriella",
+  "lead": "Las motos de hasta 200 c. c. tendrían los mayores ajustes, atados a la UVT; la Superfinanciera fija la cifra final.",
+  "seccion": "politica",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "La FM",
+  "titulo": "Pasaporte colombiano: 30.010 pendientes en consulados",
+  "enlace": "https://www.lafm.com.co/actualidad/pasaportes-pendientes-entrega-consulados-colombia-420812",
+  "fecha": "2026-12-20T18:01:00-05:00",
+  "palabras": "Actualidad,Pasaporte,Cancilleria de Colombia,Estados Unidos,Viajes,Ministerio de Relaciones Exteriores",
+  "lead": "Nueva York, Miami, Santiago de Chile y Madrid encabezan la lista de consulados con más pasaportes colombianos pendientes de entrega en el exterior",
+  "seccion": "politica",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "La FM",
+  "titulo": "Abogado de Olmedo López cuestiona traslado de su cliente",
+  "enlace": "https://www.lafm.com.co/orden-publico/olmedo-lopez-trasladado-carcel-caso-ungrd-abogado-explicaciones-420811",
+  "fecha": "2026-12-20T17:43:00-05:00",
+  "palabras": "Orden Público,Olmedo López,UNGRD,Corrupción,Sistema carcelario,Inpec",
+  "lead": "La Defensa de Olmedo López ya había solicitado casa por cárcel por riesgos de salud y seguridad.",
+  "seccion": "politica",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "La FM",
+  "titulo": "Procuraduría anuncia medidas tras niños quemados con pólvora",
+  "enlace": "https://www.lafm.com.co/orden-publico/quemados-por-polvora-procuraduria-lanza-advertencia-420810",
+  "fecha": "2026-12-20T17:39:00-05:00",
+  "palabras": "Orden Público,Quemados por pólvora,Polvorera,Procuraduría General de la Nación,Salud,Ministerio de Salud",
+  "lead": "“Si las familias y las Instituciones no protegen a los menores de edad, seremos los primeros en actuar acuciosamente y con contundencia”.",
+  "seccion": "politica",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "La FM",
+  "titulo": "ANDI pide mantener fuera impuesto al patrimonio",
+  "enlace": "https://www.lafm.com.co/economia/andi-pide-eliminar-impuesto-patrimonio-conciliacion-ley-rescate-economico-420807",
+  "fecha": "2026-12-20T17:13:00-05:00",
+  "palabras": "Economía,Reforma tributaria,Incentivos tributarios,Inversiones,Empresas,Beneficios tributarios,Impuestos,obligaciones tributarias,Contribuyentes",
+  "lead": "La ANDI pidió mantener la eliminación del impuesto al patrimonio y advirtió sobre sus efectos en la inversión y el empleo.",
+  "seccion": "politica",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "La FM",
+  "titulo": "En operativo destruyen 30 unidades mineras en Boyacá",
+  "enlace": "https://www.lafm.com.co/orden-publico/destruyen-30-unidades-procesamiento-minero-ilegal-operativo-boyaca-420809",
+  "fecha": "2026-12-20T16:52:00-05:00",
+  "palabras": "Orden Público,Minería,Operativos militares,incautan explosivos,Capturados,irregularidades ambientales",
+  "lead": "En la operación Fuego Verde en Boyacá, la Fuerza Pública destruyó 30 unidades de minería ilegal, afectando finanzas por más de $527 millones.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "La FM",
+  "titulo": "América de Cali: jugadores que salen tras perder final de Copa Betplay",
+  "enlace": "https://www.lafm.com.co/deportes/jugadores-que-saldran-america-perder-final-copa-betplay-420808",
+  "fecha": "2026-12-20T16:44:00-05:00",
+  "palabras": "Deportes,América de Cali,Copa BetPlay,Liga BetPlay,Nuevo técnico,Arquero,Adrián Ramos,Polémicos contratos",
+  "lead": "David González también ha puesto en duda su futuro tras perder la final de Copa Betplay. América tendrá un recambio importante en su plantilla para el cent...",
+  "seccion": "deportes",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "La FM",
+  "titulo": "Centro Democrático niega oposición por impuesto a la riqueza",
+  "enlace": "https://www.lafm.com.co/politica/centro-democratico-niega-volverse-oposicion-posible-aprobacion-impuesto-riqueza-ley-rescate-economico-420805",
+  "fecha": "2026-12-20T15:35:00-05:00",
+  "palabras": "Política,Congreso de la República,Centro Democrático,Reforma tributaria,Partido Verde,Desinformación,Cámara de Representantes,Senado de la República,medidas fiscales,debate político,Debate",
+  "lead": "El Centro Democrático negó que vaya a declararse en oposición por la posible aprobación del impuesto a la riqueza, por señalamientos de Mauricio Toro.",
+  "seccion": "politica",
   "nueva": true,
   "tambien": []
  }
