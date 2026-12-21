@@ -2812,7 +2812,7 @@
   "palabras": "ICE, Donald Trump",
   "lead": "La tasa de mortalidad de personas bajo custodia de ICE está en su nivel más alto en más de una década y se ha duplicado desde que comenzó el segundo mandato del presidente Donald Trump en enero de 2025.",
   "seccion": "internacional",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -2823,6 +2823,116 @@
   "palabras": "Deportes,Fichajes,Negociación,América de Cali,Independiente Santa Fe,Atlético Junior,deportistas colombianos",
   "lead": "Otro factor que juega a favor para los fichjajes es la posibilidad de disputar la fase de grupos de la Copa Libertadores.",
   "seccion": "deportes",
+  "nueva": false,
+  "tambien": []
+ },
+ {
+  "medio": "Blu Radio",
+  "titulo": "Un cocodrilo marino de hace 135 millones de años fue identificado en Zapatoca, Santander",
+  "enlace": "https://www.bluradio.com/regiones/santanderes/un-cocodrilo-marino-de-hace-135-millones-de-anos-fue-identificado-en-zapatoca-santander-rg10",
+  "fecha": "2026-12-21T15:03:51-05:00",
+  "palabras": "Santander, Universidad del Rosario, Historia, Blu Radio",
+  "lead": "El fósil corresponde a una especie bautizada como Supkwa santanderensis, un antiguo reptil marino que tenía un hocico alargado en forma de lanza para capturar a sus presas. Aunque sus restos fueron descubiertos hace dos décadas, solo ahora los investigadores lograron establecer que se trataba de…",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Blu Radio",
+  "titulo": "Venezuela anuncia la reducción de aranceles europeos a productos nacionales",
+  "enlace": "https://www.bluradio.com/mundo/venezuela-anuncia-la-reduccion-de-aranceles-europeos-a-productos-nacionales-cb20",
+  "fecha": "2026-12-21T15:01:15-05:00",
+  "palabras": "Noticias de hoy, Aranceles, Economía",
+  "lead": "Esperan que las exportaciones no petroleras, que el año pasado fueron de 7.800 millones de dólares, lleguen este a 8.400 millones de dólares y a 12.800 millones en 2031.",
+  "seccion": "internacional",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Blu Radio",
+  "titulo": "Dorado Tarde, resultado del último sorteo de hoy lunes 21 de diciembre de 2026: número ganador",
+  "enlace": "https://www.bluradio.com/economia/juegos-de-azar/dorado-tarde-resultado-del-ultimo-sorteo-de-hoy-lunes-21-de-diciembre-de-2026-numero-ganador-so35",
+  "fecha": "2026-12-21T14:58:18-05:00",
+  "palabras": "Resultados del chance, Chances y Loterías, Dorado Tarde",
+  "lead": "Dorado Tarde juega de lunes a sábado a las 3:30 p. m. Consulte el número ganador, las últimas cifras y la quinta balota del sorteo de este lunes 21 de diciembre.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "Cuatro nuevos camiones reforzarán las operaciones del ejercito en Medellín",
+  "enlace": "https://caracol.com.co/2026/12/21/cuatro-nuevos-camiones-reforzaran-las-operaciones-del-ejercito-en-medellin/",
+  "fecha": "2026-12-21T15:10:09-05:00",
+  "palabras": "",
+  "lead": "Los vehículos facilitarán el transporte de personal, equipos y abastecimientos en zonas rurales y de difícil acceso.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "Altafulla estrenó ‘Cumpleaños de Alti’, un sencillo para disfrutar la vida y la amistad",
+  "enlace": "https://caracol.com.co/2026/12/21/altafulla-estreno-cumpleanos-de-alti-un-sencillo-para-disfrutar-la-vida-y-la-amistad/",
+  "fecha": "2026-12-21T15:03:35-05:00",
+  "palabras": "",
+  "lead": "El artista barranquillero presentó el sencillo el 20 de diciembre, fecha de su natalicio. La canción fue producida por Emme y Davo y está inspirada en las celebraciones del Caribe colombiano.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "Este será el descuento por salud en Colombia 2027 si gana hasta 3 SMLMV: Cálculo explicado",
+  "enlace": "https://caracol.com.co/2026/12/21/este-sera-el-descuento-por-salud-en-colombia-2027-si-gana-hasta-3-smlmv-calculo-explicado/",
+  "fecha": "2026-12-21T14:56:20-05:00",
+  "palabras": "",
+  "lead": "El Congreso aprobó el texto final de la conciliación de la Ley de Rescate Fiscal. Le explicamos los efectos de esta en salud para los trabajadores.",
+  "seccion": "politica",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "La Ceja, Antioquia refuerza la seguridad en Navidad con operativos nocturnos en comercios y vías",
+  "enlace": "https://caracol.com.co/2026/12/21/la-ceja-antioquia-refuerza-la-seguridad-en-navidad-con-operativos-nocturnos-en-comercios-y-vias/",
+  "fecha": "2026-12-21T14:55:43-05:00",
+  "palabras": "",
+  "lead": "Los operativos de inspección y vigilancia en calles y comercios, se mantendrán durante todo diciembre.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "Capturan al abogado, Carlos Varón: sería el autor del asesinato de Andrés Naranjo en Ibagué",
+  "enlace": "https://caracol.com.co/2026/12/21/capturan-al-abogado-carlos-varon-seria-el-autor-del-asesinato-de-andres-naranjo-en-ibague/",
+  "fecha": "2026-12-21T14:53:32-05:00",
+  "palabras": "",
+  "lead": "Carlos Mauricio Varón Guzmán es abogado de profesión con un amplio reconocimiento en el departamento por su trabajo como asesor en varias alcaldías de la región.",
+  "seccion": "tolima",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "La FM",
+  "titulo": "Fiscalía ha judicializado a 327 personas en Antioquia",
+  "enlace": "https://www.lafm.com.co/orden-publico/fiscalia-antioquia-judicializacion-homicidios-estructuras-criminales-420879",
+  "fecha": "2026-12-21T11:33:00-05:00",
+  "palabras": "Orden Público,Fiscalía General de la Nación,Homicidios,Actividad judicial,Capturados",
+  "lead": "Fiscalía Antioquia afecta a las estructuras criminales: 327 judicializados y millonario detrimento bajo investigación",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "La FM",
+  "titulo": "Asocapitales respaldó la aprobación de la Ley de Rescate Fiscal",
+  "enlace": "https://www.lafm.com.co/economia/asocapitales-respalda-ley-de-rescate-fiscal-finanzas-ciudades-capitales-colombia-420875",
+  "fecha": "2026-12-21T11:14:00-05:00",
+  "palabras": "Economía,medidas fiscales,Regla fiscal,Vigencias futuras,Reforma pensional,alivios financieros,Recaudo tributario,Incentivos tributarios,obligaciones tributarias,Financiamiento,Inversiones",
+  "lead": "Los cambios incluyen más margen de endeudamiento, ajustes al Fonpet y nuevas opciones presupuestales para financiar obras y mantener servicios locales.",
+  "seccion": "politica",
   "nueva": true,
   "tambien": []
  }
