@@ -1998,7 +1998,7 @@
   "palabras": "Metro de Bogotá, Carlos Fernando Galán",
   "lead": "Con cerca del 85 % de ejecución de la primera línea del Metro de Bogotá, el representante a la Cámara José Jaime Uscátegui solicitó al alcalde Carlos Fernando Galán esclarecer cuánto dinero se ha recaudado por concepto de la contribución especial de seguridad y convivencia ciudadana asociada a los…",
   "seccion": "politica",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -2009,7 +2009,7 @@
   "palabras": "Resultados del chance, Chances y Loterías, Paisita día",
   "lead": "Paisita Día juega de lunes a sábado a la 1:00 p. m. y los domingos y festivos a las 2:00 p. m. Consulte el resultado de este miércoles 23 de diciembre.",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -2020,7 +2020,7 @@
   "palabras": "",
   "lead": "El hecho se registra en medio de combates entre militares y el ELN.",
   "seccion": "alto",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -2031,7 +2031,7 @@
   "palabras": "",
   "lead": "Expresó que el gobierno cubano “adoctrina” y desinforma sobre lo que pasa dentro y fuera de La Isla.",
   "seccion": "politica",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -2042,7 +2042,7 @@
   "palabras": "Economía,Banco de la República,Monedas,Feministas,Día de la Mujer,Paridad de género,Coleccionistas",
   "lead": "El Banco de la República anunció una nueva moneda conmemorativa de $20.000 que rendirá homenaje a diez mujeres clave en la conquista del voto femenino en C...",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -2053,6 +2053,50 @@
   "palabras": "Deportes,Millonarios,director técnica,Liga BetPlay",
   "lead": "Aunque todavía no se conoce cuál será su próximo destino, los comentarios de los panelistas apuntaron a que 'Macka' ya ha dado pasos para comenzar una carr...",
   "seccion": "deportes",
+  "nueva": false,
+  "tambien": []
+ },
+ {
+  "medio": "Blu Radio",
+  "titulo": "La SIC investiga presuntos direccionamientos de contratos en Inder en alcaldía de Daniel Quintero",
+  "enlace": "https://www.bluradio.com/regiones/antioquia/la-sic-investiga-presuntos-direccionamientos-de-contratos-en-inder-en-alcaldia-de-daniel-quintero-rg10",
+  "fecha": "2026-12-23T12:41:02-05:00",
+  "palabras": "Medellín, Daniel Quintero, Federico Gutiérrez",
+  "lead": "En las denuncias que se conocen estaría involucrado el empresario de oro Johny Armando Jaramillo Montoya.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "Retos financieros, renovación deportiva y apuesta por la cantera del Deportivo Cali",
+  "enlace": "https://caracol.com.co/2026/12/23/retos-financieros-renovacion-deportiva-y-apuesta-por-la-cantera-del-deportivo-cali/",
+  "fecha": "2026-12-23T12:44:26-05:00",
+  "palabras": "",
+  "lead": "El 2027 será una prueba importante para saber si la recuperación económica puede ir de la mano con la grandeza deportiva del Deportivo Cali.",
+  "seccion": "deportes",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "Abogado denuncia presunto falso positivo judicial en caso de homicidio en Cúcuta",
+  "enlace": "https://caracol.com.co/2026/12/23/abogado-denuncia-presunto-falso-positivo-judicial-en-caso-de-homicidio-en-cucuta/",
+  "fecha": "2026-12-23T12:31:47-05:00",
+  "palabras": "",
+  "lead": "Bryan Steven Galván, fue señalado como presunto responsable del homicidio de Evelyn Tapias, ocurrido el 26 de octubre en Cúcuta, a partir de una declaración que, según la defensa, no estaba respaldada por pruebas suficientes.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "La FM",
+  "titulo": "Colombia tendría hasta 4 °C más de temperatura iniciando 2027",
+  "enlace": "https://www.lafm.com.co/sociedad/colombia-temperatura-centro-investigacion-fenomeno-nino-calor-421126",
+  "fecha": "2026-12-23T12:28:00-05:00",
+  "palabras": "Sociedad,Medio ambiente,Fenómeno de El Niño,Predicciones,Temperatura,Cambio climático,Efecto invernadero,Sequía,Incendios forestales en Colombia,Nivel de embalses en el país,Racionamiento de energía,Vientos",
+  "lead": "El Niño seguirá muy fuerte en Colombia hasta mar. 2027: temperaturas 2,5-4°C arriba y menos lluvias, con riesgos para agua, agricultura y energía.",
+  "seccion": "otras",
   "nueva": true,
   "tambien": []
  }
