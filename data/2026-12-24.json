@@ -2130,6 +2130,61 @@
   "palabras": "Orden Público,Bogotá",
   "lead": "La emergencia se reportó en el sector de Aguas Claras, en la localidad de San Cristóbal. Hasta el momento, las autoridades no reportan personas lesionadas.",
   "seccion": "otras",
+  "nueva": false,
+  "tambien": []
+ },
+ {
+  "medio": "Blu Radio",
+  "titulo": "Así brindarán seguridad durante Navidad en Medellín, Bucaramanga, Cali y Barranquilla",
+  "enlace": "https://www.bluradio.com/nacion/asi-brindaran-seguridad-durante-navidad-en-medellin-bucaramanga-cali-y-barranquilla-pr30",
+  "fecha": "2026-12-24T12:30:24-05:00",
+  "palabras": "Noticias de hoy, Entrevista, Navidad, Bucaramanga",
+  "lead": "Las autoridades de las cuatro regiones coincidieron en la importancia de mantener un comportamiento responsable durante las celebraciones, respetar los espacios públicos y atender las recomendaciones.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Blu Radio",
+  "titulo": "Fondo Milagro hará revisión integral del contrato para asesoría de demoliciones",
+  "enlace": "https://www.bluradio.com/nacion/fondo-milagro-hara-revision-integral-del-contrato-para-asesoria-de-demoliciones-rg10",
+  "fecha": "2026-12-24T12:46:24-05:00",
+  "palabras": "",
+  "lead": "El gerente del Fondo Milagro, Luis Felipe Henao, solicitóla activación de los mecanismos de auditoría de la Fiduciaria para adelantar las verificaciones.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "Cali cerrará su agenda deportiva 2026 con actividades para todos. ¡Conózcalas!",
+  "enlace": "https://caracol.com.co/2026/12/24/cali-cerrara-su-agenda-deportiva-2026-con-actividades-para-todos-conozcalas/",
+  "fecha": "2026-12-24T12:36:25-05:00",
+  "palabras": "",
+  "lead": "Una programación que reunirá competencias y actividades recreativas y culturales en diferentes escenarios de la ciudad.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "Centro de Vida Marina alerta por nuevas obras irregulares en Playa Blanca y exige acciones",
+  "enlace": "https://caracol.com.co/2026/12/24/centro-de-vida-marina-alerta-por-nuevas-obras-irregulares-en-playa-blanca-y-exige-acciones/",
+  "fecha": "2026-12-24T12:35:00-05:00",
+  "palabras": "",
+  "lead": "La organización advierte sobre nuevas ocupaciones en terrenos de bajamar y pide acelerar las actuaciones para recuperar estos espacios públicos.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "Herramientas tecnológicas se convierten en pieza clave para fortalecer la seguridad en Medellín",
+  "enlace": "https://caracol.com.co/2026/12/24/herramientas-tecnologicas-se-convierten-en-pieza-clave-para-fortalecer-la-seguridad-en-medellin/",
+  "fecha": "2026-12-24T12:33:20-05:00",
+  "palabras": "",
+  "lead": "La modernización tecnológica junto a la presencia institucional ejercen un papel importante para el control territorial y los tiempos de reacción en los barrios.",
+  "seccion": "otras",
   "nueva": true,
   "tambien": []
  }
