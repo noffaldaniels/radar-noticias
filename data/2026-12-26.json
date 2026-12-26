@@ -1250,7 +1250,7 @@
   "palabras": "",
   "lead": "El lateral de la Selección Colombia contempla salir de Independiente en busca de mayor continuidad.",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -1261,6 +1261,50 @@
   "palabras": "",
   "lead": "La Alcaldía llevó actividades de integración y celebración a estas familias de la zona rural de la capital del Magdalena.",
   "seccion": "otras",
+  "nueva": false,
+  "tambien": []
+ },
+ {
+  "medio": "Blu Radio",
+  "titulo": "Desarticularon a ‘Los Caucanos’, señalados de producir coca en Cauca y distribuirla en Antioquia",
+  "enlace": "https://www.bluradio.com/regiones/antioquia/desarticularon-a-los-caucanos-senalados-de-producir-coca-en-cauca-y-distribuirla-en-antioquia-rg10",
+  "fecha": "2026-12-26T11:39:30-05:00",
+  "palabras": "Antioquia, Cauca, Cocaína, Fiscalía General de la Nación",
+  "lead": "En uno de los operativos recientes se les incautó más de 30 kilos del estupefacientes en el Valle del Cauca.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Blu Radio",
+  "titulo": "Siete personas resultaron heridas con arma blanca durante Navidad en Santander",
+  "enlace": "https://www.bluradio.com/regiones/santanderes/siete-personas-resultaron-heridas-con-arma-blanca-durante-navidad-en-santander-rg10",
+  "fecha": "2026-12-26T11:49:51-05:00",
+  "palabras": "Santander, Policía Nacional, Riñas, Violencia intrafamiliar",
+  "lead": "Aunque no se reportaron homicidios durante el 24 y 25 de diciembre, la Policía atendió 33 llamados por riñas y 15 por violencia intrafamiliar en el departamento.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "Bogotá reporta 60 % menos homicidios en Navidad pero las riñas siguen entre las alertas de seguridad",
+  "enlace": "https://caracol.com.co/2026/12/26/bogota-reporta-60-menos-homicidios-en-navidad-pero-las-rinas-siguen-entre-las-alertas-de-seguridad/",
+  "fecha": "2026-12-26T11:45:06-05:00",
+  "palabras": "",
+  "lead": "El alcalde Carlos Fernando Galán anunció una reducción de los homicidios durante el 24 y 25 de diciembre, frente al mismo periodo de 2025. Sin embargo, las riñas y los hechos de intolerancia siguen siendo una de las principales preocupaciones de las autoridades.",
+  "seccion": "politica",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "Dumek Turbay defendió su propuesta de aplazar las elecciones regionales y negó que busque prolongar",
+  "enlace": "https://caracol.com.co/2026/12/26/dumek-turbay-defendio-su-propuesta-de-aplazar-las-elecciones-regionales-y-nego-que-busque-prolongar/",
+  "fecha": "2026-12-26T11:43:04-05:00",
+  "palabras": "",
+  "lead": "El alcalde de Cartagena aseguró que la iniciativa tiene antecedentes constitucionales y busca armonizar los planes de desarrollo nacional y territoriales, además de reducir costos electorales",
+  "seccion": "politica",
   "nueva": true,
   "tambien": []
  }
