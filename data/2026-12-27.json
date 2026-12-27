@@ -1305,7 +1305,7 @@
   "palabras": "",
   "lead": "Según las autoridades, esta vía ilegal facilitaba la movilidad de los integrantes de la organización armada y el desarrollo de sus actividades ilícitas.",
   "seccion": "politica",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -1315,6 +1315,50 @@
   "fecha": "2026-12-27T12:04:00-05:00",
   "palabras": "Actualidad,Aeropuerto El Dorado,ElDorado,Cuerpo de Bomberos,Viajar en avión",
   "lead": "El humo salió, al parecer, de un local comercial. Los bomberos lo controlaron y no se reportan heridos.",
+  "seccion": "otras",
+  "nueva": false,
+  "tambien": []
+ },
+ {
+  "medio": "Blu Radio",
+  "titulo": "En Antioquia entregaron más de 140 metros cúbicos de madera para obras tras terremoto",
+  "enlace": "https://www.bluradio.com/regiones/antioquia/en-antioquia-entregaron-mas-de-140-metros-cubicos-de-madera-para-obras-tras-terremoto-rg10",
+  "fecha": "2026-12-27T12:20:41-05:00",
+  "palabras": "Antioquia, Gobernación de Antioquia, Terremoto hoy",
+  "lead": "Desde el Banco de Materiales ya han entregado más de 7.000 toneladas de insumos para la reconstrucción en el departamento.",
+  "seccion": "alto",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Blu Radio",
+  "titulo": "Un hombre muerto y dos heridos deja riña en establecimiento en Barranquilla",
+  "enlace": "https://www.bluradio.com/regiones/caribe/un-hombre-muerto-y-dos-heridos-deja-rina-en-establecimiento-en-barranquilla-rg10",
+  "fecha": "2026-12-27T12:14:04-05:00",
+  "palabras": "Noticias de hoy, Barranquilla, Intolerancia, Policía Nacional, Atlántico",
+  "lead": "La Policía logró capturar al presunto homicida en una rápida reacción. Informó que presenta 6 anotaciones judiciales por hurto, porte ilegal de armas de fuego, violencia intrafamiliar y lesiones personales.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Blu Radio",
+  "titulo": "DIAN activa protocolos de ciberseguridad tras alerta de ataque cibernético",
+  "enlace": "https://www.bluradio.com/nacion/dian-activa-protocolos-de-ciberseguridad-tras-alerta-de-ataque-cibernetico-rg10",
+  "fecha": "2026-12-27T12:16:28-05:00",
+  "palabras": "Dian, Ciberseguridad",
+  "lead": "La entidad confirmó que adelanta verificaciones técnicas y acciones de contención para determinar la naturaleza y el alcance del incidente, especialmente en el portal de Certificados de Origen. Sin embargo, aseguró que hasta el momento, no cuenta con elementos concluyentes que permitan confirmar…",
+  "seccion": "politica",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "En Barichara, Santander, despedirán al maestro David Manzur este lunes 28 de diciembre",
+  "enlace": "https://caracol.com.co/2026/12/27/en-barichara-santander-despediran-al-maestro-david-manzur-este-lunes-28-de-diciembre/",
+  "fecha": "2026-12-27T12:10:44-05:00",
+  "palabras": "",
+  "lead": "Las honras fúnebres se realizarán a las 4:30 de la tarde en la capilla Jesús Resucitado. La Alcaldía del municipio invitó a la comunidad a acompañar la despedida del artista.",
   "seccion": "otras",
   "nueva": true,
   "tambien": []
