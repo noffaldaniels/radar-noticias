@@ -1327,7 +1327,7 @@
   "palabras": "Antioquia, Gobernación de Antioquia, Terremoto hoy",
   "lead": "Desde el Banco de Materiales ya han entregado más de 7.000 toneladas de insumos para la reconstrucción en el departamento.",
   "seccion": "alto",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -1338,7 +1338,7 @@
   "palabras": "Noticias de hoy, Barranquilla, Intolerancia, Policía Nacional, Atlántico",
   "lead": "La Policía logró capturar al presunto homicida en una rápida reacción. Informó que presenta 6 anotaciones judiciales por hurto, porte ilegal de armas de fuego, violencia intrafamiliar y lesiones personales.",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -1349,7 +1349,7 @@
   "palabras": "Dian, Ciberseguridad",
   "lead": "La entidad confirmó que adelanta verificaciones técnicas y acciones de contención para determinar la naturaleza y el alcance del incidente, especialmente en el portal de Certificados de Origen. Sin embargo, aseguró que hasta el momento, no cuenta con elementos concluyentes que permitan confirmar…",
   "seccion": "politica",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -1360,6 +1360,292 @@
   "palabras": "",
   "lead": "Las honras fúnebres se realizarán a las 4:30 de la tarde en la capilla Jesús Resucitado. La Alcaldía del municipio invitó a la comunidad a acompañar la despedida del artista.",
   "seccion": "otras",
+  "nueva": false,
+  "tambien": []
+ },
+ {
+  "medio": "Blu Radio",
+  "titulo": "Santander es el cuarto departamento de Colombia con más quemados por pólvora: ya son 50 lesionados",
+  "enlace": "https://www.bluradio.com/regiones/santanderes/santander-es-el-cuarto-departamento-de-colombia-con-mas-quemados-por-polvora-ya-son-50-lesionados-rg10",
+  "fecha": "2026-12-27T13:15:48-05:00",
+  "palabras": "Santander, Quemados con pólvora, Noticias de hoy, Blu Radio",
+  "lead": "Bucaramanga y Piedecuesta concentran el mayor número de lesionados durante la temporada decembrina. Carlos Ramírez advirtió que también se presentan casos de niños que resultan afectados al manipular residuos de pólvora o ingerir sustancias que encuentran en la calle.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Blu Radio",
+  "titulo": "Chontico Día, resultado del último sorteo de este domingo 27 de diciembre de 2026: número ganador",
+  "enlace": "https://www.bluradio.com/economia/juegos-de-azar/chontico-dia-resultado-del-ultimo-sorteo-de-este-domingo-27-de-diciembre-de-2026-numero-ganador-so35",
+  "fecha": "2026-12-27T12:45:04-05:00",
+  "palabras": "Chontico Día, Resultados del chance, Chances y Loterías",
+  "lead": "El Chontico Día realiza sus sorteos todos los días a la 1:00 p. m. Consulte el resultado de este domingo 27 de diciembre de 2026, conozca las cifras ganadoras y revise las modalidades de apuesta y los requisitos para reclamar premios.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Blu Radio",
+  "titulo": "\"Estamos atrapados en una confrontación\": Sergio Fajardo critica la división política del país",
+  "enlace": "https://www.bluradio.com/nacion/estamos-atrapados-en-una-confrontacion-sergio-fajardo-critica-la-division-politica-del-pais-so35",
+  "fecha": "2026-12-27T12:39:43-05:00",
+  "palabras": "Sergio Fajardo, Política",
+  "lead": "El exgobernador pidió que las elecciones regionales se concentren en las necesidades de los territorios y no en la disputa entre líderes nacionales.",
+  "seccion": "politica",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Blu Radio",
+  "titulo": "Llegaba a su casa cuando fue atacado a tiros: asesinaron a comerciante en Puerto Wilches, Santander",
+  "enlace": "https://www.bluradio.com/regiones/santanderes/llegaba-a-su-casa-cuando-fue-atacado-a-tiros-asesinaron-a-comerciante-en-puerto-wilches-santander-rg10",
+  "fecha": "2026-12-27T13:26:04-05:00",
+  "palabras": "Noticias de hoy, Blu Radio, Santander, Homicidios",
+  "lead": "El hombre fue atacado por dos sujetos armados en el barrio Ciénega. Sus familiares intentaron auxiliarlo y lo trasladaron a un centro asistencial, pero murió debido a la gravedad de las heridas.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Blu Radio",
+  "titulo": "Paisita Día, resultado del último sorteo de este domingo 27 de diciembre de 2026: número ganador",
+  "enlace": "https://www.bluradio.com/economia/juegos-de-azar/paisita-dia-resultado-del-ultimo-sorteo-de-este-domingo-27-de-diciembre-de-2026-numero-ganador-so35",
+  "fecha": "2026-12-27T12:53:07-05:00",
+  "palabras": "Paisita día, Resultados del chance, Chances y Loterías",
+  "lead": "El chance Paisita Día realiza sus sorteos todos los días después del mediodía. Consulte el resultado de este domingo 27 de diciembre de 2026, las cifras ganadoras, la quinta balota y los requisitos para reclamar premios.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Blu Radio",
+  "titulo": "\"Polarizada\": así se despide Colombia del año 2026; Sala de Prensa Blu, 27 de diciembre",
+  "enlace": "https://www.bluradio.com/sala-de-prensa-blu/polarizada-asi-se-despide-colombia-del-ano-2026-sala-de-prensa-blu-27-de-diciembre-so35",
+  "fecha": "2026-12-27T13:00:28-05:00",
+  "palabras": "Programas completos, Podcast",
+  "lead": "Las noticias más relevantes de Colombia y el mundo en Sala de Prensa Blu del domingo 27 de diciembre de 2026.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Blu Radio",
+  "titulo": "Sinuano Día, resultado del último sorteo de este domingo 27 de diciembre de 2026: número ganador",
+  "enlace": "https://www.bluradio.com/economia/juegos-de-azar/sinuano-dia-resultado-del-ultimo-sorteo-de-este-domingo-27-de-diciembre-de-2026-numero-ganador-so35",
+  "fecha": "2026-12-27T13:35:00-05:00",
+  "palabras": "Sinuano día, Resultados del chance, Chances y Loterías",
+  "lead": "El chance Sinuano Día realiza sus sorteos todos los días a las 2:30 p. m. Consulte el resultado de este domingo 27 de diciembre de 2026, conozca las cifras ganadoras y revise los documentos necesarios para reclamar un premio.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Blu Radio",
+  "titulo": "Caravanas de seguridad de Policía y Ejército patrullan Soledad y Malambo en Navidad",
+  "enlace": "https://www.bluradio.com/regiones/caribe/caravanas-de-seguridad-de-policia-y-ejercito-patrullan-soledad-y-malambo-en-navidad-rg10",
+  "fecha": "2026-12-27T13:33:54-05:00",
+  "palabras": "Noticias de hoy, Barranquilla, Soledad, Ejército Nacional, Policía Nacional",
+  "lead": "Los operativos conjuntos en Barranquilla y el área metropolitana incluyen a 800 policías y 400 soldados. Van 22 capturas en la última semana, solo en los dos municipios, informaron las autoridades.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Blu Radio",
+  "titulo": "Caribeña Día, resultado del último sorteo de hoy domingo 27 de diciembre de 2026",
+  "enlace": "https://www.bluradio.com/economia/juegos-de-azar/caribena-dia-resultado-del-ultimo-sorteo-de-hoy-domingo-27-de-diciembre-de-2026-so35",
+  "fecha": "2026-12-27T13:35:01-05:00",
+  "palabras": "Caribeña día, Resultados del chance, Chances y Loterías",
+  "lead": "El chance Caribeña Día se juega de lunes a domingo a las 2:30 p. m. Consulte el número ganador de la jornada y conozca las modalidades de apuesta y los requisitos para reclamar premios.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "Capturaron a dos hombres señalados de robar joyas de oro avaluadas en más de $15 millones",
+  "enlace": "https://caracol.com.co/2026/12/27/capturaron-a-dos-hombres-senalados-de-robar-joyas-de-oro-avaluadas-en-mas-de-15-millones/",
+  "fecha": "2026-12-27T13:29:31-05:00",
+  "palabras": "",
+  "lead": "Alias “Torvi” y “Sebas”, de 26 y 18 años, respectivamente, fueron interceptados en el Centro Histórico tras la denuncia de la víctima",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "Van a destruir el Estado, es inconstitucional: Ocampo sobre facultades extraordinarias del Gobierno",
+  "enlace": "https://caracol.com.co/2026/12/27/van-a-destruir-el-estado-es-inconstitucional-ocampo-sobre-facultades-extraordinarias-de-gobierno/",
+  "fecha": "2026-12-27T13:10:38-05:00",
+  "palabras": "",
+  "lead": "El senador del Pacto Histórico Alejandro Ocampo cuestionó en Caracol Radio el alcance de las facultades extraordinarias otorgadas al presidente Abelardo de la Espriella en el marco de la Ley de Rescate Fiscal y anunció que presentará una demanda al considerar que se estarían excediendo los límites establecidos por la Constitución.",
+  "seccion": "politica",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "Independiente Santa Fe, entre los 50 mejores equipos del mundo en 2026: repase el listado completo",
+  "enlace": "https://caracol.com.co/2026/12/27/independiente-santa-fe-entre-los-50-mejores-equipos-del-mundo-en-2026-repase-el-listado-completo/",
+  "fecha": "2026-12-27T13:23:08-05:00",
+  "palabras": "",
+  "lead": "Santa Fe cerró el año deportivo en la casilla 50 de los mejores clubes del planeta y fue elegido como el mejor de Colombia.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "Reforma estatal solo podrá expedirse mientras estén vigentes las facultades extraordinarias: Cadavid",
+  "enlace": "https://caracol.com.co/2026/12/27/reforma-estatal-solo-podra-expedirse-mientras-esten-vigentes-las-facultades-extraordinarias-cadavid/",
+  "fecha": "2026-12-27T13:14:18-05:00",
+  "palabras": "",
+  "lead": "El senador Hernán Cadavid respaldó la reducción del Estado, pero pidió proteger el retén social: “Compartimos el propósito”",
+  "seccion": "politica",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "“Los derechos humanos son el propósito mismo de la seguridad”: defensora del Pueblo",
+  "enlace": "https://caracol.com.co/2026/12/27/los-derechos-humanos-son-el-proposito-mismo-de-la-seguridad-defensora-del-pueblo/",
+  "fecha": "2026-12-27T13:10:29-05:00",
+  "palabras": "",
+  "lead": "La defensora del Pueblo, Iris Marín, compartió una carta pública en la que defendió la búsqueda de la paz y sentó su posición frente a las decisiones del Gobierno Nacional.",
+  "seccion": "politica",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "Gobierno pidió al sector privado un plan para contratar a funcionarios y contratistas salientes",
+  "enlace": "https://caracol.com.co/2026/12/27/gobierno-pidio-al-sector-privado-un-plan-para-contratar-a-funcionarios-y-contratistas-salientes/",
+  "fecha": "2026-12-27T12:19:08-05:00",
+  "palabras": "",
+  "lead": "Empresas tendrán 10 días hábiles para presentar plan de vinculación laboral de exfuncionarios",
+  "seccion": "politica",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "Cancilleres de Cuba e Irán intercambian sobre situación en sus países",
+  "enlace": "https://caracol.com.co/2026/12/27/cancilleres-de-cuba-e-iran-intercambian-sobre-situacion-en-sus-paises/",
+  "fecha": "2026-12-27T13:01:25-05:00",
+  "palabras": "",
+  "lead": "Bruno Rodríguez agradeció la solidaridad de Teherán y reiteró el respaldo de Cuba a Irán.",
+  "seccion": "internacional",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "Más de 23.000 deportistas compitieron en  Cartagena durante el 2026",
+  "enlace": "https://caracol.com.co/2026/12/27/mas-de-23000-deportistas-compitieron-en-cartagena-durante-el-2026/",
+  "fecha": "2026-12-27T12:42:46-05:00",
+  "palabras": "",
+  "lead": "El IRONMAN, el Gran Fondo Nairo Quintana y la Media Maratón del Mar estuvieron entre los eventos que impulsaron el turismo deportivo",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "Policía intensificó controles viales en Bolívar por la temporada de fin de año",
+  "enlace": "https://caracol.com.co/2026/12/27/policia-intensifico-controles-viales-en-bolivar-por-la-temporada-de-fin-de-ano/",
+  "fecha": "2026-12-27T12:30:11-05:00",
+  "palabras": "",
+  "lead": "La estrategia contempla jornadas de prevención en los principales corredores del departamento y acompañamiento a viajeros que se desplazan hacia balnearios y destinos turísticos",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "Dadsa estableció restricciones al uso del agua en Santa Marta por declaratoria de sequía",
+  "enlace": "https://caracol.com.co/2026/12/27/dadsa-establecio-restricciones-al-uso-del-agua-en-santa-marta-por-declaratoria-de-sequia/",
+  "fecha": "2026-12-27T12:29:03-05:00",
+  "palabras": "",
+  "lead": "La Resolución 759 establece limitaciones para lavaderos de vehículos, lavado de fachadas y recambio de agua en piscinas.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "Gobernación de Boyacá ofrece $50 millones por responsables de ataque con dron en Cubará",
+  "enlace": "https://caracol.com.co/2026/12/27/gobernacion-de-boyaca-ofrece-50-millones-por-responsables-de-ataque-con-dron-en-cubara/",
+  "fecha": "2026-12-27T12:25:47-05:00",
+  "palabras": "",
+  "lead": "El gobernador Carlos Amaya confirmó que dos soldados resultaron con lesiones leves tras la explosión de una granada lanzada desde un dron contra una instalación militar. No hubo víctimas mortales ni daños en la infraestructura.",
+  "seccion": "alto",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "Cortolima pide a los municipios del Tolima reforzar el ahorro de agua por El Niño",
+  "enlace": "https://caracol.com.co/2026/12/27/cortolima-pide-a-los-municipios-del-tolima-reforzar-el-ahorro-de-agua-por-el-nino/",
+  "fecha": "2026-12-27T12:21:11-05:00",
+  "palabras": "",
+  "lead": "La autoridad ambiental advirtió que los pronósticos prevén una temporada de intensa sequía y altas temperaturas en las próximas semanas.",
+  "seccion": "tolima",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "Santa Fe, el noveno mejor equipo de Sudamérica en 2026: ¿Cómo le fue a los otros colombianos?",
+  "enlace": "https://caracol.com.co/2026/12/27/santa-fe-el-noveno-mejor-equipo-de-sudamerica-en-2026-como-le-fue-a-los-otros-colombianos/",
+  "fecha": "2026-12-27T12:20:55-05:00",
+  "palabras": "",
+  "lead": "El campeón del segundo semestre de la Liga Colombiana ocupó la novena posición del ranking continental de 2026.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "Humo en El Dorado: OPAIN atendió el incidente y aún no se conocen las causas de la emergencia aérea",
+  "enlace": "https://caracol.com.co/2026/12/27/humo-en-el-dorado-opain-atendio-el-incidente-y-aun-no-se-conocen-las-causas-de-la-emergencia-aerea/",
+  "fecha": "2026-12-27T12:18:42-05:00",
+  "palabras": "",
+  "lead": "Una situación registrada en un establecimiento comercial de la zona internacional del aeropuerto El Dorado generó una columna de humo y preocupación entre los pasajeros.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "La FM",
+  "titulo": "Gobierno De la Espriella cambia las reglas de Colpensiones: así se manejará el dinero de quienes se trasladaron",
+  "enlace": "https://www.lafm.com.co/actualidad/reforma-tributaria-abelardo-de-la-espriella-cambios-colpensiones-reforma-pensional-trasladados-fondos-privados-421407",
+  "fecha": "2026-12-27T13:00:00-05:00",
+  "palabras": "Actualidad,Reforma tributaria,Colpensiones,Reforma pensional,Abelardo de la Espriella,Porvenir,Asofondos",
+  "lead": "La reforma tributaria del Gobierno de Abelardo De la Espriella ordena giros anuales a Colpensiones para pagar mesadas",
+  "seccion": "politica",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "La FM",
+  "titulo": "Norte de Santander podría enfrentar una grave crisis de agua",
+  "enlace": "https://www.lafm.com.co/actualidad/norte-santander-alerta-naranja-sequia-lluvias-421412",
+  "fecha": "2026-12-27T13:00:00-05:00",
+  "palabras": "Actualidad,Lluvias,Norte de Santander,Cúcuta,Ideam,Fenómeno de El Niño",
+  "lead": "Corponor mantiene la alerta naranja ante el riesgo de desabastecimiento de agua en las cuencas de los ríos Pamplonita y Zulia.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "La FM",
+  "titulo": "De La Espriella anuncia plan de empleo",
+  "enlace": "https://www.lafm.com.co/economia/abelardo-de-la-espriella-plan-empleo-funcionarios-desvinculados-421414",
+  "fecha": "2026-12-27T12:34:00-05:00",
+  "palabras": "Economía,Reactivación laboral,proceso de reorganización,Plan de austeridad,Ofertas laborales,Ofertas de empleo,Servidores públicos,Consejo Gremial Nacional,Ministerio de la Igualdad,Ministerio del Trabajo,Función Pública",
+  "lead": "La estrategia incluye un banco de hojas de vida, jornadas de empleo y programas de capacitación para los desvinculados.",
+  "seccion": "politica",
   "nueva": true,
   "tambien": []
  }
