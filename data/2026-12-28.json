@@ -2383,7 +2383,7 @@
   "palabras": "Independiente Santa Fe, Liga BetPlay, Franco Fagúndez",
   "lead": "El delantero uruguayo fue uno de los más importantes para la obtención de la estrella 11 en el león.",
   "seccion": "deportes",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -2394,7 +2394,7 @@
   "palabras": "Podcast, Programas completos",
   "lead": "Entérese de todas las noticias, las historias, las primicias y los personajes en Meridiano Blu con Ricardo Ospina, Octavio Sasso y todo el equipo del Servicio Informativo.",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -2405,7 +2405,7 @@
   "palabras": "Policía Nacional, Medellín, Noticias de hoy",
   "lead": "Unas 40 personas participaron en la manifestación en el Parque Bicentenario, que derivó en una movilización hacia La Alpujarra que no contaba con permisos, según las autoridades.",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -2416,7 +2416,7 @@
   "palabras": "",
   "lead": "El cineasta y escritor cubano habló en dos Puntos sobre la situación de los cubanos en la isla y lo que considera que debe pasar de ahora en adelante.",
   "seccion": "internacional",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -2427,7 +2427,7 @@
   "palabras": "",
   "lead": "Atenea anunció la quinta edición del programa Jóvenes a la E - Formación para el Trabajo. Le contamos los requisitos, fechas y cómo puede inscribirse.",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -2438,7 +2438,7 @@
   "palabras": "Actualidad,Contenido patrocinado,Incendios forestales en Colombia,Cruz Roja,incendios forestales,Manejo de residuos,Evacuación de civiles,primeros auxilios",
   "lead": "Contenido patrocinado.",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -2449,7 +2449,7 @@
   "palabras": "Internacional,Papa León XIV,Vaticano,petfriendly,Votación,Votaciones",
   "lead": "El sumo pontífice rompe con una imposición que había dejado el papa Pablo VI entre 1963 y 1978 sobre las mascotas en el Palacio Apostólico.",
   "seccion": "internacional",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -2460,7 +2460,7 @@
   "palabras": "Actualidad,Salud,Gobernación de Antioquia,Antioquia,Cambio climático",
   "lead": "Gobernación de Antioquia busca transformar sus hospitales en aliados de la lucha contra el cambio climático en la región",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -2470,6 +2470,116 @@
   "fecha": "2026-12-28T15:03:00-05:00",
   "palabras": "Sociedad,Salud,EPS,Colombia,Reforma tributaria,Congreso de la República,Abelardo de la Espriella,Reforma política",
   "lead": "Con la nueva reforma económica sancionada por el Gobierno nacional, el balance de las cuotas variará dependiendo de sus entradas económicas.",
+  "seccion": "politica",
+  "nueva": false,
+  "tambien": []
+ },
+ {
+  "medio": "Blu Radio",
+  "titulo": "Asesinan a líder comunal en zona petrolera de Barrancabermeja: ya van cinco este año",
+  "enlace": "https://www.bluradio.com/regiones/santanderes/asesinan-a-lider-comunal-en-zona-petrolera-de-barrancabermeja-ya-van-cinco-este-ano-rg10",
+  "fecha": "2026-12-28T16:30:17-05:00",
+  "palabras": "Santander, Barrancabermeja, Policía Nacional, Gobernación de Santander",
+  "lead": "La víctima tenía 60 años y era conciliador de la Junta de Acción Comunal de Campo 16. Las autoridades investigan quiénes estarían detrás del ataque.",
+  "seccion": "alto",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Blu Radio",
+  "titulo": "Tres EPS intervenidas redujeron en $270.263 millones sus recursos embargados y retenidos",
+  "enlace": "https://www.bluradio.com/salud/tres-eps-intervenidas-redujeron-en-270-263-millones-sus-recursos-embargados-y-retenidos-rg10",
+  "fecha": "2026-12-28T16:10:25-05:00",
+  "palabras": "EPS, Superintendencia de Salud",
+  "lead": "La Supersalud reportó disminuciones en los montos embargados de Asmet Salud, Famisanar y Emssanar frente a los registros de agosto de 2026. La medida permitiría mejorar la disponibilidad de dinero para pagar las deudas con hospitales, clínicas y proveedores de medicamentos.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Blu Radio",
+  "titulo": "Díaz-Canel sobre diálogo con Estados Unidos tras ataque: \"Es totalmente falso\"",
+  "enlace": "https://www.bluradio.com/mundo/diaz-canel-sobre-dialogo-con-estados-unidos-tras-ataque-es-totalmente-falso-cb20",
+  "fecha": "2026-12-28T16:19:03-05:00",
+  "palabras": "Cuba, Miguel Díaz-Canel",
+  "lead": "Estados Unidos lanzó este lunes un ataque \"de precisión\" contra Cuba para eliminar un supuesto programa secreto de armamento militar.",
+  "seccion": "internacional",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Blu Radio",
+  "titulo": "Nariño declarará la calamidad pública ante inundaciones y erosión costera",
+  "enlace": "https://www.bluradio.com/regiones/pacifico/narino-declarara-la-calamidad-publica-ante-inundaciones-y-erosion-costera-rg10",
+  "fecha": "2026-12-28T16:25:09-05:00",
+  "palabras": "Nariño",
+  "lead": "Las afectaciones en el Pacífico nariñense dejan, de manera preliminar, 27 viviendas destruidas, cerca de 200 en riesgo y más de 1.000 personas afectadas por inundaciones. La UNGRD y la Gobernación de Nariño coordinarán acciones para evaluar los daños y definir medidas de atención.",
+  "seccion": "politica",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "Plantón en solidaridad con Cuba terminó con intervención del Esmad en el centro de Medellín",
+  "enlace": "https://caracol.com.co/2026/12/28/planton-en-solidaridad-con-cuba-termino-con-intervencion-del-esmad-en-el-centro-de-medellin/",
+  "fecha": "2026-12-28T16:27:32-05:00",
+  "palabras": "",
+  "lead": "Registros en redes sociales muestran el momento en que la fuerza pública actúa frente al recorrido de colectivos juveniles. La administración local aseguró que no hubo mayores alteraciones ni afectaciones.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "¿Cuántas horas extras se pueden trabajar en Colombia en 2027? Esto dice la norma laboral vigente hoy",
+  "enlace": "https://caracol.com.co/2026/12/28/cuantas-horas-extras-se-pueden-trabajar-en-colombia-en-2027-esto-dice-la-norma-laboral-vigente-hoy/",
+  "fecha": "2026-12-28T16:25:00-05:00",
+  "palabras": "",
+  "lead": "Los trabajadores colombianos tendrán que cumplir durante 2027 con los límites establecidos para el trabajo suplementario.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "Así es el nuevo Centro Cultural de Música Vallenata en Valledupar: rinde homenaje a grandes artistas",
+  "enlace": "https://caracol.com.co/2026/12/28/asi-es-el-nuevo-centro-cultural-de-musica-vallenata-en-valledupar-rinde-homenaje-a-grandes-artistas/",
+  "fecha": "2026-12-28T16:22:06-05:00",
+  "palabras": "",
+  "lead": "Valledupar, Cesar, abrió sus puertas el Centro Cultural y de Convenciones de la Música Vallenata, un espacio dedicado a preservar la historia de este folclor, rendir homenaje a sus grandes exponentes y acercar su legado a las nuevas generaciones.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "Santa Fe descartó a jugador de Selección Colombia, pero confirmó una incorporación desde Europa",
+  "enlace": "https://caracol.com.co/2026/12/28/santa-fe-descarto-a-jugador-de-seleccion-colombia-pero-confirmo-una-incorporacion-desde-europa/",
+  "fecha": "2026-12-28T16:09:55-05:00",
+  "palabras": "",
+  "lead": "Eduardo Méndez dio nuevos detalles del plantel pensando en las competencias en 2027.",
+  "seccion": "deportes",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "Santa Fe oficializa la continuidad de Franco Fagúndez: “No tenía dudas de que mi lugar era acá”",
+  "enlace": "https://caracol.com.co/2026/12/28/santa-fe-oficializa-la-continuidad-de-franco-fagundez-no-tenia-dudas-de-que-mi-lugar-era-aca/",
+  "fecha": "2026-12-28T16:05:48-05:00",
+  "palabras": "",
+  "lead": "El equipo bogotano adquirió la ficha del delantero uruguayo de cara a la Copa Libertadores 2027.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "La FM",
+  "titulo": "¿Cuáles son los congresistas que más se destacan en el ranking de inteligencia artificial 2026?",
+  "enlace": "https://www.lafm.com.co/politica/congresistas-ranking-de-inteligencia-artificial-2026-421522",
+  "fecha": "2026-12-28T16:24:00-05:00",
+  "palabras": "Política,Inteligencia artificial,Congreso de la República,Cámara de Representantes,Senado de la República,Pacto Histórico,Alianza Verde,Centro Democrático,Partido de la U,Inteligencia",
+  "lead": "Alejandro Toro, Mauricio Toro, Nadia Blel, Honorio Henríquez y Alfredo Deluque son los parlamentarios mejor posicionados de sus respectivas colectividades ...",
   "seccion": "politica",
   "nueva": true,
   "tambien": []
