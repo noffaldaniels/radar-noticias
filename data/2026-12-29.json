@@ -1877,7 +1877,7 @@
   "palabras": "Noticias de hoy",
   "lead": "La cifra pasó de 125 a 132 edificaciones, lo que significa que siete estructuras más fueron incluidas en el listado. El Consejo Distrital de Gestión del Riesgo aprobó estas intervenciones.",
   "seccion": "alto",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -1888,7 +1888,7 @@
   "palabras": "",
   "lead": "La extradición de alias Muñeca había sido suspendida durante el gobierno Petro, en el marco del proceso de Paz Total.",
   "seccion": "politica",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -1899,7 +1899,7 @@
   "palabras": "",
   "lead": "Más de 2.000 uniformados garantizarían la seguridad en 25 de 30 municipios en el departamento",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -1910,7 +1910,7 @@
   "palabras": "",
   "lead": "Durante la jornada, los asistentes podrán disfrutar de diferentes agrupaciones y artistas en un mismo escenario, con presentaciones programadas hasta la medianoche",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -1921,7 +1921,7 @@
   "palabras": "",
   "lead": "Los caleños se preparan para darle la bienvenida dal 2027 con tradiciones que han permanecido durante generaciones",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -1931,6 +1931,182 @@
   "fecha": "2026-12-29T13:12:00-05:00",
   "palabras": "Orden Público,ELN,Fuerzas Militares,Cuba,La Habana,Fidel Castro,Donald Trump,Abelardo de la Espriella",
   "lead": "Las autoridades investigan la participación de Cuba en el suministro de drones explosivos empleados por estas organizaciones criminales en Colombia.",
+  "seccion": "politica",
+  "nueva": false,
+  "tambien": []
+ },
+ {
+  "medio": "Blu Radio",
+  "titulo": "Ola criminal sacude al área metropolitana de Barranquilla: van 107 asesinatos en diciembre",
+  "enlace": "https://www.bluradio.com/regiones/caribe/ola-criminal-sacude-al-area-metropolitana-de-barranquilla-van-107-asesinatos-en-diciembre-rg10",
+  "fecha": "2026-12-29T13:18:33-05:00",
+  "palabras": "Homicidios, Atlántico, Barranquilla, Noticias de hoy",
+  "lead": "La cúpula de la Policía viajó a la ciudad para hacerle frente a esta racha de homicidios.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Blu Radio",
+  "titulo": "Asesinan a estudiante de medicina al poner resistencia a un asalto en Valledupar",
+  "enlace": "https://www.bluradio.com/regiones/caribe/asesinan-a-estudiante-de-medicina-al-poner-resistencia-a-un-asalto-en-valledupar-rg10",
+  "fecha": "2026-12-29T13:51:19-05:00",
+  "palabras": "",
+  "lead": "Autoridades capturaron al conductor de un taxi señalado de haber participado en el crimen.",
+  "seccion": "alto",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Blu Radio",
+  "titulo": "Polémica por cifras de homicidios en Cali entre Medicina Legal y la Alcaldía",
+  "enlace": "https://www.bluradio.com/regiones/pacifico/polemica-por-cifras-de-homicidios-en-cali-entre-medicina-legal-y-la-alcaldia-rg10",
+  "fecha": "2026-12-29T13:31:34-05:00",
+  "palabras": "",
+  "lead": "Según la entidad, se han reportado 1.305 homicidios; sin embargo, el Observatorio de Seguridad maneja una cifra diferente y asegura que van 1.084 casos en lo corrido del 2026.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Blu Radio",
+  "titulo": "\"El lugar de Cuba en la historia es el de la infamia\": Colombia en respaldo a Trump ante la ONU",
+  "enlace": "https://www.bluradio.com/nacion/el-lugar-de-cuba-en-la-historia-es-el-de-la-infamia-colombia-en-respaldo-a-trump-ante-la-onu-rg10",
+  "fecha": "2026-12-29T13:31:12-05:00",
+  "palabras": "Cuba, Estados Unidos",
+  "lead": "Ante el Consejo de Seguridad de las Naciones Unidas, la representación diplomática de Colombia afirmó que el país es víctima directa del régimen cubano tras décadas de apoyo a grupos guerrilleros, respaldando el accionar de Estados Unidos y justificando la ruptura previa de nexos diplomáticos con…",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Blu Radio",
+  "titulo": "Colombia buscará instalar plantas de \"emergencia\" para evitar un apagón por El Niño",
+  "enlace": "https://www.bluradio.com/economia/colombia-buscara-instalar-plantas-de-emergencia-para-evitar-un-apagon-por-el-nino-rg10",
+  "fecha": "2026-12-29T13:23:07-05:00",
+  "palabras": "",
+  "lead": "El pronóstico apunta a que Colombia va a tener que reforzar su generación eléctrica en medio de un fenómeno de El Niño \"fuerte\" que ha reducido las lluvias a niveles que no se veían desde 1982.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Blu Radio",
+  "titulo": "Cierre temporal del acceso sur de la estación Calle 72 de TransMilenio por obras del Metro de Bogotá",
+  "enlace": "https://www.bluradio.com/regiones/bogota/cierre-temporal-del-acceso-sur-de-la-estacion-calle-72-de-transmilenio-por-obras-del-metro-de-bogota-rg10",
+  "fecha": "2026-12-29T13:24:40-05:00",
+  "palabras": "",
+  "lead": "Los usuarios tendrán que ingresar y salir por el costado norte de la estación o utilizar la estación temporal Flores, los cierres se extenderán hasta el 22 de enero.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "Murió hijo de exalcalde de Morales tras desaparecer en aguas del sur de Bolívar",
+  "enlace": "https://caracol.com.co/2026/12/29/murio-hijo-de-exalcalde-de-morales-tras-desaparecer-en-aguas-del-sur-de-bolivar/",
+  "fecha": "2026-12-29T13:45:40-05:00",
+  "palabras": "",
+  "lead": "Neguib Eslait Pereira, de cinco años, fue encontrado sin vida luego de una búsqueda que movilizó a organismos de socorro, pescadores y habitantes de la región",
+  "seccion": "alto",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "Fenavi entrará a la Junta Directiva de ProColombia desde 2027",
+  "enlace": "https://caracol.com.co/2026/12/29/fenavi-entrara-a-la-junta-directiva-de-procolombia-desde-2027/",
+  "fecha": "2026-12-29T13:44:24-05:00",
+  "palabras": "",
+  "lead": "También anunciaron líneas de crédito para productores.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "Comunidad del litoral pacífico pide apoyo por afectaciones producto de la marea de Sizigia",
+  "enlace": "https://caracol.com.co/2026/12/29/comunidad-del-litoral-pacifico-pide-apoyo-por-afectaciones-producto-de-la-marea-de-sizigia/",
+  "fecha": "2026-12-29T13:41:39-05:00",
+  "palabras": "",
+  "lead": "Este fenómeno natural está produciendo incrementos en el nivel del mar que perjudican a quienes habitan la zona costera.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "“No existe un piso jurídico para que sigan insistiendo”: Ana María Aljure sobre litigio territorial",
+  "enlace": "https://caracol.com.co/2026/12/29/no-existe-un-piso-juridico-para-que-sigan-insistiendo-ana-maria-aljure-sobre-litigio-territorial/",
+  "fecha": "2026-12-29T13:37:42-05:00",
+  "palabras": "",
+  "lead": "La exdirectora del IGAC calificó de “actuación desesperada” los descuentos tributarios del municipio vecino y defendió la postura de Barranquilla en el litigio territorial.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "Congresista del Centro Democrático pidió presencia del Ejército en Cerros Orientales de Bogotá",
+  "enlace": "https://caracol.com.co/2026/12/29/congresista-del-centro-democratico-pidio-presencia-del-ejercito-en-cerros-orientales-de-bogota/",
+  "fecha": "2026-12-29T13:18:07-05:00",
+  "palabras": "",
+  "lead": "La solicitud busca que las Fuerzas Militares apoyen las labores de vigilancia durante enero de 2027, ante las condiciones de sequía y las denuncias de posibles quemas provocadas.",
+  "seccion": "politica",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "“Ya cumplimos los requisitos sanitarios”: Colombia busca exportar pollo y huevo a Estados Unidos",
+  "enlace": "https://caracol.com.co/2026/12/29/ya-cumplimos-los-requisitos-sanitarios-colombia-busca-exportar-pollo-y-huevo-a-estados-unidos/",
+  "fecha": "2026-12-29T13:24:06-05:00",
+  "palabras": "",
+  "lead": "El ministro de Agricultura también anunció que el país espera llegar a Venezuela en 2027.",
+  "seccion": "politica",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "Arroceros y Gobierno se reunieron para mejorar la producción: ¿qué se acordó y qué hace falta?",
+  "enlace": "https://caracol.com.co/2026/12/29/arroceros-y-gobierno-se-reunieron-para-mejorar-la-produccion-que-se-acordo-y-que-hace-falta/",
+  "fecha": "2026-12-29T08:23:00-05:00",
+  "palabras": "",
+  "lead": "Rafael Hernández, presidente de Fedearroz y Martín Vargas, líder gremial de los arroceros en Huila y Tolima, conversaron con 6AM W sobre el futuro del sector en el país.",
+  "seccion": "politica",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "Congresistas exigen a la DIAN cuentas por crédito de USD 250 millones del BID tras fallas digitales",
+  "enlace": "https://caracol.com.co/2026/12/29/congresistas-exigen-a-la-dian-cuentas-por-credito-de-usd-250-millones-del-bid-tras-fallas-digitales/",
+  "fecha": "2026-12-29T13:21:21-05:00",
+  "palabras": "",
+  "lead": "El pliego solicita el detalle de todos los contratos financiados con el préstamo, costos de licenciamiento y mantenimiento de los sistemas vigentes, pagos por intereses y comisiones, actas de auditoría y supervisión del BID.",
+  "seccion": "politica",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "La FM",
+  "titulo": "Fiscalía investiga atentado contra el periodista José Antonio Hurtado en Arauca",
+  "enlace": "https://www.lafm.com.co/orden-publico/fiscalia-investiga-atentado-contra-el-periodista-jose-antonio-hurtado-en-arauca-421605",
+  "fecha": "2026-12-29T13:36:00-05:00",
+  "palabras": "Orden Público,atentado,Periodista,Periodismo,Defensoría del Pueblo,Unidad Nacional de Protección,Grupos Armados Organizados,conflicto armado,Homicidios",
+  "lead": "El comunicador se encuentra en grave estado de salud. César Augusto Gómez, integrante de su esquema de protección murio a raíz del atentado.",
+  "seccion": "alto",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "La FM",
+  "titulo": "Contratistas por prestación de servicios tendrán nuevas reglas para pagar salud y pensión",
+  "enlace": "https://www.lafm.com.co/economia/contratistas-pago-pila-salud-pension-reforma-tributaria-abelardo-de-la-espriella-421600",
+  "fecha": "2026-12-29T12:43:00-05:00",
+  "palabras": "Economía,Contratistas,Reforma tributaria,prestación de servicios,Liquidación,Abelardo de la Espriella,Pensión,Salud,Empresas",
+  "lead": "La regla también cubrirá los contratos vigentes y no convertirá la prestación de servicios en una relación laboral.",
   "seccion": "politica",
   "nueva": true,
   "tambien": []
