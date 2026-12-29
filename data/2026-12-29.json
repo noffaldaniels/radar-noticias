@@ -1943,7 +1943,7 @@
   "palabras": "Homicidios, Atlántico, Barranquilla, Noticias de hoy",
   "lead": "La cúpula de la Policía viajó a la ciudad para hacerle frente a esta racha de homicidios.",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -1954,7 +1954,7 @@
   "palabras": "",
   "lead": "Autoridades capturaron al conductor de un taxi señalado de haber participado en el crimen.",
   "seccion": "alto",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -1965,7 +1965,7 @@
   "palabras": "",
   "lead": "Según la entidad, se han reportado 1.305 homicidios; sin embargo, el Observatorio de Seguridad maneja una cifra diferente y asegura que van 1.084 casos en lo corrido del 2026.",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -1976,7 +1976,7 @@
   "palabras": "Cuba, Estados Unidos",
   "lead": "Ante el Consejo de Seguridad de las Naciones Unidas, la representación diplomática de Colombia afirmó que el país es víctima directa del régimen cubano tras décadas de apoyo a grupos guerrilleros, respaldando el accionar de Estados Unidos y justificando la ruptura previa de nexos diplomáticos con…",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -1987,7 +1987,7 @@
   "palabras": "",
   "lead": "El pronóstico apunta a que Colombia va a tener que reforzar su generación eléctrica en medio de un fenómeno de El Niño \"fuerte\" que ha reducido las lluvias a niveles que no se veían desde 1982.",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -1998,7 +1998,7 @@
   "palabras": "",
   "lead": "Los usuarios tendrán que ingresar y salir por el costado norte de la estación o utilizar la estación temporal Flores, los cierres se extenderán hasta el 22 de enero.",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -2009,7 +2009,7 @@
   "palabras": "",
   "lead": "Neguib Eslait Pereira, de cinco años, fue encontrado sin vida luego de una búsqueda que movilizó a organismos de socorro, pescadores y habitantes de la región",
   "seccion": "alto",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -2020,7 +2020,7 @@
   "palabras": "",
   "lead": "También anunciaron líneas de crédito para productores.",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -2031,7 +2031,7 @@
   "palabras": "",
   "lead": "Este fenómeno natural está produciendo incrementos en el nivel del mar que perjudican a quienes habitan la zona costera.",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -2042,7 +2042,7 @@
   "palabras": "",
   "lead": "La exdirectora del IGAC calificó de “actuación desesperada” los descuentos tributarios del municipio vecino y defendió la postura de Barranquilla en el litigio territorial.",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -2053,7 +2053,7 @@
   "palabras": "",
   "lead": "La solicitud busca que las Fuerzas Militares apoyen las labores de vigilancia durante enero de 2027, ante las condiciones de sequía y las denuncias de posibles quemas provocadas.",
   "seccion": "politica",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -2064,7 +2064,7 @@
   "palabras": "",
   "lead": "El ministro de Agricultura también anunció que el país espera llegar a Venezuela en 2027.",
   "seccion": "politica",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -2075,7 +2075,7 @@
   "palabras": "",
   "lead": "Rafael Hernández, presidente de Fedearroz y Martín Vargas, líder gremial de los arroceros en Huila y Tolima, conversaron con 6AM W sobre el futuro del sector en el país.",
   "seccion": "politica",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -2086,7 +2086,7 @@
   "palabras": "",
   "lead": "El pliego solicita el detalle de todos los contratos financiados con el préstamo, costos de licenciamiento y mantenimiento de los sistemas vigentes, pagos por intereses y comisiones, actas de auditoría y supervisión del BID.",
   "seccion": "politica",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -2097,7 +2097,7 @@
   "palabras": "Orden Público,atentado,Periodista,Periodismo,Defensoría del Pueblo,Unidad Nacional de Protección,Grupos Armados Organizados,conflicto armado,Homicidios",
   "lead": "El comunicador se encuentra en grave estado de salud. César Augusto Gómez, integrante de su esquema de protección murio a raíz del atentado.",
   "seccion": "alto",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -2107,6 +2107,732 @@
   "fecha": "2026-12-29T12:43:00-05:00",
   "palabras": "Economía,Contratistas,Reforma tributaria,prestación de servicios,Liquidación,Abelardo de la Espriella,Pensión,Salud,Empresas",
   "lead": "La regla también cubrirá los contratos vigentes y no convertirá la prestación de servicios en una relación laboral.",
+  "seccion": "politica",
+  "nueva": false,
+  "tambien": []
+ },
+ {
+  "medio": "Blu Radio",
+  "titulo": "Ahora los carros tendrán cinturones de seguridad con calefacción: ¿para qué servirán?",
+  "enlace": "https://www.bluradio.com/motor/ahora-los-carros-tendran-cinturones-de-seguridad-con-calefaccion-para-que-serviran-so35",
+  "fecha": "2026-12-29T15:45:13-05:00",
+  "palabras": "Seguridad vial, Carros eléctricos, Carros, Tecnología",
+  "lead": "Esta nueva tecnología quiere aprovechar uno de los elementos de seguridad más importantes para brindar mayor comodidad a los pasajeros y reducir el consumo de energía del carro.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Blu Radio",
+  "titulo": "¿Es posible una transición democrática en Cuba?: Mañanas Blu, 29 de diciembre de 2026",
+  "enlace": "https://www.bluradio.com/mananas-blu/es-posible-una-transicion-democratica-en-cuba-mananas-blu-29-de-diciembre-de-2026-pr30",
+  "fecha": "2026-12-29T15:30:02-05:00",
+  "palabras": "Podcast, Programas completos",
+  "lead": "¡Ahora la radio no solo se escucha, también se ve! Reviva el programa completo del 29 de diciembre de 2026 en Mañanas Blu.",
+  "seccion": "mesas",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Blu Radio",
+  "titulo": "Vandalizaron los alumbrados navideños en Guarne, Antioquia: piden denunciar",
+  "enlace": "https://www.bluradio.com/regiones/antioquia/vandalizaron-los-alumbrados-navidenos-en-guarne-antioquia-piden-denunciar-rg10",
+  "fecha": "2026-12-29T14:05:03-05:00",
+  "palabras": "Antioquia, Navidad, Vandalismo",
+  "lead": "La Alcaldía de Guarne pidió a los habitantes fortalecer el sentido de pertenencia y denunciar oportunamente cualquier comportamiento que pueda poner en riesgo las estructuras.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Blu Radio",
+  "titulo": "EPM alerta por un panorama energético complejo mientras Hidroituango opera a plena capacidad",
+  "enlace": "https://www.bluradio.com/regiones/antioquia/epm-alerta-por-un-panorama-energetico-complejo-mientras-hidroituango-opera-a-plena-capacidad-rg10",
+  "fecha": "2026-12-29T13:55:30-05:00",
+  "palabras": "Noticias de hoy, Hidroituango, EPM",
+  "lead": "En cuanto al nivel de los embalses, de acuerdo con EPM, El Peñol se encuentra en el 77 %, mientras que el agregado de los embalses de la compañía alcanza el 72 %.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Blu Radio",
+  "titulo": "Capturaron en Medellín a alias ‘Paturro’, reconocido cabecilla de La Terraza",
+  "enlace": "https://www.bluradio.com/regiones/antioquia/capturaron-en-medellin-a-alias-paturro-reconocido-cabecilla-de-la-terraza-rg10",
+  "fecha": "2026-12-29T14:15:41-05:00",
+  "palabras": "Antioquia, Valle de Aburrá, Medellín, Policía Nacional",
+  "lead": "El hombre está involucrado en el asesinato de alias 'Pichi Gordo', uno de los principales líderes de La Oficina.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Blu Radio",
+  "titulo": "\"Las amenazas las ha tenido siempre\": hermano de periodista que sufrió atentado en Arauca",
+  "enlace": "https://www.bluradio.com/nacion/las-amenazas-las-ha-tenido-siempre-hermano-de-periodista-que-sufrio-atentado-en-arauca-pr30",
+  "fecha": "2026-12-29T14:15:33-05:00",
+  "palabras": "Noticias de hoy, Entrevista, Arauca",
+  "lead": "En Meridiano Blu, el padre Carlos Socadagüí informó que el periodista permanecía consciente y estable, aunque presentaba una herida de bala debajo de la clavícula.",
+  "seccion": "alto",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Blu Radio",
+  "titulo": "Super Astro Sol, resultado del último sorteo de este martes 29 de diciembre de 2026: número ganador",
+  "enlace": "https://www.bluradio.com/economia/juegos-de-azar/super-astro-sol-resultado-del-ultimo-sorteo-de-este-martes-29-de-diciembre-de-2026-numero-ganador-so35",
+  "fecha": "2026-12-29T14:49:49-05:00",
+  "palabras": "Resultados del chance, Chances y Loterías, Super Astro Sol",
+  "lead": "Super Astro Sol juega de lunes a sábado a las 4:00 p. m. Consulte el resultado de este martes 29 de diciembre de 2026, las últimas cifras y el signo zodiacal ganador.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Blu Radio",
+  "titulo": "Récord: empresas colombianas aceleran su llegada a EE. UU. con foco digital e IA al cierre de 2026",
+  "enlace": "https://www.bluradio.com/blu-4-0/record-empresas-colombianas-aceleran-su-llegada-a-ee-uu-con-foco-digital-e-ia-al-cierre-de-2026-pr30",
+  "fecha": "2026-12-29T14:22:52-05:00",
+  "palabras": "IA, Inteligencia Artificial",
+  "lead": "Aunque Florida se mantiene como el destino preferido, estados como Texas, Delaware y Wyoming ganan terreno debido a sus ventajas fiscales y facilidad para recibir inversión.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Blu Radio",
+  "titulo": "Por afectaciones del terremoto, Registraduría reubicará 164 puestos de votación",
+  "enlace": "https://www.bluradio.com/nacion/por-afectaciones-del-terremoto-registraduria-reubicara-164-puestos-de-votacion-rg10",
+  "fecha": "2026-12-29T14:31:02-05:00",
+  "palabras": "Registraduría Nacional del Estado Civil, Puesto de votación",
+  "lead": "Para las elecciones regionales del 31 de octubre de 2027, ,ás de 500.000 ciudadanos de seis departamentos deberán votar en lugares distintos a los habituales. Otros 585 puestos presentan afectaciones parciales.",
+  "seccion": "alto",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Blu Radio",
+  "titulo": "Dorado Tarde, resultado del último sorteo de este martes 29 de diciembre de 2026: número ganador",
+  "enlace": "https://www.bluradio.com/economia/juegos-de-azar/dorado-tarde-resultado-del-ultimo-sorteo-de-este-martes-29-de-diciembre-de-2026-numero-ganador-so35",
+  "fecha": "2026-12-29T14:47:57-05:00",
+  "palabras": "Resultados del chance, Chances y Loterías, Dorado Tarde",
+  "lead": "Dorado Tarde juega de lunes a sábado a las 3:30 p. m. Consulte el resultado de este martes 29 de diciembre de 2026, el número ganador, las últimas cifras y la quinta balota.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Blu Radio",
+  "titulo": "¿Va a sacar o reclamar el pasaporte en Antioquia? Trasladaron la sede al sótano de la Gobernación",
+  "enlace": "https://www.bluradio.com/regiones/antioquia/va-a-sacar-o-reclamar-el-pasaporte-en-antioquia-trasladaron-la-sede-al-sotano-de-la-gobernacion-rg10",
+  "fecha": "2026-12-29T14:59:33-05:00",
+  "palabras": "Noticias de hoy, Gobernación de Antioquia, Pasaporte",
+  "lead": "Cerrando el año con más de 200 mil documentos expedidos en el departamento, las autoridades reubicaron el punto de atención y entrega en Medellín en plena temporada de viajes de diciembre.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Blu Radio",
+  "titulo": "El jugador Julián Quiñones cerró su cuenta de Instagram tras muerte de su esposa",
+  "enlace": "https://www.bluradio.com/sociedad/el-jugador-julian-quinones-tomo-dificil-decision-luego-de-la-muerte-de-su-esposa-rs15",
+  "fecha": "2026-12-29T14:47:17-05:00",
+  "palabras": "Viral, Futbolistas colombianos, Ana Gabriela Esparza, Julián Quiñones, Julián Quiñones esposa, esposa de Julián Quiñones, redes de esposa de Julián Quiñones",
+  "lead": "La creadora de contenido digital murió el lunes 28 de diciembre en Monterrey, México.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Blu Radio",
+  "titulo": "Un golpe le costó la vida: fatal riña afuera de un hotel en el centro de Medellín dejó un fallecido",
+  "enlace": "https://www.bluradio.com/regiones/antioquia/un-golpe-le-costo-la-vida-fatal-rina-afuera-de-un-hotel-en-el-centro-de-medellin-dejo-un-fallecido-rg10",
+  "fecha": "2026-12-29T15:35:13-05:00",
+  "palabras": "Noticias de hoy, Homicidios, Medellín",
+  "lead": "La tragedia se desató en el sector de La Veracruz, donde una prolongada discusión escaló hasta terminar en un homicidio.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Blu Radio",
+  "titulo": "Hija de Fidel Castro defiende la presión de EEUU sobre Cuba y pide sentarse a negociar",
+  "enlace": "https://www.bluradio.com/mundo/hija-de-fidel-castro-defiende-la-presion-de-eeuu-sobre-cuba-y-pide-sentarse-a-negociar-cb20",
+  "fecha": "2026-12-29T15:06:45-05:00",
+  "palabras": "Cuba, Fidel Castro, Estados Unidos",
+  "lead": "Alina Fernández Revuelta, la única hija reconocida de Fidel Castro y fruto de una relación extramatrimonial que este mantuvo con Natalia Revuelta, nació en La Habana en 1956 y abandonó Cuba de forma clandestina en diciembre de 1993 con un pasaporte español falso.",
+  "seccion": "internacional",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Blu Radio",
+  "titulo": "Santander cierra 2026 con 10.603 casos de dengue y tres muertos: dos víctimas eran niños",
+  "enlace": "https://www.bluradio.com/regiones/santanderes/santander-cierra-2026-con-10-603-casos-de-dengue-y-tres-muertos-dos-victimas-eran-ninos-rg10",
+  "fecha": "2026-12-29T15:45:24-05:00",
+  "palabras": "Santander, Dengue, Instituto Nacional de Salud, Noticias de hoy",
+  "lead": "El departamento ocupa el tercer lugar nacional en contagios. Bucaramanga, Floridablanca, Girón y Piedecuesta concentran casi el 70 % de los casos reportados y la cifra continúa en aumento por casos de dengue.",
+  "seccion": "alto",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Blu Radio",
+  "titulo": "Neymar estuvo en una clínica para cerrar el 2026: su quinta hija",
+  "enlace": "https://www.bluradio.com/deportes/neymar-estuvo-en-una-clinica-para-cerrar-el-2026-con-grata-noticia-cb20",
+  "fecha": "2026-12-29T15:22:22-05:00",
+  "palabras": "Neymar, Brasil, Neymar, cuántos hijos tiene Neymar, hijos de Neymar",
+  "lead": "El brasileño compartió en sus redes sociales un emotivo video en el que se le ve con un uniforme quirúrgico.",
+  "seccion": "deportes",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Blu Radio",
+  "titulo": "Gobierno acordó aumentar exportaciones de huevos y pollos; Fenavi hará parte de Procolombia",
+  "enlace": "https://www.bluradio.com/nacion/gobierno-acordo-aumentar-exportaciones-de-huevos-y-pollos-fenavi-hara-parte-de-procolombia-rg10",
+  "fecha": "2026-12-29T15:18:57-05:00",
+  "palabras": "Fenavi, ProColombia",
+  "lead": "El objetivo del Gobierno será que el sector avícola se expanda hacia nuevos mercados internacionales.",
+  "seccion": "politica",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Blu Radio",
+  "titulo": "Cuba manda al Gobierno colombiano \"al basurero de la historia\" tras justificar ataque EEUU",
+  "enlace": "https://www.bluradio.com/mundo/cuba-manda-al-gobierno-colombiano-al-basurero-de-la-historia-tras-justificar-ataque-eeuu-cb20",
+  "fecha": "2026-12-29T15:20:41-05:00",
+  "palabras": "Cuba, Estados Unidos, ONU, Colombia",
+  "lead": "El embajador cubano recordó que Cuba fue en 2016 la sede de la firma del acuerdo final para la terminación del conflicto y la construcción de una paz estable y duradera en Colombia.",
+  "seccion": "politica",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Blu Radio",
+  "titulo": "Así informaron en México la muerte de la esposa del colombiano Julián Quiñones",
+  "enlace": "https://www.bluradio.com/sociedad/asi-informaron-en-mexico-la-muerte-de-la-esposa-del-colombiano-julian-quinones-rs15",
+  "fecha": "2026-12-29T15:52:34-05:00",
+  "palabras": "México, Futbolistas colombianos, Julián Quiñones, Julián Quiñones en México, Julián Quiñones esposa, esposa de Julián Quiñones, noticia esposa Julián Quiñones en México",
+  "lead": "La noticia impactó a los mexicanos, quienes han celebrado varios de sus goles con la selección centroamericana.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Blu Radio",
+  "titulo": "Estados Unidos defiende ataque a Cuba ante la ONU; Rusia, China y México piden levantar embargo",
+  "enlace": "https://www.bluradio.com/mundo/estados-unidos-defiende-ataque-a-cuba-ante-la-onu-rusia-china-y-mexico-piden-levantar-embargo-rg10",
+  "fecha": "2026-12-29T15:50:54-05:00",
+  "palabras": "Cuba, Estados Unidos, China, Rusia, México, ONU",
+  "lead": "Washington justificó la ofensiva militar por razones de seguridad nacional, mientras que México ofreció facilitar el diálogo entre ambos países y propuso un acuerdo internacional para garantizar el suministro de combustible a la isla.",
+  "seccion": "internacional",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "Presidente De La Espriella tendrá sistema antidrones para su protección: costará $33.471 millones",
+  "enlace": "https://caracol.com.co/2026/12/29/de-la-espriella-tendra-sistema-de-proteccion-antidrones-para-su-proteccion-costara-33471-millones/",
+  "fecha": "2026-12-29T15:00:55-05:00",
+  "palabras": "",
+  "lead": "INDUMIL tendrá siete meses para dejar en pleno funcionamiento el sistema.",
+  "seccion": "politica",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "Asesinan a dos hermanos en el sur de Córdoba: fueron atacados con arma cortopunzante",
+  "enlace": "https://caracol.com.co/2026/12/29/asesinan-a-dos-hermanos-en-el-sur-de-cordoba-fueron-atacados-con-arma-cortopunzante/",
+  "fecha": "2026-12-29T15:49:32-05:00",
+  "palabras": "",
+  "lead": "Las autoridades adelantan las investigaciones para esclarecer el lamentable suceso registrado el 28 de diciembre de 2026",
+  "seccion": "alto",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "¿Qué se sabía de los contactos entre el régimen cubano y el Gobierno Trump tras el ataque de EE.UU?",
+  "enlace": "https://caracol.com.co/2026/12/29/que-se-sabe-de-los-contactos-entre-el-regimen-cubano-y-el-gobierno-trump-tras-el-ataque-de-eeuu/",
+  "fecha": "2026-12-29T07:41:16-05:00",
+  "palabras": "",
+  "lead": "El periodista cubano Gilo Fezzo conversó con 6AM W acerca de lo que viene para Cuba tras el ataque de precisión dirigido por Estados Unidos el pasado 28 de diciembre.",
+  "seccion": "internacional",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "Más de 100 trabajadores de Comfamiliar Atlántico pasan a contrato a término indefinido",
+  "enlace": "https://caracol.com.co/2026/12/29/mas-de-100-trabajadores-de-comfamiliar-atlantico-pasan-a-contrato-a-termino-indefinido/",
+  "fecha": "2026-12-29T15:48:33-05:00",
+  "palabras": "",
+  "lead": "La caja de compensación anunció que la medida, tomada en 2026, busca dar mayor estabilidad laboral antes de cumplir 70 años.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "Registraduría trasladará puestos de votación en departamentos afectados por el terremoto",
+  "enlace": "https://caracol.com.co/2026/12/29/registraduria-trasladara-puestos-de-votacion-en-departamentos-afectados-por-el-terremoto/",
+  "fecha": "2026-12-29T15:19:26-05:00",
+  "palabras": "",
+  "lead": "La entidad estima que cerca de 500.000 personas no podrán votar en los lugares donde lo habían hecho la última vez. La medida impactará en las elecciones territoriales.",
+  "seccion": "alto",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "Paipa reporta alta llegada de turistas y se prepara para recibir más visitantes en enero",
+  "enlace": "https://caracol.com.co/2026/12/29/paipa-reporta-alta-llegada-de-turistas-y-se-prepara-para-recibir-mas-visitantes-en-enero/",
+  "fecha": "2026-12-29T15:47:14-05:00",
+  "palabras": "",
+  "lead": "El alcalde Germán Ricardo Camacho destacó la acogida del alumbrado navideño, el Aguinaldo Paipano y el Tren de Navidad.",
+  "seccion": "politica",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "Capturan en el Centro Histórico de Santa Marta a hombre señalado de tentativa de feminicidio",
+  "enlace": "https://caracol.com.co/2026/12/29/capturan-en-el-centro-historico-de-santa-marta-a-hombre-senalado-de-tentativa-de-feminicidio/",
+  "fecha": "2026-12-29T15:44:24-05:00",
+  "palabras": "",
+  "lead": "El procedimiento se realizó durante labores de verificación de antecedentes adelantadas por uniformados de vigilancia.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "CRC advierte fallas en protección de menores frente a contenidos de YouTube, TikTok y Netflix",
+  "enlace": "https://caracol.com.co/2026/12/29/crc-advierte-fallas-en-proteccion-de-menores-frente-a-contenidos-de-youtube-tiktok-y-netflix/",
+  "fecha": "2026-12-29T15:36:35-05:00",
+  "palabras": "",
+  "lead": "Incluso YouTube Kids presentó riesgos críticos en sus recomendaciones de contenidos a los menores.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "3 pueblos cerca de Medellín para ir el 1 de enero 2027: Tienen ríos cristalinos y buen clima",
+  "enlace": "https://caracol.com.co/2026/12/29/3-pueblos-cerca-de-medellin-para-ir-el-1-de-enero-2027-tienen-rios-cristalinos-y-buen-clima/",
+  "fecha": "2026-12-29T15:35:14-05:00",
+  "palabras": "",
+  "lead": "¿Busca planes para el 1 de enero de 2027 cerca de Medellín? Conozca tres pueblos que puede visitar durante el festivo de Año Nuevo.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "Policía rescató a un niño de cinco años que se encontraba solo y descalzo en una calle de Kennedy",
+  "enlace": "https://caracol.com.co/2026/12/29/policia-rescato-a-un-nino-de-cinco-anos-que-se-encontraba-solo-y-descalzo-en-una-calle-de-kennedy/",
+  "fecha": "2026-12-29T15:31:28-05:00",
+  "palabras": "",
+  "lead": "Tras conocer la situación, los uniformados activaron la ruta de protección y restablecimiento de derechos del menor.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "Capturan a dos hombres por presuntos homicidios con arma blanca en el Centro de Medellín",
+  "enlace": "https://caracol.com.co/2026/12/29/capturan-a-dos-hombres-por-presuntos-homicidios-con-arma-blanca-en-el-centro-de-medellin/",
+  "fecha": "2026-12-29T15:10:05-05:00",
+  "palabras": "",
+  "lead": "Dos hombres de 43 y 41 años quedaron a disposición de la Fiscalía tras dos hechos de intolerancia registrados en la madrugada.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "Jorman Campuzano: “El entrenador con el que me iba a dar puños de verdad fue Efraín Juárez”",
+  "enlace": "https://caracol.com.co/2026/12/29/jorman-campuzano-el-entrenador-con-el-que-me-iba-a-dar-punos-de-verdad-fue-efrain-juarez/",
+  "fecha": "2026-12-29T15:09:47-05:00",
+  "palabras": "",
+  "lead": "El volante cesarense confirmó que tiene contrato vigente con Atlético Nacional y se presentará a pretemporada, a pesar de los rumores que lo vinculan con otros equipos.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "Cursos gratis del SENA 2027 conozca las fechas de inscripción",
+  "enlace": "https://caracol.com.co/2026/12/29/cursos-gratis-del-sena-2027-conozca-las-fechas-de-inscripcion/",
+  "fecha": "2026-12-29T08:20:00-05:00",
+  "palabras": "",
+  "lead": "Estos son los cursos a los que pueden inscribirse de manera virtual para el próximo año",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "La actual Administración de Bello abrió los  resultados de cupos escolares y traslados para el 2027",
+  "enlace": "https://caracol.com.co/2026/12/29/la-actual-administracion-de-bello-abrio-los-resultados-de-cupos-escolares-y-traslados-para-el-2027/",
+  "fecha": "2026-12-29T15:04:26-05:00",
+  "palabras": "",
+  "lead": "La Alcaldía de Bello habilitó la consulta de resultados de asignación de cupos escolares y traslados para el año lectivo 2027, a través de la plataforma oficial Bello Educa, donde las familias podrán verificar si sus solicitudes fueron aprobadas.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "Más de 35 comparendos y 10.800 elementos de pólvora decomisados en diciembre en Barranquilla",
+  "enlace": "https://caracol.com.co/2026/12/29/mas-de-35-comparendos-y-10800-elementos-de-polvora-decomisados-en-diciembre-en-barranquilla/",
+  "fecha": "2026-12-29T14:42:24-05:00",
+  "palabras": "",
+  "lead": "Las intervenciones conjuntas entre Distrito y Policía también han permitido incautar 2.954 ‘traki traki’.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "Consejo de Seguridad de la ONU se divide ante ataque de EE.UU. a Cuba",
+  "enlace": "https://caracol.com.co/2026/12/29/consejo-de-seguridad-de-la-onu-se-divide-ante-ataque-de-eeuu-a-cuba/",
+  "fecha": "2026-12-29T14:39:04-05:00",
+  "palabras": "",
+  "lead": "Durante la sesión que se extendió por poco más de tres horas, los representantes diplomáticos no lograron un consenso sobre si el ataque fue legal o no.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "MERS en China: ¿Qué síntomas produce y cómo se transmite? Lo último que se sabe",
+  "enlace": "https://caracol.com.co/2026/12/29/mers-en-china-que-sintomas-produce-y-como-se-transmite-lo-ultimo-que-se-sabe/",
+  "fecha": "2026-12-29T14:39:42-05:00",
+  "palabras": "",
+  "lead": "China confirmó a la OMS tres casos del coronavirus MERS en Urumqi. Pese al hallazgo, el organismo mantiene el riesgo en nivel moderado y descarta transmisión sostenida entre personas.",
+  "seccion": "internacional",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "Casos de abuso sexual digital a menores en Medellín aumentan; Personería pide reforzar la atención",
+  "enlace": "https://caracol.com.co/2026/12/29/casos-de-abuso-sexual-digital-a-menores-en-medellin-aumentan-personeria-pide-reforzar-la-atencion/",
+  "fecha": "2026-12-29T14:38:48-05:00",
+  "palabras": "",
+  "lead": "El organismo advierte un posible alto subregistro y señala que, en niños de 6 a 11 años, las denuncias por delitos sexuales digitales casi se duplicaron.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "Alerta sanitaria en Colombia por falsificación de Norditropin Nordiflex",
+  "enlace": "https://caracol.com.co/2026/12/29/alerta-sanitaria-en-colombia-por-falsificacion-de-norditropin-nordiflex/",
+  "fecha": "2026-12-29T14:24:22-05:00",
+  "palabras": "",
+  "lead": "El Invima advirtió a la ciudadanía sobre la circulación fraudulenta de esta hormona de crecimiento inyectable que hoy no cuenta con permiso de venta en el país.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "Tuta tendría agua para solo 20 días, alcalde alerta por sequía y falta de pastos para el ganado",
+  "enlace": "https://caracol.com.co/2026/12/29/tuta-tendria-agua-para-solo-20-dias-alcalde-alerta-por-sequia-y-falta-de-pastos-para-el-ganado/",
+  "fecha": "2026-12-29T14:30:40-05:00",
+  "palabras": "",
+  "lead": "Wilber Jaime Salamanca Pineda advirtió que la disminución de los caudales del río de Piedras y los bajos niveles del embalse La Copa ponen en riesgo el abastecimiento de agua para las comunidades.",
+  "seccion": "politica",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "Firman 23 órdenes de extradición, entre esas la de alias ‘Muñeca’, suspendida en gobierno Petro",
+  "enlace": "https://caracol.com.co/2026/12/29/firman-23-ordenes-de-extradicion-entre-esas-la-de-alias-muneca-suspendida-en-gobierno-petro/",
+  "fecha": "2026-12-29T14:26:18-05:00",
+  "palabras": "",
+  "lead": "Durante el Gobierno de Abelardo De La Espriella se han firmado 233 extradiciones.",
+  "seccion": "politica",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "¿Cuándo cae Semana Santa en 2027? Esta es la fecha y lo que se conmemora en sus ocho días",
+  "enlace": "https://caracol.com.co/2026/12/29/cuando-cae-semana-santa-en-2027-esta-es-la-fecha-y-lo-que-se-conmemora-en-sus-ocho-dias/",
+  "fecha": "2026-12-29T14:05:54-05:00",
+  "palabras": "",
+  "lead": "Le contamos, al detalle, qué se conmemora en cada uno de los ocho días de la Semana Santa.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "Pacaribe intervino cerca de 20 parques de Cartagena durante diciembre",
+  "enlace": "https://caracol.com.co/2026/12/29/pacaribe-intervino-cerca-de-20-parques-de-cartagena-durante-diciembre/",
+  "fecha": "2026-12-29T13:58:31-05:00",
+  "palabras": "",
+  "lead": "Las jornadas incluyeron lavado, corte de césped, limpieza y embellecimiento en sectores como La Princesa, Providencia, Villa Rosita y Olaya Herrera",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "Alcaldía cerró el año con 15,4 kilómetros de calles nuevas en 43 tramos viales",
+  "enlace": "https://caracol.com.co/2026/12/29/alcaldia-cerro-el-ano-con-154-kilometros-de-calles-nuevas-en-43-tramos-viales/",
+  "fecha": "2026-12-29T13:56:56-05:00",
+  "palabras": "",
+  "lead": "Las obras se ejecutaron en las tres localidades de la ciudad e incluyeron intervenciones en barrios como El Pozón, Olaya Herrera, Manga, Pasacaballos y San Fernando",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "De La Espriella ordena simplificar normas para adquirir energía solar  en Colombia",
+  "enlace": "https://caracol.com.co/2026/12/29/de-la-espriella-ordena-simplificar-normas-para-adquirir-energia-solar-en-colombia/",
+  "fecha": "2026-12-29T13:47:06-05:00",
+  "palabras": "",
+  "lead": "El Ministerio de Minas y Energía tiene quince días para presentar la hoja de ruta que facilite la adquisición de paneles solares en el país.",
+  "seccion": "politica",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "La FM",
+  "titulo": "Fuerza Aérea trasladó a mujer embarazada hacia Medellín",
+  "enlace": "https://www.lafm.com.co/actualidad/traslado-humanitario-medellin-fuerza-aerea-choco-antioquia-mujer-embarazo-421628",
+  "fecha": "2026-12-29T15:34:00-05:00",
+  "palabras": "Actualidad,FAC,Antioquia,Medellín, Colombia,Chocó,Embarazo",
+  "lead": "Fuerza Aérea Colombiana trasladó de urgencia a una mujer embarazada desde Chocó hasta la capital antioqueña",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "La FM",
+  "titulo": "UNP deberá explicar cambio a protección a periodista atacado",
+  "enlace": "https://www.lafm.com.co/orden-publico/defensoria-pide-explicaciones-unp-reduccion-proteccion-periodista-arauca-421626",
+  "fecha": "2026-12-29T15:17:00-05:00",
+  "palabras": "Orden Público,Defensoría del Pueblo,ELN,Fiscalía General de la Nación",
+  "lead": "Defensoría advierte a la UNP: redujo seguridad a un periodista con riesgo extraordinario en Arauca. Pide revisar otros casos e investigar.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "La FM",
+  "titulo": "Así será el escudo antidrones que protegerá al presidente",
+  "enlace": "https://www.lafm.com.co/politica/presidente-de-la-espriella-escudo-antidrones-seguridad-421625",
+  "fecha": "2026-12-29T15:15:00-05:00",
+  "palabras": "Política,Protección,Drones,Indumil,Polémicos contratos,contratos,Vigilancia,Fuerzas Armadas,Exportaciones",
+  "lead": "El Dapre contrató equipos para dos sitios fijos y para las avanzadas presidenciales.",
+  "seccion": "politica",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "La FM",
+  "titulo": "Yerry Mina saldrá de Cagliari: este sería su destino en 2027",
+  "enlace": "https://www.lafm.com.co/deportes/yerry-mina-problemas-cagliari-tendra-nuevo-equipo-temporada-2027-421621",
+  "fecha": "2026-12-29T15:05:00-05:00",
+  "palabras": "Deportes,Yerry Mina,Fichajes,Selección Colombia,Negociación,Mercados internacionales,deportistas colombianos",
+  "lead": "El equipo italiano anunció de manera sorpresiva que es un jugador transferible en el actual mercado invernal, en medio de una temporada marcada por las les...",
+  "seccion": "deportes",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "La FM",
+  "titulo": "Oficial: esto pagarán los independientes por salud y pensión desde el 1 de enero tras la reforma",
+  "enlace": "https://www.lafm.com.co/economia/pago-salud-pension-independientes-confirmado-2027-ley-2646-de-2026-reforma-tributaria-421618",
+  "fecha": "2026-12-29T14:54:00-05:00",
+  "palabras": "Economía,Reforma tributaria,Pensión,Salud,Abelardo de la Espriella,Ministerio de Hacienda y Crédito Público,Independiente",
+  "lead": "El porcentaje se mantendrá para quienes coticen hasta sobre tres salarios mínimos. El cambio empieza el 1 de enero.",
+  "seccion": "politica",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "La FM",
+  "titulo": "UNP condena atentado y pide a las autoridades investigar",
+  "enlace": "https://www.lafm.com.co/orden-publico/unp-rechazo-atentado-investigacion-autoridades-arauca-hechos-421619",
+  "fecha": "2026-12-29T14:54:00-05:00",
+  "palabras": "Orden Público,Unidad Nacional de Protección,atentado,Periodista,Defensoría del Pueblo,Víctimas,Asesinado",
+  "lead": "Tras exigencia de la Defensoría sobre la reducción del esquema, la UNP condenó el atentado en Arauca que dejó un escolta muerto y dos heridos.",
+  "seccion": "alto",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "La FM",
+  "titulo": "De La Espriella firma extradición de alias Muñeca y 22 más",
+  "enlace": "https://www.lafm.com.co/politica/de-la-espriella-firma-extradicion-alias-muneca-paz-total-421617",
+  "fecha": "2026-12-29T14:35:00-05:00",
+  "palabras": "Política,extradición,organizaciones criminales,Clan del Golfo,Narcotráfico,Estupefacientes,Terrorismo internacional,Cabecilla de grupo armado,Capturados,Proceso de Paz,Órdenes de captura",
+  "lead": "En la lista también están alias Byron y un exalcalde del Cauca solicitado por tráfico de fentanilo.",
+  "seccion": "politica",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "La FM",
+  "titulo": "Nuevo salario mínimo: así aumentan las multas de tránsito en 2027",
+  "enlace": "https://www.lafm.com.co/sociedad/multas-transito-2027-asi-quedan-los-comparendos-en-colombia-421608",
+  "fecha": "2026-12-29T14:33:00-05:00",
+  "palabras": "Sociedad,Salario Mínimo,Sanción económica,Código de Tránsito,Agencia Nacional de Seguridad Vial,Pico y placa",
+  "lead": "El aumento de los comparendos para 2027 rondará el 6%, muy por debajo del 10,1% del salario mínimo.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "La FM",
+  "titulo": "Millonarios: el nuevo equipo que tendrá Danovis Banguero en 2027",
+  "enlace": "https://www.lafm.com.co/deportes/danovis-banguero-millonarios-tendria-nuevo-equipo-fpc-421616",
+  "fecha": "2026-12-29T14:31:00-05:00",
+  "palabras": "Deportes,Atlético Bucaramanga,Liga BetPlay,Millonarios,Alberto Gamero,Deportes Tolima,Atlético Nacional",
+  "lead": "El lateral izquierdo, de 37 años, no seguirá en Millonarios y tendría prácticamente definido su próximo destino en el fútbol colombiano.",
+  "seccion": "tolima",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "La FM",
+  "titulo": "Independiente Medellín anuncia la salida del presidente Daniel Ossa",
+  "enlace": "https://www.lafm.com.co/deportes/sorpresiva-renuncia-presidente-daniel-ossa-independiente-medellin-421615",
+  "fecha": "2026-12-29T14:29:00-05:00",
+  "palabras": "Deportes,Deportivo Independiente Medellín,renuncia,Juntas Directivas,actualidad,Liga BetPlay",
+  "lead": "La salida de Daniel Ossa abre el espectro sobre la posible llegada de nuevos dueños al cuadro 'poderoso', en medio de una nueva decepción de pasar otra tem...",
+  "seccion": "deportes",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "La FM",
+  "titulo": "Ejército encontró depósitos con explosivos en Ituango",
+  "enlace": "https://www.lafm.com.co/orden-publico/antioquia-ituango-explosivos-depositos-material-ilegal-guerra-clandestinidad-421614",
+  "fecha": "2026-12-29T14:23:00-05:00",
+  "palabras": "Orden Público,Ituango,Antioquia,Ejército Nacional,Negocio ilegal",
+  "lead": "Ejército encontró dos depósitos clandestinos con explosivos y material de guerra en Ituango, norte de Antioquia",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "La FM",
+  "titulo": "¿Por qué los moteles de Cali no se están llenando en Feria?",
+  "enlace": "https://www.lafm.com.co/actualidad/moteles-cali-ocupacion-feria-gremio-421612",
+  "fecha": "2026-12-29T14:16:00-05:00",
+  "palabras": "Actualidad,Motel,Cali, Colombia",
+  "lead": "La ocupación está en un 53%; el gremio esperaba mayor respaldo de los caleños durante las festividades.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "La FM",
+  "titulo": "Así reciben el Año Nuevo en otros países: tradiciones curiosas alrededor del mundo",
+  "enlace": "https://www.lafm.com.co/internacional/asi-reciben-el-ano-nuevo-en-otros-paises-tradiciones-curiosas-alrededor-del-mundo-421611",
+  "fecha": "2026-12-29T14:02:00-05:00",
+  "palabras": "Internacional,Año nuevo,fin de año,Diciembre,Celebraciones,Días festivos,Escocia,Sudáfrica,Etiopía,África,Fuegos artificiales",
+  "lead": "Cada cultura celebra el año nuevo de una manera diferente; desde costumbres africanas, a las más conocidas en el planeta.",
+  "seccion": "internacional",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "La FM",
+  "titulo": "Así es por dentro el gimnasio de US$350 la mensualidad",
+  "enlace": "https://www.lafm.com.co/sociedad/gimansio-350-dolares-mensualidad-sauna-piscina-productos-de-lujo-421603",
+  "fecha": "2026-12-29T14:02:00-05:00",
+  "palabras": "Sociedad,Gimnasios,Actividad física,Ejercicio,costos,almacenamiento en la nube,Entrenamientos deportivos,pesas,rutina de ejercicio,tratamientos estéticos,nómadas digitales",
+  "lead": "Además de sus instalaciones deportivas, el club ofrece beneficios exclusivos que buscan convertir cada visita en una experiencia de bienestar, comodidad y ...",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "La FM",
+  "titulo": "Invima alerta por medicamento falsificado con hormona de crecimiento",
+  "enlace": "https://www.lafm.com.co/sociedad/colpensiones-temporales-servicios-fecha-funcionar-cierre-servicios-telefono-421610",
+  "fecha": "2026-12-29T13:59:00-05:00",
+  "palabras": "Sociedad,Invima,Alerta,Registro sanitario,medicamentos,fármacos,Vigilancia,protocolos de bioseguridad,Certificados falsos",
+  "lead": "El producto NORDITROPIN NORDIFLEX® de 10 mg/1,5 mL fue reportado como falsificado por Novo Nordisk A/S, titular de su registro sanitario.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "La FM",
+  "titulo": "Acuerdo con EE. UU. genera diferencias entre Gobierno y SAC",
+  "enlace": "https://www.lafm.com.co/economia/dangond-bedoya-controversia-sac-acuerdo-comercial-estados-unidos-421609",
+  "fecha": "2026-12-29T13:56:00-05:00",
+  "palabras": "Economía,Sector arrocero,Acuerdos internacionales,Comercio internacional,Acuerdo,Relaciones comerciales,Ministerio de agricultura,Agricultura,productos agropecuarios,Agricultores,Banco Agrario",
+  "lead": "La discusión se da mientras el Gobierno busca acuerdos con los sectores productivos y se producen cambios en la dirigencia gremial.",
+  "seccion": "politica",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "La FM",
+  "titulo": "Invima alerta por medicamento falsificado contra el cáncer de próstata",
+  "enlace": "https://www.lafm.com.co/sociedad/invima-alerta-sanitaria-medicamento-falsificado-prostata-lote-involucrado-421607",
+  "fecha": "2026-12-29T13:42:00-05:00",
+  "palabras": "Sociedad,Invima,Alerta,medicamentos,Registro sanitario,Vigilancia",
+  "lead": "El Invima advirtió sobre la circulación ilegal de unidades falsificadas de Erleada de 60 mg, un medicamento utilizado en tratamientos oncológicos.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "La FM",
+  "titulo": "ANLA autorizó obras en la vía Buenaventura–Buga en Dagua",
+  "enlace": "https://www.lafm.com.co/actualidad/anla-autoriza-obras-en-via-buenaventura-buga-intervencion-dagua-421606",
+  "fecha": "2026-12-29T13:41:00-05:00",
+  "palabras": "Actualidad,obras en vías,Anla,Licencia ambiental,Buenaventura",
+  "lead": "La licencia permite construir un puente, una pasarela peatonal y una intersección en Zabaletas, además de obras de protección ambiental.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "La FM",
+  "titulo": "Colombia alista sus exportaciones de pollo y huevo",
+  "enlace": "https://www.lafm.com.co/politica/el-pollo-colombiano-quiere-llegar-a-la-mesa-de-millones-de-consumidores-en-estados-unidos-421604",
+  "fecha": "2026-12-29T13:30:00-05:00",
+  "palabras": "Política,Exportaciones,Estados Unidos,Venezuela,TLC,Colombia,Barranquilla,Comercio exterior,Ministerio de agricultura",
+  "lead": "El pollo y los huevos colombianos buscan conquistar los mercados de Estados Unidos y Venezuela, así lo anunció el gobierno nacional",
+  "seccion": "politica",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "La FM",
+  "titulo": "MinSalud presenta nuevas guías para proteger la salud mental de los niños",
+  "enlace": "https://www.lafm.com.co/sociedad/ministerio-salud-mental-guias-proteger-menosres-ninos-mayores-seis-anos-atencion-421602",
+  "fecha": "2026-12-29T12:52:00-05:00",
+  "palabras": "Sociedad,salud mental,Primera Infancia,Ministerio de Salud,Bienestar familiar,Sistema de Alertas Tempranas,atención psicológica,Estrés,Programa El Buen Comienzo,Relaciones interpersonales,Autocuidado",
+  "lead": "El Ministerio de Salud presentó nuevas orientaciones para promover la salud mental durante la primera infancia. La estrategia incluye siete prácticas dirig...",
+  "seccion": "politica",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "La FM",
+  "titulo": "Invías concentra casi la mitad del ajuste fiscal del sector transporte",
+  "enlace": "https://www.lafm.com.co/economia/invias-concentra-casi-la-mitad-del-ajuste-fiscal-del-sector-transporte-recorto-15-billones-y-576-contratos-421570",
+  "fecha": "2026-12-29T10:30:00-05:00",
+  "palabras": "Economía,Invias,obras en vías,vías,medidas fiscales,Regla fiscal,Financiamiento,Ministerio de Transporte",
+  "lead": "La entidad pasó de 1.512 a 936 contratos de servicios y destinó $54.282 millones menos a esa modalidad; para 2027 tendrá $5,86 billones. para obras viales.",
   "seccion": "politica",
   "nueva": true,
   "tambien": []
