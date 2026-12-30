@@ -1811,7 +1811,7 @@
   "palabras": "",
   "lead": "El caso permaneció oculto varios años hasta que una denuncia anónima encendió las alarmas de las autoridades.",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -1822,6 +1822,94 @@
   "palabras": "",
   "lead": "El cartagenero también se refirió a su continuidad con Flamengo de Brasil.",
   "seccion": "deportes",
+  "nueva": false,
+  "tambien": []
+ },
+ {
+  "medio": "Blu Radio",
+  "titulo": "Barranquilla habilitará la 'Luna del Río' en horario especial para recibir el 2027 por todo lo alto",
+  "enlace": "https://www.bluradio.com/regiones/caribe/barranquilla-habilitara-la-luna-del-rio-en-horario-especial-para-recibir-el-2027-por-todo-lo-alto-rg10",
+  "fecha": "2026-12-30T13:05:23-05:00",
+  "palabras": "",
+  "lead": "La rueda de la fortuna estará habilitada este 31 de diciembre, entre las 11:30 p.m. y 12:30 a.m., para quienes quieran celebrar en este lugar.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Blu Radio",
+  "titulo": "Video: cabina del ‘Ojo de Fuzhou’ de 120 metros se incendió a días de su inauguración",
+  "enlace": "https://www.bluradio.com/mundo/video-cabina-del-ojo-de-fuzhou-de-120-metros-se-incendio-a-dias-de-su-inauguracion-so35",
+  "fecha": "2026-12-30T13:02:31-05:00",
+  "palabras": "Viral, China, Incendio",
+  "lead": "El hecho afectó al llamado ‘Ojo de Fuzhou’, una rueda de la fortuna de aproximadamente 120 metros de altura que estaba próxima a inaugurarse.",
+  "seccion": "internacional",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Blu Radio",
+  "titulo": "Desde sol hasta páramos: planes para disfrutar el fin de año en Tolima",
+  "enlace": "https://www.bluradio.com/turismo/desde-sol-hasta-paramos-planes-para-disfrutar-el-fin-de-ano-en-tolima-rg10",
+  "fecha": "2026-12-30T13:26:08-05:00",
+  "palabras": "Noticias de hoy, Tolima",
+  "lead": "Honda, Murillo e incluso Ibagué, son los municipios que concentran gran parte de la oferta turística del departamento.",
+  "seccion": "tolima",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Blu Radio",
+  "titulo": "Sale a la luz la causa de muerte de adolescente que falleció mientras comía espagueti",
+  "enlace": "https://www.bluradio.com/mundo/sale-a-la-luz-la-causa-de-muerte-de-adolescente-que-fallecio-mientras-comia-espagueti-rs15",
+  "fecha": "2026-12-30T13:20:49-05:00",
+  "palabras": "Viral, Muerte menores, México",
+  "lead": "El menor compartía una comida con su madre cuando comenzó a presentar dificultades para respirar. Las autoridades investigan las circunstancias del caso.",
+  "seccion": "internacional",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Blu Radio",
+  "titulo": "Hoy hay un riesgo para los datos de los colombianos en la DIAN: \"Los sistemas son obsoletos\"",
+  "enlace": "https://www.bluradio.com/nacion/hoy-hay-un-riesgo-para-los-datos-de-los-colombianos-en-la-dian-los-sistemas-son-obsoletos-pr30",
+  "fecha": "2026-12-30T13:21:48-05:00",
+  "palabras": "Dian, Gobierno nacional, Seguridad informática",
+  "lead": "El exdirector de la DIAN, Lisandro Junco, advirtió que las fallas tecnológicas no son recientes y cuestionó que todavía no se haya implementado un Centro de Operaciones de Seguridad (SOC).",
+  "seccion": "politica",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "Abelardo De La Espriella dio 15 días a la Fuerza Pública para desmantelar equipos de minería ilegal",
+  "enlace": "https://caracol.com.co/2026/12/30/abelardo-de-la-espriella-dio-15-dias-a-la-fuerza-publica-para-desmantelar-equipos-de-mineria-ilegal/",
+  "fecha": "2026-12-30T13:14:54-05:00",
+  "palabras": "",
+  "lead": "El presidente advirtió que los comandantes militares y policiales que incumplan la directriz deberán responder por sus actuaciones.",
+  "seccion": "politica",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "Concejo de Barranquilla aprueba desmonte parcial del antiguo puente Pumarejo",
+  "enlace": "https://caracol.com.co/2026/12/30/concejo-de-barranquilla-aprueba-desmonte-parcial-del-antiguo-puente-pumarejo/",
+  "fecha": "2026-12-30T13:06:22-05:00",
+  "palabras": "",
+  "lead": "El proyecto pasa ahora a sanción del alcalde Alejandro Char.",
+  "seccion": "politica",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "La FM",
+  "titulo": "Nueva EPS alerta por adultos mayores abandonados en clínicas",
+  "enlace": "https://www.lafm.com.co/sociedad/nueva-eps-alerta-adultos-mayores-salud-hospitalizados-acompanamiento-familiar-abandonados-421709",
+  "fecha": "2026-12-30T12:57:00-05:00",
+  "palabras": "Sociedad,Adultos mayores,nueva eps,Atención a pacientes,Ancianos,Personas de la tercera edad,Envejecimiento,Emergencia,Sistema de Alertas Tempranas,Bienestar familiar,Pérdida de memoria",
+  "lead": "Mientras miles de familias celebran el Año Nuevo, algunos adultos mayores lo pasarán en un hospital, y no siempre porque estén enfermos.",
+  "seccion": "otras",
   "nueva": true,
   "tambien": []
  }
