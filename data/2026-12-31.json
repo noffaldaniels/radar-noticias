@@ -1877,7 +1877,7 @@
   "palabras": "Inteligencia Artificial, China, romance, Sociedad",
   "lead": "Anna Xia, una mujer china de 38 años, encontró en un personaje del videojuego romántico de ciencia ficción Love and Deepspace, una figura con la que estableció la relación más fuerte que ha tenido en su vida.",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -1888,7 +1888,7 @@
   "palabras": "Fenómeno de El Niño, Energías limpias, Ideam",
   "lead": "La advertencia de XM sobre la necesidad de energía para enfrentar el verano coincide con el anuncio del gobierno nacional de un mecanismo para poner en operación plantas de emergencia.",
   "seccion": "politica",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -1899,7 +1899,7 @@
   "palabras": "Noticias de hoy, Blu Radio, Bucaramanga, Desempleo, Dane, Economía",
   "lead": "Con este resultado, Bucaramanga y su área metropolitana descendieron al puesto 16 entre las 23 ciudades y áreas metropolitanas, de acuerdo con el orden de menor a mayor desocupación.",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -1910,7 +1910,7 @@
   "palabras": "Caribeña día, Chances y Loterías, Resultados del chance",
   "lead": "Caribeña Día realiza sus sorteos de lunes a sábado a las 2:30 p. m. Consulte el resultado de este jueves 31de diciembre de 2026, las últimas cifras y la quinta balota.",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -1921,7 +1921,7 @@
   "palabras": "Sinuano día, Chances y Loterías, Resultados del chance",
   "lead": "Sinuano Día realiza su sorteo todos los días a las 2:30 p. m. Consulte el resultado de este jueves 31 de diciembre de 2026, las últimas cifras y la quinta balota.",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -1932,7 +1932,7 @@
   "palabras": "Año Nuevo, Diciembre, Ropa, Ropa interior amarilla, agüeros 31 de diciembre, agüeros colombianos, agüeros fin de año, boxers amarillos, cucos amarillos",
   "lead": "Este agüero, pese al paso de los años, no pierde vigencia y las nuevas generaciones también deciden comprar este tipo de ropa para el 31 de diciembre.",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -1943,7 +1943,7 @@
   "palabras": "Super Astro Sol, Chances y Loterías, Resultados del chance",
   "lead": "Super Astro Sol juega de lunes a sábado a las 4:00 p. m. Consulte el resultado de este jueves 31 de diciembre de 2026, las últimas cifras y el signo zodiacal ganador.",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -1953,6 +1953,215 @@
   "fecha": "2026-12-31T13:12:00-05:00",
   "palabras": "Economía,Desempleo,Mercado laboral,Encuestas,Actividad económica,Situación económica,actualidad",
   "lead": "El DANE también registró retrocesos en la ocupación y la participación laboral, mientras los vínculos independientes y dependientes mostraron reducciones f...",
+  "seccion": "otras",
+  "nueva": false,
+  "tambien": []
+ },
+ {
+  "medio": "Blu Radio",
+  "titulo": "La violencia que golpea a Colombia al cierre de 2026: Mañanas Blu, 31 de diciembre de 2026",
+  "enlace": "https://www.bluradio.com/mananas-blu/la-violencia-que-golpea-a-colombia-al-cierre-de-2026-mananas-blu-31-de-diciembre-de-2026-pr30",
+  "fecha": "2026-12-31T15:40:26-05:00",
+  "palabras": "Podcast, Programas completos",
+  "lead": "¡Ahora la radio no solo se escucha, también se ve! Reviva el programa completo del 31 de diciembre de 2026 en Mañanas Blu.",
+  "seccion": "mesas",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Blu Radio",
+  "titulo": "Entre hallacas, uvas y sancocho: así se mueve el comercio de fin de año en la Plaza Minorista",
+  "enlace": "https://www.bluradio.com/regiones/antioquia/entre-hallacas-uvas-y-sancocho-asi-se-mueve-el-comercio-de-fin-de-ano-en-la-plaza-minorista-rg10",
+  "fecha": "2026-12-31T14:06:03-05:00",
+  "palabras": "Noticias de hoy, Medellín, Navidad",
+  "lead": "El comercio decembrino se dinamiza con el auge de este plato tradicional, acompañado de la infaltable compra de uvas para los agüeros y los preparativos del remate de año.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Blu Radio",
+  "titulo": "Cuatro personas se fugaron de la cárcel municipal de Titiribí, Antioquia",
+  "enlace": "https://www.bluradio.com/regiones/antioquia/cuatro-personas-se-fugaron-de-la-carcel-municipal-de-titiribi-antioquia-rg10",
+  "fecha": "2026-12-31T13:52:15-05:00",
+  "palabras": "Antioquia, Policía Nacional, Noticias de hoy",
+  "lead": "Los prófugos de la justicia serían integrantes del grupo delincuencial La Miel.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Blu Radio",
+  "titulo": "Metro de Medellín tendrá horarios extendidos durante las celebraciones de Año Nuevo",
+  "enlace": "https://www.bluradio.com/regiones/antioquia/metro-de-medellin-tendra-horarios-extendidos-durante-las-celebraciones-de-ano-nuevo-rg10",
+  "fecha": "2026-12-31T13:50:53-05:00",
+  "palabras": "Antioquia, Valle de Aburrá, Medellín, Metro de Medellín",
+  "lead": "Este jueves el servicio comercial terminará a las 10:00 de la tarde y retornará el 1 de enero a las 5:00 de la mañana.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Blu Radio",
+  "titulo": "Salud y paz encabezan los deseos de fin de año en Medellín para recibir el 2027",
+  "enlace": "https://www.bluradio.com/regiones/antioquia/salud-y-paz-encabezan-los-deseos-de-fin-de-ano-en-medellin-para-recibir-el-2027-rg10",
+  "fecha": "2026-12-31T14:01:33-05:00",
+  "palabras": "Noticias de hoy, Medellín, Navidad",
+  "lead": "Entre mapas de sueños y rituales tradicionales, comerciantes y compradores de la central de abastos coinciden en que sus mayores deseos para el nuevo año tienen un propósito claro.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Blu Radio",
+  "titulo": "Refuerzan seguridad en Valle de Aburrá para Año Nuevo con 167 nuevos patrulleros",
+  "enlace": "https://www.bluradio.com/regiones/antioquia/refuerzan-seguridad-en-valle-de-aburra-para-ano-nuevo-con-167-nuevos-patrulleros-rg10",
+  "fecha": "2026-12-31T14:21:48-05:00",
+  "palabras": "Antioquia, Valle de Aburrá, Medellín, Policía Nacional",
+  "lead": "Durante esta celebración se hará vigilancia especial en las calles del Área Metropolitana.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Blu Radio",
+  "titulo": "En 2026 hubo menos matrimonios en Colombia: cifras comparadas con 2025",
+  "enlace": "https://www.bluradio.com/sociedad/los-colombianos-se-estan-casando-menos-estas-son-las-cifras-del-2026-pr30",
+  "fecha": "2026-12-31T14:21:19-05:00",
+  "palabras": "Matrimonio",
+  "lead": "La tendencia a la baja también se vio reflejada en los divorcios en el país.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Blu Radio",
+  "titulo": "Lesionados por pólvora en el oriente de Cali enciende alarmas, concentra el 45% de quemados",
+  "enlace": "https://www.bluradio.com/regiones/pacifico/lesionados-por-polvora-en-el-oriente-de-cali-enciende-alarmas-concentra-el-45-de-quemados-rg10",
+  "fecha": "2026-12-31T14:51:57-05:00",
+  "palabras": "",
+  "lead": "La comuna con mayor número de lesionados por pirotecnia es la 15.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Blu Radio",
+  "titulo": "Aeropuertos reciben a perros para que no se afecten por pólvora en Fin de Año",
+  "enlace": "https://www.bluradio.com/mundo/la-estrategia-de-aeropuertos-para-que-perros-no-se-afecten-por-polvora-en-fin-de-ano-pr30",
+  "fecha": "2026-12-31T15:04:36-05:00",
+  "palabras": "Fin de Año, Mascotas, Viral, juegos pirotécnicos, perros, pólvora",
+  "lead": "Los juegos pirotécnicos causan malestar entre los animales al escuchar los estallidos. Por eso, este modelo ha sido recibido con los brazos abiertos para los dueños de las mascotas.",
+  "seccion": "internacional",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Blu Radio",
+  "titulo": "Compras internacionales por internet saldrán más caras en Colombia desde 2027",
+  "enlace": "https://www.bluradio.com/economia/compras-internacionales-por-internet-tendran-cambios-tributarios-en-colombia-desde-2027-rg10",
+  "fecha": "2026-12-31T15:28:58-05:00",
+  "palabras": "Dian, IVA, Temu, Compras , Compras en Amazon, Compras en Temu, Compras en shein, Compras por internet, iva en Temu",
+  "lead": "La Ley de Rescate Económico establece nuevas condiciones para el recaudo del IVA en plataformas digitales extranjeras y abre la posibilidad de modificar los aranceles de algunas importaciones de hasta 200 dólares.",
+  "seccion": "politica",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "La FM",
+  "titulo": "Secretario General de la ONU dice que dejará su cargo sin \"ilusiones\"",
+  "enlace": "https://www.lafm.com.co/internacional/secretario-general-de-la-onu-dejar-su-cargo-sin-ilusiones-421808",
+  "fecha": "2026-12-31T15:12:00-05:00",
+  "palabras": "Internacional,Antonio Guterrez,Naciones Unidas,Proceso de Paz,Derechos humanos,Cambio climático,igualdad de género,Diplomacia,humanidad,Guerra,Acuerdos internacionales",
+  "lead": "El funcionario portugués afirmó que cuando deje el cargo no tendrá buenas perspectivas sobre el futuro.",
+  "seccion": "internacional",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "La FM",
+  "titulo": "Los cubanos despiden el año con el temor de nuevos ataques",
+  "enlace": "https://www.lafm.com.co/internacional/cuba-eeuu-tension-ilsa-despedida-ano-421806",
+  "fecha": "2026-12-31T14:39:00-05:00",
+  "palabras": "Internacional,Cuba,Donald Trump",
+  "lead": "Cuba despide 2026 con refuerzo militar en La Habana y apagones, mientras Díaz-Canel propone a Trump un diálogo sin injerencia para 2027.",
+  "seccion": "internacional",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "La FM",
+  "titulo": "Open AI reveló el paso a paso de la propuesta de matrimonio entre dos IA",
+  "enlace": "https://www.lafm.com.co/sociedad/open-ai-revelo-el-paso-a-paso-de-la-propuesta-de-matrimonio-entre-dos-ia-421805",
+  "fecha": "2026-12-31T14:22:00-05:00",
+  "palabras": "Sociedad,Inteligencia artificial,Informe de inteligencia,experimentos,Eventos virtuales,Realidad virtual,Relación sentimental,Parejas,citas románticas,mensajes,Videojuegos,Tecnología",
+  "lead": "Para la empresa, este suceso marcó un proceso de aprendizaje con respecto al comportamiento de las nuevas tecnologías.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "La FM",
+  "titulo": "Gobernador pide ampliar sistemas antidrones en Antioquia",
+  "enlace": "https://www.lafm.com.co/orden-publico/antioquia-sistema-antidrones-gobernador-pide-ampliar-cobertura-421804",
+  "fecha": "2026-12-31T14:08:00-05:00",
+  "palabras": "Orden Público,Policía Nacional,Abelardo de la Espriella,Gobernación de Antioquia,Antioquia",
+  "lead": "El gobernador Andrés Julián Rendón pidió ampliar la cobertura de sistemas antidrones tras un ataque que dejó dos militares muertos en el Nordeste",
+  "seccion": "politica",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "La FM",
+  "titulo": "Presidente de Cuba abre las puertas al diálogo con EE. UU.",
+  "enlace": "https://www.lafm.com.co/internacional/presidente-de-cuba-miguel-diaz-canel-abre-dialogos-con-estados-unidos-421802",
+  "fecha": "2026-12-31T13:37:00-05:00",
+  "palabras": "Internacional,Cuba,Donald Trump,Bloqueos,Estados Unidos",
+  "lead": "Díaz-Canel pide diálogo con EE. UU. sin injerencias y con igualdad, pese a tensiones y el bloqueo, para resolver diferencias por vía diplomática.",
+  "seccion": "internacional",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "La FM",
+  "titulo": "Explosión en camioneta deja cuatro fallecidos vía Cúcuta",
+  "enlace": "https://www.lafm.com.co/orden-publico/atentado-en-la-via-cucuta-tibu-explosion-de-camioneta-deja-cuatro-muertos-421801",
+  "fecha": "2026-12-31T13:20:00-05:00",
+  "palabras": "Orden Público,Catatumbo,ELN,disidencias,Tibú,Colombia,Inseguridad",
+  "lead": "La acción violenta se registró cuando un grupo armado ilegal interceptó el vehículo en medio de un retén.",
+  "seccion": "alto",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "La FM",
+  "titulo": "Identifican a los dos militares asesinados en Segovia",
+  "enlace": "https://www.lafm.com.co/orden-publico/antioquia-soldados-asesinados-ataque-explosivos-segovia-421798",
+  "fecha": "2026-12-31T13:08:00-05:00",
+  "palabras": "Orden Público,Ejército Nacional,Gobernación de Antioquia,Antioquia,Abelardo de la Espriella,Medellín, Colombia",
+  "lead": "Identifican a los dos militares asesinados en un ataque con explosivos lanzados desde drones contra tropas del Ejército en Segovia.",
+  "seccion": "politica",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "La FM",
+  "titulo": "Así apoyó Cuba a la formación de miembros del M-19, según Navarro Wolff",
+  "enlace": "https://www.lafm.com.co/internacional/cuba-apoyo-al-m-19-en-la-formacion-de-guerrilleros-asi-lo-conto-navarro-wolff-421797",
+  "fecha": "2026-12-31T12:43:00-05:00",
+  "palabras": "Internacional,Cuba,Fidel Castro,Antonio Navarro Wolff,Carlos Pizarro,Belisario Betancur,Política internacional,Conflicto diplomático,Terrorismo internacional,organizaciones terroristas",
+  "lead": "El actual Gobierno insiste en que Colombia es víctima del régimen cubano y justifica que en la isla se han apoyado ataques terroristas.",
+  "seccion": "internacional",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "La FM",
+  "titulo": "Norte de Santander cierra 2026 con violencia  en Catatumbo",
+  "enlace": "https://www.lafm.com.co/orden-publico/norte-de-santander-violencia-catatumbo-ataques-drones-violencia-421780",
+  "fecha": "2026-12-31T09:01:00-05:00",
+  "palabras": "Orden Público,Catatumbo,ELN,disidencias,Drones",
+  "lead": "La violencia frena el desarrollo: gremios y líderes sociales alertan por grave retroceso económico y social.",
   "seccion": "otras",
   "nueva": true,
   "tambien": []
