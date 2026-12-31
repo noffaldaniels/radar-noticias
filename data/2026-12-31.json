@@ -1822,7 +1822,7 @@
   "palabras": "Cuba, Estados Unidos",
   "lead": "Stephen McFarland, exdirector de Asuntos Cubanos del Departamento de Estado de Estados Unidos, explicó por qué una intervención como la de Venezuela sería difícil de replicar en Cuba.",
   "seccion": "internacional",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -1833,7 +1833,7 @@
   "palabras": "Año Nuevo, Fin de Año, Viral",
   "lead": "La tradición indica que es importante dedicarles una intención antes de guardarlos, pensando en los propósitos y objetivos que se esperan cumplir durante el nuevo año.",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -1844,7 +1844,7 @@
   "palabras": "Noticias de hoy, Año Nuevo, Medellín",
   "lead": "Aunque las opciones arrancan desde los 100.000 pesos, el valor de los combos puede subir hasta los 300.000, dependiendo de la cantidad y los cortes.",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -1855,7 +1855,7 @@
   "palabras": "",
   "lead": "El acuerdo con las empresas transportadoras busca equilibrar la economía familiar y avanzar en la modernización tecnológica del sistema en 2027.",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -1866,6 +1866,94 @@
   "palabras": "Actualidad,Secuestros,La Guajira,Grupos delincuenciales,Inseguridad,Colombia,Venezuela",
   "lead": "El alcalde de Uribia pidió respetar la vida de su esposa Nancy Gómez, secuestrada desde el mes de noviembre.",
   "seccion": "politica",
+  "nueva": false,
+  "tambien": []
+ },
+ {
+  "medio": "Blu Radio",
+  "titulo": "Mujer asegura que su amante creado con IA conecta mejor con ella que su esposo",
+  "enlace": "https://www.bluradio.com/tecnologia/mujer-asegura-que-su-amante-creado-con-ia-conecta-mejor-con-ella-que-su-esposo-rs15",
+  "fecha": "2026-12-31T13:44:11-05:00",
+  "palabras": "Inteligencia Artificial, China, romance, Sociedad",
+  "lead": "Anna Xia, una mujer china de 38 años, encontró en un personaje del videojuego romántico de ciencia ficción Love and Deepspace, una figura con la que estableció la relación más fuerte que ha tenido en su vida.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Blu Radio",
+  "titulo": "Colombia necesitaría más energía térmica de la que ha generado sostenidamente para evitar un apagón",
+  "enlace": "https://www.bluradio.com/nacion/colombia-necesitaria-mas-energia-termica-de-la-que-ha-generado-sostenidamente-para-evitar-un-apagon-so35",
+  "fecha": "2026-12-31T13:15:06-05:00",
+  "palabras": "Fenómeno de El Niño, Energías limpias, Ideam",
+  "lead": "La advertencia de XM sobre la necesidad de energía para enfrentar el verano coincide con el anuncio del gobierno nacional de un mecanismo para poner en operación plantas de emergencia.",
+  "seccion": "politica",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Blu Radio",
+  "titulo": "Desempleo en Bucaramanga se disparó al 9,7% y ya suma 67.000 personas sin trabajo",
+  "enlace": "https://www.bluradio.com/regiones/santanderes/desempleo-en-bucaramanga-se-disparo-al-9-7-y-ya-suma-67-000-personas-sin-trabajo-rg10",
+  "fecha": "2026-12-31T13:46:14-05:00",
+  "palabras": "Noticias de hoy, Blu Radio, Bucaramanga, Desempleo, Dane, Economía",
+  "lead": "Con este resultado, Bucaramanga y su área metropolitana descendieron al puesto 16 entre las 23 ciudades y áreas metropolitanas, de acuerdo con el orden de menor a mayor desocupación.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Blu Radio",
+  "titulo": "Caribeña Día, resultado del último sorteo de este  jueves 31 de diciembre de 2026",
+  "enlace": "https://www.bluradio.com/economia/juegos-de-azar/caribena-dia-resultado-del-ultimo-sorteo-de-este-jueves-31-de-diciembre-de-2026-so35",
+  "fecha": "2026-12-31T13:25:53-05:00",
+  "palabras": "Caribeña día, Chances y Loterías, Resultados del chance",
+  "lead": "Caribeña Día realiza sus sorteos de lunes a sábado a las 2:30 p. m. Consulte el resultado de este jueves 31de diciembre de 2026, las últimas cifras y la quinta balota.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Blu Radio",
+  "titulo": "Sinuano Día, resultado del último sorteo de este jueves 31de diciembre de 2026",
+  "enlace": "https://www.bluradio.com/economia/juegos-de-azar/sinuano-dia-resultado-del-ultimo-sorteo-de-este-jueves-31de-diciembre-de-2026-so35",
+  "fecha": "2026-12-31T13:34:08-05:00",
+  "palabras": "Sinuano día, Chances y Loterías, Resultados del chance",
+  "lead": "Sinuano Día realiza su sorteo todos los días a las 2:30 p. m. Consulte el resultado de este jueves 31 de diciembre de 2026, las últimas cifras y la quinta balota.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Blu Radio",
+  "titulo": "Ropa interior amarilla o roja: qué significa el agüeros para Año Nuevo 2027",
+  "enlace": "https://www.bluradio.com/sociedad/ropa-interior-amarilla-o-roja-lo-que-debe-saber-para-recibir-el-ano-nuevo-2027-pr30",
+  "fecha": "2026-12-31T13:41:51-05:00",
+  "palabras": "Año Nuevo, Diciembre, Ropa, Ropa interior amarilla, agüeros 31 de diciembre, agüeros colombianos, agüeros fin de año, boxers amarillos, cucos amarillos",
+  "lead": "Este agüero, pese al paso de los años, no pierde vigencia y las nuevas generaciones también deciden comprar este tipo de ropa para el 31 de diciembre.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Blu Radio",
+  "titulo": "Super Astro Sol de este jueves 31 de diciembre consulte el número ganador y el signo zodiacal",
+  "enlace": "https://www.bluradio.com/economia/juegos-de-azar/super-astro-sol-de-este-jueves-31-de-diciembre-consulte-el-numero-ganador-y-el-signo-zodiacal-so35",
+  "fecha": "2026-12-31T13:40:09-05:00",
+  "palabras": "Super Astro Sol, Chances y Loterías, Resultados del chance",
+  "lead": "Super Astro Sol juega de lunes a sábado a las 4:00 p. m. Consulte el resultado de este jueves 31 de diciembre de 2026, las últimas cifras y el signo zodiacal ganador.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "La FM",
+  "titulo": "Desempleo subió a 8,2% en noviembre: cayó la ocupación",
+  "enlace": "https://www.lafm.com.co/economia/dane-desempleo-colombia-noviembre-2026-8-2-por-ciento-421799",
+  "fecha": "2026-12-31T13:12:00-05:00",
+  "palabras": "Economía,Desempleo,Mercado laboral,Encuestas,Actividad económica,Situación económica,actualidad",
+  "lead": "El DANE también registró retrocesos en la ocupación y la participación laboral, mientras los vínculos independientes y dependientes mostraron reducciones f...",
+  "seccion": "otras",
   "nueva": true,
   "tambien": []
  }
