@@ -1965,7 +1965,7 @@
   "palabras": "Podcast, Programas completos",
   "lead": "¡Ahora la radio no solo se escucha, también se ve! Reviva el programa completo del 31 de diciembre de 2026 en Mañanas Blu.",
   "seccion": "mesas",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -1976,7 +1976,7 @@
   "palabras": "Noticias de hoy, Medellín, Navidad",
   "lead": "El comercio decembrino se dinamiza con el auge de este plato tradicional, acompañado de la infaltable compra de uvas para los agüeros y los preparativos del remate de año.",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -1987,7 +1987,7 @@
   "palabras": "Antioquia, Policía Nacional, Noticias de hoy",
   "lead": "Los prófugos de la justicia serían integrantes del grupo delincuencial La Miel.",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -1998,7 +1998,7 @@
   "palabras": "Antioquia, Valle de Aburrá, Medellín, Metro de Medellín",
   "lead": "Este jueves el servicio comercial terminará a las 10:00 de la tarde y retornará el 1 de enero a las 5:00 de la mañana.",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -2009,7 +2009,7 @@
   "palabras": "Noticias de hoy, Medellín, Navidad",
   "lead": "Entre mapas de sueños y rituales tradicionales, comerciantes y compradores de la central de abastos coinciden en que sus mayores deseos para el nuevo año tienen un propósito claro.",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -2020,7 +2020,7 @@
   "palabras": "Antioquia, Valle de Aburrá, Medellín, Policía Nacional",
   "lead": "Durante esta celebración se hará vigilancia especial en las calles del Área Metropolitana.",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -2031,7 +2031,7 @@
   "palabras": "Matrimonio",
   "lead": "La tendencia a la baja también se vio reflejada en los divorcios en el país.",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -2042,7 +2042,7 @@
   "palabras": "",
   "lead": "La comuna con mayor número de lesionados por pirotecnia es la 15.",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -2053,7 +2053,7 @@
   "palabras": "Fin de Año, Mascotas, Viral, juegos pirotécnicos, perros, pólvora",
   "lead": "Los juegos pirotécnicos causan malestar entre los animales al escuchar los estallidos. Por eso, este modelo ha sido recibido con los brazos abiertos para los dueños de las mascotas.",
   "seccion": "internacional",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -2064,7 +2064,7 @@
   "palabras": "Dian, IVA, Temu, Compras , Compras en Amazon, Compras en Temu, Compras en shein, Compras por internet, iva en Temu",
   "lead": "La Ley de Rescate Económico establece nuevas condiciones para el recaudo del IVA en plataformas digitales extranjeras y abre la posibilidad de modificar los aranceles de algunas importaciones de hasta 200 dólares.",
   "seccion": "politica",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -2075,7 +2075,7 @@
   "palabras": "Internacional,Antonio Guterrez,Naciones Unidas,Proceso de Paz,Derechos humanos,Cambio climático,igualdad de género,Diplomacia,humanidad,Guerra,Acuerdos internacionales",
   "lead": "El funcionario portugués afirmó que cuando deje el cargo no tendrá buenas perspectivas sobre el futuro.",
   "seccion": "internacional",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -2086,7 +2086,7 @@
   "palabras": "Internacional,Cuba,Donald Trump",
   "lead": "Cuba despide 2026 con refuerzo militar en La Habana y apagones, mientras Díaz-Canel propone a Trump un diálogo sin injerencia para 2027.",
   "seccion": "internacional",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -2097,7 +2097,7 @@
   "palabras": "Sociedad,Inteligencia artificial,Informe de inteligencia,experimentos,Eventos virtuales,Realidad virtual,Relación sentimental,Parejas,citas románticas,mensajes,Videojuegos,Tecnología",
   "lead": "Para la empresa, este suceso marcó un proceso de aprendizaje con respecto al comportamiento de las nuevas tecnologías.",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -2108,7 +2108,7 @@
   "palabras": "Orden Público,Policía Nacional,Abelardo de la Espriella,Gobernación de Antioquia,Antioquia",
   "lead": "El gobernador Andrés Julián Rendón pidió ampliar la cobertura de sistemas antidrones tras un ataque que dejó dos militares muertos en el Nordeste",
   "seccion": "politica",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -2119,7 +2119,7 @@
   "palabras": "Internacional,Cuba,Donald Trump,Bloqueos,Estados Unidos",
   "lead": "Díaz-Canel pide diálogo con EE. UU. sin injerencias y con igualdad, pese a tensiones y el bloqueo, para resolver diferencias por vía diplomática.",
   "seccion": "internacional",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -2130,7 +2130,7 @@
   "palabras": "Orden Público,Catatumbo,ELN,disidencias,Tibú,Colombia,Inseguridad",
   "lead": "La acción violenta se registró cuando un grupo armado ilegal interceptó el vehículo en medio de un retén.",
   "seccion": "alto",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -2141,7 +2141,7 @@
   "palabras": "Orden Público,Ejército Nacional,Gobernación de Antioquia,Antioquia,Abelardo de la Espriella,Medellín, Colombia",
   "lead": "Identifican a los dos militares asesinados en un ataque con explosivos lanzados desde drones contra tropas del Ejército en Segovia.",
   "seccion": "politica",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -2152,7 +2152,7 @@
   "palabras": "Internacional,Cuba,Fidel Castro,Antonio Navarro Wolff,Carlos Pizarro,Belisario Betancur,Política internacional,Conflicto diplomático,Terrorismo internacional,organizaciones terroristas",
   "lead": "El actual Gobierno insiste en que Colombia es víctima del régimen cubano y justifica que en la isla se han apoyado ataques terroristas.",
   "seccion": "internacional",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -2163,6 +2163,512 @@
   "palabras": "Orden Público,Catatumbo,ELN,disidencias,Drones",
   "lead": "La violencia frena el desarrollo: gremios y líderes sociales alertan por grave retroceso económico y social.",
   "seccion": "otras",
+  "nueva": false,
+  "tambien": []
+ },
+ {
+  "medio": "Blu Radio",
+  "titulo": "Afinia recibe pagos millonarios de entidades oficiales antes del plazo límite de Procuraduría",
+  "enlace": "https://www.bluradio.com/regiones/caribe/afinia-recibe-pagos-millonarios-de-entidades-oficiales-antes-del-plazo-limite-de-procuraduria-rg10",
+  "fecha": "2026-12-31T16:07:33-05:00",
+  "palabras": "Noticias de hoy, Caribe, Aire y Afinia , Córdoba",
+  "lead": "El gerente de Afinia, Ricardo Arango, reconoció el compromiso de estas administraciones, pero reiteró el llamado a los alcaldes y gobernadores que aún tienen deudas con el servicio de energía.",
+  "seccion": "politica",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Blu Radio",
+  "titulo": "Leandro Paredes gana el premio Rey de América 2026 y Jhon Arias está en el once ideal",
+  "enlace": "https://www.bluradio.com/deportes/futbol/america-tiene-nuevo-rey-leandro-paredes-se-corono-como-mejor-jugador-del-continente-de-2026-cb20",
+  "fecha": "2026-12-31T15:42:11-05:00",
+  "palabras": "Boca Juniors, Copa Sudamericana",
+  "lead": "El centrocampista de Boca Juniors obtuvo el 28 % de los votos de los periodistas, mientras que el colombiano Jhon Arias fue incluido en el once ideal del continente.",
+  "seccion": "deportes",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Blu Radio",
+  "titulo": "“Temo por mi seguridad”: la alerta del personero de Cali tras asesinato de exfuncionario",
+  "enlace": "https://www.bluradio.com/regiones/pacifico/temo-por-mi-seguridad-la-alerta-del-personero-de-cali-tras-asesinato-de-exfuncionario-rg10",
+  "fecha": "2026-12-31T16:20:43-05:00",
+  "palabras": "Noticias de hoy, Cali",
+  "lead": "Gerardo Mendoza aseguró que ni él ni el contralor distrital cuentan con esquemas de protección. La preocupación surge tras el homicidio de Pedro Antonio Ordóñez, exfuncionario de Cali.",
+  "seccion": "alto",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Blu Radio",
+  "titulo": "Paisita Noche, resultado del último sorteo hoy jueves 31 de diciembre de 2026",
+  "enlace": "https://www.bluradio.com/economia/juegos-de-azar/paisita-noche-resultado-del-ultimo-sorteo-hoy-jueves-31-de-diciembre-de-2026-so35",
+  "fecha": "2026-12-31T17:22:09-05:00",
+  "palabras": "Paisita Noche, Resultados del chance",
+  "lead": "Paisita Noche juega de lunes a sábado a las 6:00 p. m. y los domingos y festivos a las 8:00 p. m. Consulte el resultado de este jueves 31 de diciembre.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Blu Radio",
+  "titulo": "Chontico Noche, resultado del último sorteo hoy jueves 31 de diciembre de 2026",
+  "enlace": "https://www.bluradio.com/economia/juegos-de-azar/chontico-noche-resultado-del-ultimo-sorteo-hoy-jueves-31-de-diciembre-de-2026-so35",
+  "fecha": "2026-12-31T17:22:22-05:00",
+  "palabras": "Chontico Noche , Resultados del chance",
+  "lead": "Chontico Noche realiza sorteos diarios a las 7:00 p. m. de lunes a viernes, 10:00 p. m. los sábados y 8:00 p. m. domingos y festivos.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Blu Radio",
+  "titulo": "Sinuano Noche, resultado del último sorteo hoy jueves 31 de diciembre de 2026",
+  "enlace": "https://www.bluradio.com/economia/juegos-de-azar/sinuano-noche-resultado-del-ultimo-sorteo-hoy-jueves-31-de-diciembre-de-2026-so35",
+  "fecha": "2026-12-31T19:34:45-05:00",
+  "palabras": "Sinuano noche, Resultados del chance",
+  "lead": "Sinuano Noche realiza sus sorteos todos los días y publica los resultados después de las 10:30 p. m. Consulte el número ganador de este jueves 31 de diciembre y sus últimas cifras.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Blu Radio",
+  "titulo": "Tolima refuerza su seguridad tras atentado terrorista en Ataco; llegan 363 uniformados",
+  "enlace": "https://www.bluradio.com/nacion/tolima-refuerza-su-seguridad-tras-atentado-terrorista-en-ataco-llegan-363-uniformados-rg10",
+  "fecha": "2026-12-31T16:02:37-05:00",
+  "palabras": "Tolima, Noticias de hoy",
+  "lead": "La Fuerza de Despliegue Rápido, Fudra, ya está en el sur del departamento.",
+  "seccion": "tolima",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Blu Radio",
+  "titulo": "Cartagena en el top 3 de los mejores destinos para visitar en Sudamérica en 2027",
+  "enlace": "https://www.bluradio.com/regiones/caribe/cartagena-en-el-top-3-de-los-mejores-destinos-para-visitar-en-sudamerica-en-2027-rg10",
+  "fecha": "2026-12-31T15:52:32-05:00",
+  "palabras": "Cartagena, Noticias de hoy, Turismo",
+  "lead": "El reconocimiento fue hecho por la guía especializada en turismo Lonely Planet, que la describió como la “reina indiscutible de la costa Caribe”.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Blu Radio",
+  "titulo": "Caribeña Noche, resultado del último sorteo hoy jueves 31 de diciembre de 2026",
+  "enlace": "https://www.bluradio.com/economia/juegos-de-azar/caribena-noche-resultado-del-ultimo-sorteo-hoy-jueves-31-de-diciembre-de-2026-so35",
+  "fecha": "2026-12-31T19:35:08-05:00",
+  "palabras": "Caribeña noche, Resultados del chance",
+  "lead": "Caribeña Noche realiza sus sorteos de lunes a sábado y publica los resultados después de las 10:30 p. m. Consulte el número ganador de este jueves 31 de diciembre y sus últimas cifras.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Blu Radio",
+  "titulo": "Preocupación por orden público en Fin de Año: 31 de diciembre 2026, Meridiano Blu, programa completo",
+  "enlace": "https://www.bluradio.com/meridiano-blu/preocupacion-por-orden-publico-en-fin-de-ano-31-de-diciembre-2026-meridiano-blu-programa-completo-pr30",
+  "fecha": "2026-12-31T16:20:20-05:00",
+  "palabras": "Podcast, Programas completos",
+  "lead": "Entérese de todas las noticias, las historias, las primicias y los personajes en Meridiano Blu con Ricardo Ospina, Octavio Sasso y todo el equipo del Servicio Informativo.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Blu Radio",
+  "titulo": "Astro Luna, resultado del último sorteo hoy jueves 31 de diciembre de 2026",
+  "enlace": "https://www.bluradio.com/economia/juegos-de-azar/astro-luna-resultado-del-ultimo-sorteo-hoy-jueves-31-de-diciembre-de-2026-so35",
+  "fecha": "2026-12-31T19:35:20-05:00",
+  "palabras": "Super Astro Luna, Resultados del chance",
+  "lead": "Super Astro Luna juega todos los días, incluidos domingos y festivos. Consulte el resultado de este jueves 31 de diciembre, las últimas cifras y el signo zodiacal ganador.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Blu Radio",
+  "titulo": "Franco Fagúndez, el mejor jugador de Colombia en el 2026: El País",
+  "enlace": "https://www.bluradio.com/deportes/futbol-colombiano/franco-fagundez-es-el-mejor-jugador-de-colombia-en-el-2026-segun-el-pais-cb20",
+  "fecha": "2026-12-31T16:00:37-05:00",
+  "palabras": "periódico El País, Independiente Santa Fe, Franco Fagúndez, Santa fe, independiente Santa Fe, premios El País",
+  "lead": "El uruguayo, que acaba de ser comprado por Santa Fe, fue una de las figuras en el año para la obtención del título de liga.",
+  "seccion": "deportes",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Blu Radio",
+  "titulo": "Lotería de Bogotá, resultados del último sorteo hoy jueves 31 de diciembre de 2026",
+  "enlace": "https://www.bluradio.com/economia/juegos-de-azar/loteria-de-bogota-resultados-del-ultimo-sorteo-hoy-jueves-31-de-diciembre-de-2026-so35",
+  "fecha": "2026-12-31T19:35:31-05:00",
+  "palabras": "Lotería de Bogotá, Resultado de loterías de hoy",
+  "lead": "Conozca el número, la serie y los premios secos del sorteo 2879, que entregó un premio mayor de $12.000 millones con el plan Los Genios de la Suerte.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Blu Radio",
+  "titulo": "Lotería de Santander, resultados del último sorteo hoy jueves 31 de diciembre de 2026",
+  "enlace": "https://www.bluradio.com/economia/juegos-de-azar/loteria-de-santander-resultados-del-ultimo-sorteo-hoy-jueves-31-de-diciembre-de-2026-so35",
+  "fecha": "2026-12-31T19:35:43-05:00",
+  "palabras": "Lotería de Santander, Resultado de loterías de hoy",
+  "lead": "El sorteo 5103 de la Lotería de Santander jugó un premio mayor de $6.500 millones y otros premios. Conozca los resultados completos.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Blu Radio",
+  "titulo": "Lotería de Risaralda, resultados del último sorteo hoy jueves 31 de diciembre de 2026",
+  "enlace": "https://www.bluradio.com/economia/juegos-de-azar/loteria-de-risaralda-resultados-del-ultimo-sorteo-hoy-jueves-31-de-diciembre-de-2026-so35",
+  "fecha": "2026-12-31T19:35:54-05:00",
+  "palabras": "Lotería de Risaralda, Resultado de loterías de hoy",
+  "lead": "Consulte los resultados completos y el premio mayor del sorteo 2982 de la Lotería de Risaralda.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Blu Radio",
+  "titulo": "Policía despliega 100 uniformados en vías de Santander ante la salida de 50 mil vehículos",
+  "enlace": "https://www.bluradio.com/regiones/santanderes/policia-despliega-100-uniformados-en-vias-de-santander-ante-la-salida-de-50-mil-vehiculos-rg10",
+  "fecha": "2026-12-31T16:28:24-05:00",
+  "palabras": "Noticias de hoy, Turismo, Bucaramanga, Santander, Policía de Tránsito, Fin de Año, Blu Radio",
+  "lead": "Uno de los puntos importantes será la restricción para vehículos de carga durante el puente festivo de fin de año. Se busca evitar accidentes de tránsito y proteger la vida de los viajeros.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Blu Radio",
+  "titulo": "Defensoría pide a Fiscalía esclarecer asesinato del contralor Pedro Antonio Ordóñez",
+  "enlace": "https://www.bluradio.com/nacion/defensoria-pide-a-fiscalia-esclarecer-asesinato-del-contralor-pedro-antonio-ordonez-rg10",
+  "fecha": "2026-12-31T16:23:19-05:00",
+  "palabras": "Defensoría del Pueblo, Fiscalía General de la Nación",
+  "lead": "La entidad también solicitó a la Unidad Nacional de Protección revisar urgentemente las condiciones de seguridad del actual personero y contralor de Cali.",
+  "seccion": "alto",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Blu Radio",
+  "titulo": "MiLoto, resultados del último sorteo hoy jueves 31 de diciembre de 2026",
+  "enlace": "https://www.bluradio.com/economia/juegos-de-azar/miloto-resultados-del-ultimo-sorteo-hoy-jueves-31-de-diciembre-de-2026-so35",
+  "fecha": "2026-12-31T19:36:05-05:00",
+  "palabras": "MiLoto, Resultado MiLoto",
+  "lead": "Resultado MiLoto sorteo 666 del jueves 31 de diciembre de 2026: números ganadores y nuevo acumulado de $400 millones",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Blu Radio",
+  "titulo": "Trump dice que EE.UU. está trabajando para sacar a los estadounidenses de Cuba",
+  "enlace": "https://www.bluradio.com/mundo/trump-dice-que-ee-uu-esta-trabajando-para-sacar-a-los-estadounidenses-de-cuba-cb20",
+  "fecha": "2026-12-31T16:40:09-05:00",
+  "palabras": "Estados Unidos, Donald Trump, Cuba",
+  "lead": "Miles de ciudadanos estadounidenses quedaron varados en Cuba tras el ataque que ordenó el pasado lunes Trump contra instalaciones militares en el puerto de La Habana.",
+  "seccion": "internacional",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Blu Radio",
+  "titulo": "Murió reconocido cantante de corridos tumbados en México: esto es lo que se sabe",
+  "enlace": "https://www.bluradio.com/sociedad/murio-reconocido-cantante-de-corridos-tumbados-en-mexico-esto-es-lo-que-se-sabe-so35",
+  "fecha": "2026-12-31T17:16:34-05:00",
+  "palabras": "Viral, México",
+  "lead": "La noticia sorprendió a los amantes de los corridos tumbados en plena vispera de Fin de Año, en especial por las circunstancias de su muerte.",
+  "seccion": "internacional",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Blu Radio",
+  "titulo": "Real Madrid confirma lesiones de Endrick y Courtois",
+  "enlace": "https://www.bluradio.com/deportes/futbol/real-madrid-confirma-dos-malas-noticias-antes-de-terminar-el-2026-cb20",
+  "fecha": "2026-12-31T16:57:38-05:00",
+  "palabras": "Real Madrid, LaLiga, Real Madrid, Thibaut Courtois, lesiones Real Madrid, lesión Endrick, lesión Thibaut Courtois",
+  "lead": "El último entrenamiento del año terminó con dolores de cabeza para Mourinho y su cuerpo técnico.",
+  "seccion": "deportes",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Blu Radio",
+  "titulo": "Gasolina sube $1.770 desde el 1 de enero de 2027: Gobierno defiende la medida por rescate fiscal",
+  "enlace": "https://www.bluradio.com/economia/desde-el-1-de-enero-sube-1-770-el-galon-de-gasolina-so35",
+  "fecha": "2026-12-31T17:15:18-05:00",
+  "palabras": "Gasolina, Precio de la gasolina, Ministerio de Hacienda, aumento gasolina, gasolina, gasolina en enero, precio gasolina",
+  "lead": "El ministro de Hacienda explicó que el ajuste obedece al cumplimiento de la ley de rescate económico aprobada por el Congreso, en medio de una crisis fiscal sin precedentes. Las zonas de frontera mantendrán su exclusión del IVA.",
+  "seccion": "politica",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Blu Radio",
+  "titulo": "Cali reunirá a los alcaldes de las 32 ciudades capitales de Colombia en marzo de 2027",
+  "enlace": "https://www.bluradio.com/nacion/cali-reunira-a-los-alcaldes-de-las-32-ciudades-capitales-de-colombia-en-marzo-de-2027-rg10",
+  "fecha": "2026-12-31T17:31:28-05:00",
+  "palabras": "Cali",
+  "lead": "El encuentro, organizado por Asocapitales, busca construir una agenda común de país durante el último año de gobierno de los actuales mandatarios locales y consolidar nuevas oportunidades de inversión.",
+  "seccion": "politica",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Blu Radio",
+  "titulo": "Mujer indígena fue evacuada en helicóptero tras sufrir mordedura de serpiente en zona rural de Urrao",
+  "enlace": "https://www.bluradio.com/regiones/antioquia/mujer-indigena-fue-evacuada-en-helicoptero-tras-sufrir-mordedura-de-serpiente-en-zona-rural-de-urrao-rg10",
+  "fecha": "2026-12-31T18:10:30-05:00",
+  "palabras": "Gobernación de Antioquia, Noticias de hoy, Diciembre",
+  "lead": "Las difíciles condiciones para acceder al territorio, ocasionaron el rescate aéreo de la mujer.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Blu Radio",
+  "titulo": "Jorman Campuzano deja Atlético Nacional y su futuro seguiría en Colombia",
+  "enlace": "https://www.bluradio.com/deportes/futbol-colombiano/jorman-campuzano-deja-atletico-nacional-y-su-futuro-seguiria-en-colombia-so35",
+  "fecha": "2026-12-31T17:53:34-05:00",
+  "palabras": "Jorman Campuzano, Atlético Nacional",
+  "lead": "Pese que en entrevista dijo que estaba feliz en Nacional, el volante pondría fin a su etapa con el equipo verdolaga con otro rumbo en el FPC.",
+  "seccion": "deportes",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Blu Radio",
+  "titulo": "Embajada de EE.UU. en Santo Domingo ve \"impredecible\" el entorno de seguridad en Cuba",
+  "enlace": "https://www.bluradio.com/mundo/embajada-de-ee-uu-en-santo-domingo-ve-impredecible-el-entorno-de-seguridad-en-cuba-cb20",
+  "fecha": "2026-12-31T18:38:16-05:00",
+  "palabras": "Cuba, Estados Unidos",
+  "lead": "El presidente estadounidense, Donald Trump, justificó la agresión al asegurar que esos aparatos suponían un grave riesgo para Estados Unidos y para los buques mercantes.",
+  "seccion": "internacional",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Blu Radio",
+  "titulo": "Nuevo hostigamiento con drones contra base militar de Rioblanco, Tolima",
+  "enlace": "https://www.bluradio.com/nacion/nuevo-hostigamiento-con-drones-contra-la-base-militar-de-rioblanco-tolima-rg10",
+  "fecha": "2026-12-31T18:38:16-05:00",
+  "palabras": "Noticias de hoy, Tolima",
+  "lead": "De acuerdo con el reporte preliminar de la situación, no se registraron uniformados lesionados tras el impacto de los artefactos explosivos en la zona.",
+  "seccion": "tolima",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Blu Radio",
+  "titulo": "Pereira despide a Pirinolo, el elefante que marcó la infancia de varias generaciones",
+  "enlace": "https://www.bluradio.com/nacion/pereira-despide-a-pirinolo-el-elefante-que-marco-la-infancia-de-varias-generaciones-rg10",
+  "fecha": "2026-12-31T18:52:06-05:00",
+  "palabras": "",
+  "lead": "Proveniente de la Hacienda Nápoles, Pirinolo hizo parte durante años del antiguo zoológico Matecaña, donde miles de niños y familias tuvieron la oportunidad de conocerlo.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Blu Radio",
+  "titulo": "Estación de Policía de La Argentina, Huila, atacada con drones: un civil resultó herido",
+  "enlace": "https://www.bluradio.com/nacion/estacion-de-policia-de-la-argentina-huila-atacada-con-drones-un-civil-resulto-herido-rg10",
+  "fecha": "2026-12-31T19:07:11-05:00",
+  "palabras": "Noticias de hoy",
+  "lead": "De acuerdo con la información preliminar entregada por las autoridades, la acción armada tuvo como objetivo la infraestructura policial de la localidad.",
+  "seccion": "internacional",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Blu Radio",
+  "titulo": "Delcy Rodríguez: \"Bienvenidos todos los venezolanos que quieran regresar\"",
+  "enlace": "https://www.bluradio.com/mundo/delcy-rodriguez-bienvenidos-todos-los-venezolanos-que-quieran-regresar-cb20",
+  "fecha": "2026-12-31T19:34:20-05:00",
+  "palabras": "Delcy Rodríguez, Venezuela",
+  "lead": "Rodríguez comenzó su discurso al destacar la escucha y el diálogo de su gobierno, que ha impulsado \"la transformación de la justicia\" .",
+  "seccion": "internacional",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Blu Radio",
+  "titulo": "Así se encuentra Julián Quiñones por la muerte de su esposa: habla su agente",
+  "enlace": "https://www.bluradio.com/deportes/futbol/asi-se-encuentra-julian-quinones-por-la-muerte-de-su-esposa-habla-su-agente-so35",
+  "fecha": "2026-12-31T19:56:04-05:00",
+  "palabras": "México",
+  "lead": "La noticia del delantero colombo-mexicano enlutó a todo el fútbol de este país en una época como esta y generó miles de mensajes de apoyo hacia al atacante.",
+  "seccion": "deportes",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Blu Radio",
+  "titulo": "Video: la carrera de las 'viudas del año viejo' para despedir el año en Quito, Ecuador",
+  "enlace": "https://www.bluradio.com/mundo/con-tacones-y-pelucas-la-carrera-de-las-viudas-del-ano-viejo-para-despedir-el-ano-cb20",
+  "fecha": "2026-12-31T17:11:04-05:00",
+  "palabras": "QUITO, Ecuador, Viral, carrera en Ecuador, carrera en Quito, carrera viudas del año viejo, viudas del año viejo",
+  "lead": "Entre los participantes se encontró uno que se hacía llamar la \"Tigresa del Oriente\" y que acudió maquillado.",
+  "seccion": "internacional",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "La FM",
+  "titulo": "Último sorteo Lotería de Bogotá: resultado premio mayor hoy 31 de diciembre de 2026",
+  "enlace": "https://www.lafm.com.co/sociedad/ultimo-sorteo-loteria-de-bogota-resultado-premio-mayor-hoy-31-de-diciembre-de-2026-421764",
+  "fecha": "2026-12-31T20:30:00-05:00",
+  "palabras": "Sociedad,Lotería de Bogotá,Juegos de azar,resultados de lotería,Coljuegos,Concurso",
+  "lead": "Ya hay número ganador del premio mayor este jueves.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "La FM",
+  "titulo": "Base del Ejército de Rioblanco fue atacada con drones",
+  "enlace": "https://www.lafm.com.co/orden-publico/base-ejercito-rioblanco-tolima-atacada-drones-colombia-421820",
+  "fecha": "2026-12-31T19:37:00-05:00",
+  "palabras": "Orden Público,atentado,Ataque a uniformados,Tolima,Drones,Ejército Nacional,ataque explosivo,Granada,Ataque con granada",
+  "lead": "Pese al nuevo ataque, las autoridades confirmaron que no se reportan integrantes de la Fuerza Pública heridos.",
+  "seccion": "tolima",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "La FM",
+  "titulo": "Tolima: ataque a base militar y secuestro de contratistas",
+  "enlace": "https://www.lafm.com.co/orden-publico/ataque-granadas-secuestro-contratistas-rioblanco-tolima-421821",
+  "fecha": "2026-12-31T19:23:00-05:00",
+  "palabras": "Orden Público,Drones,atentado,Tolima,Hostigamiento,Colombia",
+  "lead": "Esto se suma a la explosión de cilindros cargados de explosivos ocurrido en el vecino municipio de Ataco.",
+  "seccion": "tolima",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "La FM",
+  "titulo": "Los Ángeles Lakers, muy cerca de ser vendidos por USD 12.500 millones",
+  "enlace": "https://www.lafm.com.co/deportes/los-angeles-lakers-serian-vendidos-por-15500-millones-de-dolares-421819",
+  "fecha": "2026-12-31T19:08:00-05:00",
+  "palabras": "Deportes,Los Angeles Lakers,NBA,Franquicia,adquirir una franquicia,Acuerdo,inversionistas,Multimillonarios,Actividad judicial,Abogados,Venta de acciones",
+  "lead": "La venta coincide con otra disputa legal relacionada con los derechos de televisión de los Lakers.",
+  "seccion": "deportes",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "La FM",
+  "titulo": "Bula ratifica respaldo de Colombia a ataque de EE. UU. en Cuba",
+  "enlace": "https://www.lafm.com.co/politica/cuba-canciller-omar-bulla-reslpado-colombia-estados-unidos-acciones-militar-421818",
+  "fecha": "2026-12-31T18:03:00-05:00",
+  "palabras": "Política,Cuba,Cancilleria de Colombia,Ministerio de Relaciones Exteriores,Diplomacia,Conflicto diplomático,Colombia,Fidel Castro,conflicto armado,Fuerzas Militares,organizaciones terroristas",
+  "lead": "Canciller Omar Bula ratificó el respaldo de Colombia a los ataques de EE. UU. contra infraestructura militar cubana y aseguró normalidad consular.",
+  "seccion": "politica",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "La FM",
+  "titulo": "Murió el ex Atlético Nacional Jorge Jiménez Ortiz: así fue su carrera",
+  "enlace": "https://www.lafm.com.co/deportes/murio-jorge-jimenez-ortiz-ex-jugador-de-atletico-nacional-421817",
+  "fecha": "2026-12-31T17:48:00-05:00",
+  "palabras": "Deportes,Atlético Nacional,Liga BetPlay,FPC,campeón,Fútbol,Colombia",
+  "lead": "El club dio el pésame en redes sociales; Jiménez Ortiz jugó más de 300 juegos.",
+  "seccion": "alto",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "La FM",
+  "titulo": "Colombia comienza 2027 con más deuda: advierte la CARF",
+  "enlace": "https://www.lafm.com.co/economia/colombia-comienza-2027-con-mas-deuda-y-necesidades-de-refinanciamiento-421816",
+  "fecha": "2026-12-31T17:35:00-05:00",
+  "palabras": "Economía,Comité de Regla Fiscal,Regla fiscal,Deuda externa,situación financiera,Situación económica,Recaudo tributario,Impuestos,obligaciones financieras,Tasas de interés,Dólar en Colombia",
+  "lead": "La caja del país continúa afectada y se necesitará inversión para recuperar la fuerza económica.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "La FM",
+  "titulo": "Así suben la gasolina y el ACPM desde el 1 de enero en Colombia",
+  "enlace": "https://www.lafm.com.co/economia/combustible-colombia-incremento-gobierno-gasolina-acpm-enero-2027-421815",
+  "fecha": "2026-12-31T17:04:00-05:00",
+  "palabras": "Economía,Gasolina,Impuestos,medidas fiscales,Reforma tributaria,Recaudo fiscal,aumento de ingresos,vehículos",
+  "lead": "Desde el 1 de enero de 2027, la gasolina sube $1.770 (10,8 %) y el ACPM $329 (2,8 %) en Colombia por la Ley de Rescate Económico y ajuste anual.",
+  "seccion": "politica",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "La FM",
+  "titulo": "Murió Pirinolo, el emblemático elefante de Pereira",
+  "enlace": "https://www.lafm.com.co/sociedad/murio-pirinolo-elefante-bioparque-ukumari-pereira-421814",
+  "fecha": "2026-12-31T16:39:00-05:00",
+  "palabras": "Sociedad,Risaralda,Pereira,Eje Cafetero,Santuario,Elefantes,Fauna,África",
+  "lead": "El elefante africano de 44 años falleció en la tarde de este 31 de diciembre, luego de permanecer varias horas bajo cuidados intensivos.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "La FM",
+  "titulo": "Cali será sede de Asocapitales en marzo de 2027",
+  "enlace": "https://www.lafm.com.co/sociedad/asocapitales-alcaldes-encuentro-cali-agenda-pais-construir-421813",
+  "fecha": "2026-12-31T16:31:00-05:00",
+  "palabras": "Sociedad,Cali, Colombia,Eventos presenciales,Alcaldía de Cali,Universidad Javeriana,Juan Carlos Echeverry,Alcalde de Cali",
+  "lead": "Del 17 al 19 de marzo de 2027, Asocapitales reunirá en Cali a los 32 alcaldes de capitales para definir una agenda común en su último año de gobierno.",
+  "seccion": "politica",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "La FM",
+  "titulo": "Rusia y Ucrania mantienen una tregua por Año Nuevo",
+  "enlace": "https://www.lafm.com.co/internacional/rusia-ucrania-mantienen-tregua-ano-nuevo-421811",
+  "fecha": "2026-12-31T16:06:00-05:00",
+  "palabras": "Internacional,Alto el fuego,Cese al fuego,Ucrania,Rusia,violaciones,Ataque aéreo,victimas del conflicto armado,Derechos humanos,Proceso de Paz,Días de luto",
+  "lead": "El alto el fuego estuvo precedido por bombardeos mortales de ambos lados, que dejaron gran parte de Kiev sin agua y a oscuras.",
+  "seccion": "internacional",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "La FM",
+  "titulo": "Crean grupo especial para investigar crimen de Pedro Ordóñez",
+  "enlace": "https://www.lafm.com.co/orden-publico/100-millones-de-recompensa-por-homicidas-del-excontralor-de-cali-pedro-antonio-ordonez-421812",
+  "fecha": "2026-12-31T16:00:00-05:00",
+  "palabras": "Orden Público,Cali, Colombia,Valle del Cauca,Gobernación del Valle,Asesinato,recompensa,Fiscalía General de la Nación,Policía Nacional",
+  "lead": "Ordóñez ya había sobrevivido a un atentado en su contra ocurrido en junio de este año en la ciudad de Cali.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "La FM",
+  "titulo": "Ejército Nacional presenta el balance operacional del 2026",
+  "enlace": "https://www.lafm.com.co/orden-publico/ejercito-nacional-balance-2026-3600-capturas-y-golpes-a-estructuras-ilegales-421809",
+  "fecha": "2026-12-31T15:59:00-05:00",
+  "palabras": "Orden Público,Ejército Nacional,Fuerzas Militares,Actos terroristas,Incautación de explosivos,Narcotráfico,Gaula militar,Reclutamiento forzoso,Capturados,Informe de inteligencia,Agencia Nacional de Minería,Colombia",
+  "lead": "La Fuerza Pública reportó avances en la neutralización de atentados, incautación de material bélico y desmantelamiento del narcotráfico.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "La FM",
+  "titulo": "“No hemos tenido éxito en todo”: Emmanuel Macron",
+  "enlace": "https://www.lafm.com.co/internacional/emmanuel-macron-rpesidente-francia-mensaje-ano-nuevo-421807",
+  "fecha": "2026-12-31T15:06:00-05:00",
+  "palabras": "Internacional,Emmanuel Macron,Francia,Gobierno",
+  "lead": "Macron en su último discurso de Año Nuevo antes de irse en mayo de 2027: reconoce fallos, llama a unirse y pide apoyar a Ucrania.",
+  "seccion": "internacional",
   "nueva": true,
   "tambien": []
  }
