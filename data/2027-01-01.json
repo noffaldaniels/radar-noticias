@@ -1426,7 +1426,7 @@
   "palabras": "Noticias de hoy, Valle del Cauca, Quemados con pólvora",
   "lead": "El reporte indica que durante Año Nuevo hubo nueve quemados en Cali, ocho hombres y una mujer, entre ellos dos menores. Otros diez casos se registraron en otros municipios del departamento.",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -1437,7 +1437,7 @@
   "palabras": "Cuba, Estados Unidos, Donald Trump, Miguel Díaz-Canel",
   "lead": "Cuba reconoció este viernes que fabricaba drones militares defensivos en las instalaciones bombardeadas por Estados Unidos, pero negó que representara alguna amenaza para Washington.",
   "seccion": "internacional",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -1448,7 +1448,7 @@
   "palabras": "Orden Público,Fuerzas Militares,La Guajira,Abelardo de la Espriella,Ministerio de Defensa",
   "lead": "La operación se llevó a cabo sobre la 1:30 a.m., tras la orden del presidente Abelardo de la Espriella y el ministro de Defensa, Jorge Mora.",
   "seccion": "politica",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -1458,6 +1458,94 @@
   "fecha": "2027-01-01T13:21:00-05:00",
   "palabras": "Orden Público,Policía Nacional,Quemados por pólvora,Accidente,Homicidios,hurto,Capturados,drogas,agente de tránsito",
   "lead": "Durante diciembre, cinco delitos registraron reducciones frente al mismo periodo de 2025: hurto, secuestro, extorsión, delitos sexuales y violencia.",
+  "seccion": "otras",
+  "nueva": false,
+  "tambien": []
+ },
+ {
+  "medio": "Blu Radio",
+  "titulo": "Bombardeo en La Guajira dejó 29 bajas: presidente De La Espriella",
+  "enlace": "https://www.bluradio.com/nacion/bombardeo-la-guajira-29-bajas-conquistadores-sierra-nevada-abelardo-de-la-espriella-rs15",
+  "fecha": "2027-01-01T13:34:17-05:00",
+  "palabras": "Abelardo De La Espriella, La Guajira",
+  "lead": "El mandatario reveló el balance preliminar de la operación militar contra esa estructura armada en La Guajira, anunció el refuerzo de la seguridad en la Troncal del Caribe para turistas y condenó el atentado con carro bomba del ELN en Pamplona que dejó dos civiles muertos.",
+  "seccion": "politica",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Blu Radio",
+  "titulo": "Alerta por incendio forestal en Soacha: enorme columna de humo llega hasta Ciudad Bolívar",
+  "enlace": "https://www.bluradio.com/regiones/cundinamarca/alerta-por-incendio-forestal-en-soacha-enorme-columna-de-humo-llega-hasta-ciudad-bolivar-so35",
+  "fecha": "2027-01-01T13:43:00-05:00",
+  "palabras": "Incendio, Soacha, Ciudad Bolívar, Bomberos de Bogotá",
+  "lead": "De manera preliminar, se indicó que el incendio podría haberse originado por la caída de un volador.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Blu Radio",
+  "titulo": "Cronología de los cambios en Venezuela durante 2026 tras la captura de Nicolás Maduro",
+  "enlace": "https://www.bluradio.com/mundo/cronologia-de-los-cambios-en-venezuela-durante-2026-tras-la-captura-de-nicolas-maduro-so35",
+  "fecha": "2027-01-01T13:50:57-05:00",
+  "palabras": "Venezuela, Nicolás Maduro",
+  "lead": "En la madrugada del 3 de enero de 2026, Estados Unidos capturó a Nicolás Maduro en el Palacio Miraflores y durante un año Deicy Rodríguez ha sido la encargada de varios cambios en Venezuela.",
+  "seccion": "internacional",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "⁠¿Cómo consultar si una persona tiene multas o sanciones de tránsito? Link para verificar",
+  "enlace": "https://caracol.com.co/2027/01/01/como-consultar-si-una-persona-tiene-multas-o-sanciones-de-transito-link-para-verificar/",
+  "fecha": "2027-01-01T13:40:00-05:00",
+  "palabras": "",
+  "lead": "Le contamos cómo puede verificar si tiene multas de tránsito vencidas o sin pagar salir de su casa, únicamente con su número de cédula o placa.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "Procurador y Fedemunicipios condenaron atentado con explosivos en Pamplona",
+  "enlace": "https://caracol.com.co/2027/01/01/procurador-y-fedemunicipios-condenaron-atentado-con-explosivos-en-pamplona/",
+  "fecha": "2027-01-01T13:37:32-05:00",
+  "palabras": "",
+  "lead": "Alcaldes piden redoblar los esfuerzos para garantizar la seguridad en los municipios del país.",
+  "seccion": "alto",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "Indepaz alerta por aumento en masacres en 2026, pese a caída en asesinatos de líderes sociales",
+  "enlace": "https://caracol.com.co/2027/01/01/indepaz-alerta-por-aumento-en-masacres-en-2026-pese-a-caida-en-asesinatos-de-lideres-sociales/",
+  "fecha": "2027-01-01T13:32:23-05:00",
+  "palabras": "",
+  "lead": "El instituto hizo un llamado al Gobierno Nacional para fortalecer las medidas de protección colectiva.",
+  "seccion": "politica",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "Defensoría exige a grupos armados respetar el Derecho Internacional Humanitario",
+  "enlace": "https://caracol.com.co/2027/01/01/defensoria-exige-a-grupos-armados-respetar-el-derecho-internacional-humanitario/",
+  "fecha": "2027-01-01T13:27:39-05:00",
+  "palabras": "",
+  "lead": "El organismo pidió esclarecer el atentado en Pamplona y reforzar la protección de la población civil.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "Ataque de abejas dejó cuatro personas heridas en el cerro de las Tres Cruces, en Medellín",
+  "enlace": "https://caracol.com.co/2027/01/01/ataque-de-abejas-dejo-cuatro-personas-heridas-en-el-cerro-de-las-tres-cruces-en-medellin/",
+  "fecha": "2027-01-01T13:27:17-05:00",
+  "palabras": "",
+  "lead": "El Cuerpo de Bomberos de Medellín restringió temporalmente el ingreso de visitantes por prevención de riesgos.",
   "seccion": "otras",
   "nueva": true,
   "tambien": []
