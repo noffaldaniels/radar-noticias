@@ -1470,7 +1470,7 @@
   "palabras": "Abelardo De La Espriella, La Guajira",
   "lead": "El mandatario reveló el balance preliminar de la operación militar contra esa estructura armada en La Guajira, anunció el refuerzo de la seguridad en la Troncal del Caribe para turistas y condenó el atentado con carro bomba del ELN en Pamplona que dejó dos civiles muertos.",
   "seccion": "politica",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -1481,7 +1481,7 @@
   "palabras": "Incendio, Soacha, Ciudad Bolívar, Bomberos de Bogotá",
   "lead": "De manera preliminar, se indicó que el incendio podría haberse originado por la caída de un volador.",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -1492,7 +1492,7 @@
   "palabras": "Venezuela, Nicolás Maduro",
   "lead": "En la madrugada del 3 de enero de 2026, Estados Unidos capturó a Nicolás Maduro en el Palacio Miraflores y durante un año Deicy Rodríguez ha sido la encargada de varios cambios en Venezuela.",
   "seccion": "internacional",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -1503,7 +1503,7 @@
   "palabras": "",
   "lead": "Le contamos cómo puede verificar si tiene multas de tránsito vencidas o sin pagar salir de su casa, únicamente con su número de cédula o placa.",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -1514,7 +1514,7 @@
   "palabras": "",
   "lead": "Alcaldes piden redoblar los esfuerzos para garantizar la seguridad en los municipios del país.",
   "seccion": "alto",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -1525,7 +1525,7 @@
   "palabras": "",
   "lead": "El instituto hizo un llamado al Gobierno Nacional para fortalecer las medidas de protección colectiva.",
   "seccion": "politica",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -1536,7 +1536,7 @@
   "palabras": "",
   "lead": "El organismo pidió esclarecer el atentado en Pamplona y reforzar la protección de la población civil.",
   "seccion": "otras",
-  "nueva": true,
+  "nueva": false,
   "tambien": []
  },
  {
@@ -1547,6 +1547,435 @@
   "palabras": "",
   "lead": "El Cuerpo de Bomberos de Medellín restringió temporalmente el ingreso de visitantes por prevención de riesgos.",
   "seccion": "otras",
+  "nueva": false,
+  "tambien": []
+ },
+ {
+  "medio": "Blu Radio",
+  "titulo": "Prográmese: estas son las fiestas y carnavales que comienzan en enero de 2027 en Colombia",
+  "enlace": "https://www.bluradio.com/nacion/programese-estas-son-las-fiestas-y-carnavales-que-comienzan-en-enero-de-2027-en-colombia-rs15",
+  "fecha": "2027-01-01T14:07:05-05:00",
+  "palabras": "",
+  "lead": "Enero es uno de los meses más festivos del calendario nacional. Diferentes regiones del país se convierten en escenarios de celebración cultural y encuentro ciudadano. Aquí un calendario para que se programe.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Blu Radio",
+  "titulo": "En Año Nuevo en Barranquilla Policía incautó 133 armas blancas e impuso 227 comparendos",
+  "enlace": "https://www.bluradio.com/regiones/caribe/en-ano-nuevo-en-barranquilla-la-policia-incauto-133-armas-blancas-e-impuso-227-comparendos-rg10",
+  "fecha": "2027-01-01T14:07:42-05:00",
+  "palabras": "Noticias de hoy, Barranquilla, Policía Nacional, Ejército Nacional, Fin de Año",
+  "lead": "Junto al Ejército y la Alcaldía se realizaron operativos conjuntos en la ciudad y el área metropolitana. El Centro Automático de Despacho atendió 1.462 llamadas de los ciudadanos.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Blu Radio",
+  "titulo": "Defensoría pide a la Fiscalía esclarecer atentado terrorista en Pamplona, Norte de Santander",
+  "enlace": "https://www.bluradio.com/regiones/santanderes/defensoria-pide-a-la-fiscalia-esclarecer-atentado-terrorista-en-pamplona-norte-de-santander-rg10",
+  "fecha": "2027-01-01T14:16:53-05:00",
+  "palabras": "Defensoría del Pueblo",
+  "lead": "La entidad exigió a los grupos armados respetar el derecho internacional humanitario y solicitó a las autoridades garantizar la atención integral a las familias afectadas.",
+  "seccion": "alto",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Blu Radio",
+  "titulo": "Santander inicia 2027 con 53 personas quemadas por pólvora: los casos aumentaron un 29,3 %",
+  "enlace": "https://www.bluradio.com/regiones/santanderes/santander-inicia-2027-con-53-personas-quemadas-por-polvora-los-casos-aumentaron-un-29-3-rg10",
+  "fecha": "2027-01-01T14:22:09-05:00",
+  "palabras": "Fin de Año, Blu Radio, Santander, Quemados con pólvora, Noticias de hoy, Salud",
+  "lead": "El reporte identifica 16 adultos lesionados que se encontraban bajo los efectos del alcohol, frente a 11 en la temporada anterior, un incremento del 45,5 %.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Blu Radio",
+  "titulo": "Cuatro heridos tras ataque de abejas en el Cerro de las Tres Cruces en Medellín",
+  "enlace": "https://www.bluradio.com/regiones/antioquia/cuatro-heridos-tras-ataque-de-abejas-en-el-cerro-de-las-tres-cruces-en-medellin-rg10",
+  "fecha": "2027-01-01T14:37:26-05:00",
+  "palabras": "Noticias de hoy",
+  "lead": "Se trata del segundo incidente con este tipo de insectos que se registra en menos de 15 días en la ciudad.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Blu Radio",
+  "titulo": "Más de 4 toneladas de pólvora incautadas y 5 capturados: balance de seguridad en Bucaramanga",
+  "enlace": "https://www.bluradio.com/regiones/santanderes/mas-de-4-toneladas-de-polvora-incautadas-y-5-capturados-balance-de-seguridad-en-bucaramanga-rg10",
+  "fecha": "2027-01-01T14:49:21-05:00",
+  "palabras": "Noticias de hoy, Blu Radio, Fin de Año, Policía Nacional, Judicial, Santander",
+  "lead": "El balance operativo del 31 de diciembre reportó la incautación de dos armas traumáticas y un celular recuperado. Las autoridades decomisaron pólvora, avaluada en 635 millones de pesos.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Blu Radio",
+  "titulo": "Mujer asesinada en barrio Montes de Barranquilla sería la víctima 98 en Atlántico en 2026",
+  "enlace": "https://www.bluradio.com/regiones/caribe/mujer-asesinada-en-barrio-montes-de-barranquilla-seria-la-victima-98-en-atlantico-en-2026-rg10",
+  "fecha": "2027-01-01T14:40:38-05:00",
+  "palabras": "Noticias de hoy, Barranquilla, Homicidios, Violencia Contra la mujer, Policía Nacional",
+  "lead": "Un hermano de la víctima sufrió otro atentado el pasado 25 de diciembre. El ataque sicarial de este jueves 31 ocurrió en la casa de la mujer.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Blu Radio",
+  "titulo": "Los países que pueden visitar los colombianos en 2027 sin necesidad de visa, solo con pasaporte",
+  "enlace": "https://www.bluradio.com/turismo/los-paises-que-pueden-visitar-los-colombianos-en-2027-sin-necesidad-de-visa-solo-con-pasaporte-so35",
+  "fecha": "2027-01-01T14:58:21-05:00",
+  "palabras": "Cancillería, Viajes, Visa para extranjeros",
+  "lead": "Entre los destinos que permiten el ingreso de viajeros colombianos sin visa para estancias cortas se encuentran varios países europeos, latinoamericanos y asiáticos.",
+  "seccion": "politica",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Blu Radio",
+  "titulo": "La Aviación Civil de Cuba pide preservar la seguridad aérea tras el veto de EE.UU.",
+  "enlace": "https://www.bluradio.com/mundo/la-aviacion-civil-de-cuba-pide-preservar-la-seguridad-aerea-tras-el-veto-de-ee-uu-cb20",
+  "fecha": "2027-01-01T15:10:30-05:00",
+  "palabras": "Cuba, Estados Unidos",
+  "lead": "La entidad señaló que la prohibición responde a un aviso aeronáutico (Notam) de la Administración Federal de Aviación de Estados Unidos.",
+  "seccion": "internacional",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Blu Radio",
+  "titulo": "'Resucitan' en video a menor fallecido para hacerlo pedir perdón y se desata polémica en internet",
+  "enlace": "https://www.bluradio.com/tecnologia/resucitan-en-video-a-menor-fallecido-para-hacerlo-pedir-perdon-y-se-desata-polemica-en-internet-rs15",
+  "fecha": "2027-01-01T15:40:38-05:00",
+  "palabras": "Viral, Redes sociales, Inteligencia Artificial, Tendencias",
+  "lead": "Un bloguero chino enfrenta duras críticas por crear un video con un niño fallecido después de que su madre dijera que quería volver a verlo.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Blu Radio",
+  "titulo": "Explosión de un camión de mudanza en Nueva York deja al menos ocho heridos",
+  "enlace": "https://www.bluradio.com/mundo/explosion-de-un-camion-de-mudanza-en-nueva-york-deja-al-menos-ocho-heridos-cb20",
+  "fecha": "2027-01-01T15:35:58-05:00",
+  "palabras": "Estados Unidos, Nueva York, Viral",
+  "lead": "El Departamento de Bomberos de Nueva York confirmó que siete personas resultaron heridas: dos de gravedad y cinco con lesiones leves o moderadas.",
+  "seccion": "internacional",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "Celebraciones de Año Nuevo en Medellín dejaron tres homicidios y más de 500 comparendos",
+  "enlace": "https://caracol.com.co/2027/01/01/celebraciones-de-ano-nuevo-en-medellin-dejaron-tres-homicidios-y-mas-de-500-comparendos/",
+  "fecha": "2027-01-01T15:45:00-05:00",
+  "palabras": "",
+  "lead": "Las autoridades informaron que se incautaron 1.200 elementos de pólvora en el Valle de Aburrá.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "Que requisitos necesita un Colombiano para viajar a España: documentos y dinero",
+  "enlace": "https://caracol.com.co/2027/01/01/que-requisitos-necesita-un-colombiano-para-viajar-a-espana-documentos-y-dinero/",
+  "fecha": "2027-01-01T15:40:00-05:00",
+  "palabras": "",
+  "lead": "Si es colombiano y tiene pensado viajar a Europa, infórmese sobre estas recomendaciones antes de tomar el vuelo.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "Tarifa mínima de taxi en Bucaramanga subió $500 y quedó en $9.600: usuarios y conductores opinan",
+  "enlace": "https://caracol.com.co/2027/01/01/tarifa-minima-de-taxi-en-bucaramanga-subio-500-y-quedo-en-9600-usuarios-y-conductores-opinan/",
+  "fecha": "2027-01-01T15:37:16-05:00",
+  "palabras": "",
+  "lead": "Algunos taxistas cuestionan el aumento frente al alza de la gasolina, otros consideran que es necesario para cubrir los costos de operación.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "¿Cómo traer tecnología del exterior a Colombia sin pagar de más? Claves de impuestos y casilleros",
+  "enlace": "https://caracol.com.co/2027/01/01/como-traer-tecnologia-del-exterior-a-colombia-sin-pagar-de-mas-claves-de-impuestos-y-casilleros/",
+  "fecha": "2027-01-01T15:10:00-05:00",
+  "palabras": "",
+  "lead": "Comprar un producto en el exterior puede significar un ahorro a la hora de pagar el precio final. Conozca aquí como importar de forma correcta.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "Incendio forestal en Soacha afecta calidad del aire en Bogotá: un volador es el causante",
+  "enlace": "https://caracol.com.co/2027/01/01/incendio-forestal-en-soacha-afecta-calidad-del-aire-en-bogota-un-volador-es-el-causante/",
+  "fecha": "2027-01-01T14:52:06-05:00",
+  "palabras": "",
+  "lead": "Las autoridades informaron que, hasta el momento, la movilidad sobre la Autopista Sur no presenta afectaciones.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "El fútbol sigue de luto: falleció Arthur Sales, compañero de Brayan León en el Mamelodi Sundowns",
+  "enlace": "https://caracol.com.co/2027/01/01/el-futbol-sigue-de-luto-fallecio-arthur-sales-companero-de-brayan-leon-en-el-mamelodi-sundowns/",
+  "fecha": "2027-01-01T14:43:33-05:00",
+  "palabras": "",
+  "lead": "En menos de seis meses, dos futbolistas del plantel sudafricano han fallecido.",
+  "seccion": "deportes",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "Bogotá cierra el año 2026 con reducción en las cifras de homicidios",
+  "enlace": "https://caracol.com.co/2027/01/01/bogota-cierra-el-ano-2026-reduccion-de-homicidios/",
+  "fecha": "2027-01-01T14:37:57-05:00",
+  "palabras": "",
+  "lead": "De acuerdo con el alcalde Carlos Fernando Galán se presentaron 96 casos, 8 % menos que en 2025.",
+  "seccion": "politica",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "¿Qué debe incluir su kit de emergencia en caso de un temblor?",
+  "enlace": "https://caracol.com.co/2027/01/01/que-debe-incluir-su-kit-de-emergencia-en-caso-de-un-temblor/",
+  "fecha": "2027-01-01T14:40:00-05:00",
+  "palabras": "",
+  "lead": "Un sismo puede ocurrir en cualquier momento. Por eso, contar con un kit de emergencia en casa puede marcar la diferencia a la hora de enfrentar una situación de riesgo.",
+  "seccion": "alto",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "Neiva aumentó $300 el pasaje de transporte público: así quedaron las tarifas para 2027",
+  "enlace": "https://caracol.com.co/2027/01/01/neiva-aumento-300-el-pasaje-de-transporte-publico-asi-quedaron-las-tarifas-para-2027/",
+  "fecha": "2027-01-01T14:37:07-05:00",
+  "palabras": "",
+  "lead": "Desde el 1 de enero rigen los nuevos valores para las rutas urbanas y los corregimientos de Neiva. Los domingos, festivos y en horario nocturno se aplicará un cobro adicional de $100.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "Bogotá inicia 2027 con un aumento en las personas lesionadas con pólvora",
+  "enlace": "https://caracol.com.co/2027/01/01/bogota-inicia-2027-con-un-aumento-en-las-personas-lesionadas-con-polvora/",
+  "fecha": "2027-01-01T14:21:26-05:00",
+  "palabras": "",
+  "lead": "Cundinamarca también registró personas quemadas en la temporada de fin de año.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "Avianca prohíbe el uso de celulares y tabletas sin audífonos durante sus vuelos",
+  "enlace": "https://caracol.com.co/2027/01/01/avianca-prohibe-el-uso-de-celulares-y-tabletas-sin-audifonos-durante-sus-vuelos/",
+  "fecha": "2027-01-01T14:18:38-05:00",
+  "palabras": "",
+  "lead": "La medida busca evitar molestias entre los pasajeros y mejorar la convivencia a bordo.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "Más de 164.000 venezolanos regresaron a su país por Norte de Santander en 2026",
+  "enlace": "https://caracol.com.co/2027/01/01/mas-de-164000-venezolanos-regresaron-a-su-pais-por-norte-de-santander-en-2026/",
+  "fecha": "2027-01-01T14:12:32-05:00",
+  "palabras": "",
+  "lead": "El flujo migratorio por esta frontera cayó un 7% frente a 2025.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "¿Dónde será el Mundial de 2030 y cómo se escoge la sede?",
+  "enlace": "https://caracol.com.co/2027/01/01/donde-sera-el-mundial-de-2030-y-como-se-escoge-la-sede/",
+  "fecha": "2027-01-01T14:10:00-05:00",
+  "palabras": "",
+  "lead": "El Mundial de 2030 tendrá seis países anfitriones y será una edición especial por los 100 años del torneo. Le contamos dónde se jugará y cómo se eligieron las sedes.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "Cinco personas fueron asesinadas el 31 de diciembre en Cúcuta y el área metropolitana",
+  "enlace": "https://caracol.com.co/2027/01/01/cinco-personas-fueron-asesinadas-el-31-de-diciembre-en-cucuta-y-el-area-metropolitana/",
+  "fecha": "2027-01-01T14:02:40-05:00",
+  "palabras": "",
+  "lead": "Entre las víctimas hay un funcionario de la Fiscalía.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "Capturan en Cúcuta a señalado articulador financiero del Tren de Aragua requerido por Estados Unidos",
+  "enlace": "https://caracol.com.co/2027/01/01/capturan-en-cucuta-a-senalado-articulador-financiero-del-tren-de-aragua-requerido-por-estados-unidos/",
+  "fecha": "2027-01-01T13:56:39-05:00",
+  "palabras": "",
+  "lead": "Lo investigan por presunto lavado de activos y hurtos a cajeros automáticos por cerca de 10 millones de dólares.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "Rodallega la rompió con Santa Fe: está entre los goleadores más destacados de Latinoamérica en 2026",
+  "enlace": "https://caracol.com.co/2027/01/01/rodallega-la-rompio-con-santa-fe-esta-entre-los-goleadores-mas-destacados-de-latinoamerica-en-2026/",
+  "fecha": "2027-01-01T13:54:11-05:00",
+  "palabras": "",
+  "lead": "Luis Javier Suárez, Camilo Durán y Hugo cerraron el año con registros que los ubicaron entre los máximos anotadores latinoamericanos.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "Concursos públicos que abren inscripciones en 2027 en CNSC: Docentes, magisterio y más",
+  "enlace": "https://caracol.com.co/2027/01/01/concursos-publicos-que-abren-inscripciones-en-2027-en-cnsc-docentes-magisterio-y-mas/",
+  "fecha": "2027-01-01T13:53:16-05:00",
+  "palabras": "",
+  "lead": "CNSC abrió más de 2.200 vacantes para docentes con discapacidad: así puede inscribirse gratis",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "Rechazo unánime de sectores políticos al ataque terrorista en Pamplona",
+  "enlace": "https://caracol.com.co/2027/01/01/rechazo-unanime-de-sectores-politicos-al-ataque-terrorista-en-pamplona/",
+  "fecha": "2027-01-01T13:49:59-05:00",
+  "palabras": "",
+  "lead": "Piden un refuerzo grande en la seguridad de las regiones.",
+  "seccion": "alto",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "Caracol Radio",
+  "titulo": "Continúan las gestiones para liberar a los cuatro trabajadores de Celsia secuestrados en Rioblanco",
+  "enlace": "https://caracol.com.co/2027/01/01/continuan-las-gestiones-para-liberar-a-los-cuatro-trabajadores-de-celsia-secuestrados-en-rioblanco/",
+  "fecha": "2027-01-01T13:49:46-05:00",
+  "palabras": "",
+  "lead": "Los empleados de una empresa contratista de Celsia permanecen en poder de hombres armados. Se conocieron presuntas exigencias económicas y las autoridades mantienen acciones coordinadas para conseguir su liberación.",
+  "seccion": "tolima",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "La FM",
+  "titulo": "La nueva marca de ropa de Atlético Nacional para el 2027",
+  "enlace": "https://www.lafm.com.co/deportes/atletico-nacional-nueva-marca-ropa-421860",
+  "fecha": "2027-01-01T15:30:00-05:00",
+  "palabras": "Deportes,Atlético Nacional,Diseño de modas,Diseño de moda,Prendas de vestir,René Higuita,lanzamientos,nueva temporada,Eventos deportivos,Ligas deportivas,Torneos de Temporada",
+  "lead": "Tras finalizar su contrato con Nike el equipo verdolaga se lanza en este nuevo modelo de negocio.",
+  "seccion": "deportes",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "La FM",
+  "titulo": "Impuesto vehicular 2027: los descuentos que desaparecen",
+  "enlace": "https://www.lafm.com.co/sociedad/impuesto-vehicular-2027-421858",
+  "fecha": "2027-01-01T15:14:00-05:00",
+  "palabras": "Sociedad,Impuestos,Beneficios tributarios,Incentivos tributarios,vehículos,Calendario tributario,obligaciones tributarias,Recaudo tributario,Concejo de Bogotá,Alcaldía de Bogotá,Contribuyentes",
+  "lead": "La nueva normativa modifica las facultades de departamentos y municipios para otorgar beneficios tributarios.",
+  "seccion": "politica",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "La FM",
+  "titulo": "Impuesto de renta 2027: la tarifa que le toca según sus ingresos",
+  "enlace": "https://www.lafm.com.co/economia/impuesto-de-renta-2027-la-tarifa-que-le-toca-segun-sus-ingresos-421859",
+  "fecha": "2027-01-01T15:01:00-05:00",
+  "palabras": "Economía,Impuesto de Renta,Declaración de renta,Reforma tributaria,obligaciones tributarias,Contribuyentes,Retención en la fuente,Liquidación,Beneficios tributarios,medidas fiscales,Vigencias futuras",
+  "lead": "La 'Ley de rescate económico' busca ampliar la base tributaria en Colombia. Así quedará definido el esquema por cantidad de UVT.",
+  "seccion": "politica",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "La FM",
+  "titulo": "¿Cuba sin Copa Oro ni Copa América por tensiones con EE.UU?",
+  "enlace": "https://www.lafm.com.co/deportes/cuba-seleccion-sin-copa-america-copa-oro-2027-tensiones-ee-uu-esto-se-sabe-421857",
+  "fecha": "2027-01-01T14:28:00-05:00",
+  "palabras": "Deportes,Cuba,Conflicto diplomático,Ataque aéreo,Copa Oro,Concacaf,Estados Unidos",
+  "lead": "La Copa Oro 2027 se planea llevar a cabo del 17 de junio al 11 de julio en territorio norteamericano, tanto en Estados Unidos como en Canadá.",
+  "seccion": "deportes",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "La FM",
+  "titulo": "¿Quién es el jefe de Los Pachenca?: el prontuario de Pinocho",
+  "enlace": "https://www.lafm.com.co/orden-publico/alias-pinocho-pachencas-bombardeo-la-guajira-abelardo-de-la-espriella-colombia-prontuario-421855",
+  "fecha": "2027-01-01T14:10:00-05:00",
+  "palabras": "Orden Público,Fuerzas Militares,La Guajira,Fuerza Aérea Colombiana,Ejército Nacional,Caribe,Abelardo de la Espriella",
+  "lead": "Su nombre es Fredy Castillo Carrillo, alias Pinocho, máximo cabecilla y financiador de las Autodefensas Conquistadoras de la Sierra Nevada.",
+  "seccion": "politica",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "La FM",
+  "titulo": "Las cinco películas más esperadas para 2027 en el mundo",
+  "enlace": "https://www.lafm.com.co/sociedad/las-cinco-peliculas-mas-esperadas-para-2027-hollywood-anime-india-421856",
+  "fecha": "2027-01-01T14:05:00-05:00",
+  "palabras": "Sociedad,Cine,Próximos estrenos,Estrenos,Marvel,Superhéroes,Spiderman,Sony Pictures,Ciencia ficción,lanzamientos,Predicciones",
+  "lead": "2027 tendrá un año lleno de cine nuevo desde diferentes partes del mundo; filmes animados se suman a la lista de lo más esperado.",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "La FM",
+  "titulo": "Humo en Bogotá hoy: incendio en Mondoñedo deja densa columna",
+  "enlace": "https://www.lafm.com.co/actualidad/bogota-soacha-incendio-forestal-mondonedo-genera-nube-de-humo-se-extiende-por-varias-localidades-421853",
+  "fecha": "2027-01-01T13:04:00-05:00",
+  "palabras": "Actualidad,Incendios forestales en Colombia,incendios forestales,Incendio,Soacha,Bomberos,Cuerpo de Bomberos,Bogotá,Cundinamarca,Parques Nacionales Naturales de Colombia,Teusaquillo",
+  "lead": "El incendio en este sector entre Bogotá y Soacha movilizó a Bomberos de Cundinamarca, tras reportarse nube de humo en el centro, oriente y norte de la capi...",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "La FM",
+  "titulo": "Dos mujeres murieron en Barranquilla y la cifra llegó a 99",
+  "enlace": "https://www.lafm.com.co/orden-publico/ni-siquiera-el-ano-nuevo-detuvo-la-violencia-dos-mujeres-murieron-en-barranquilla-y-la-cifra-llego-a-99-421851",
+  "fecha": "2027-01-01T12:21:00-05:00",
+  "palabras": "Orden Público,Feminicidio,Barranquilla,Atlántico,estructuras criminales,Sicarios",
+  "lead": "Ni siquiera el Año Nuevo detuvo la violencia: dos mujeres murieron en Barranquilla y la cifra llegó a 99",
+  "seccion": "otras",
+  "nueva": true,
+  "tambien": []
+ },
+ {
+  "medio": "La FM",
+  "titulo": "Alias Orejas, señalado del atentado al peaje de Villanueva",
+  "enlace": "https://www.lafm.com.co/politica/de-la-espriella-captura-alias-orejas-peaje-villanueva-421847",
+  "fecha": "2027-01-01T11:32:00-05:00",
+  "palabras": "Política,Disidentes de las Farc,Grupos Armados Residuales,Delincuentes capturados,Actos terroristas,Grupos terroristas,ataque a fuerza pública,incautan explosivos,Informe de inteligencia,actos violentos",
+  "lead": "Aseguró que el disidente tenía instrucciones para atacar a la Fuerza Pública, entidades del Gobierno y otro sectores.",
+  "seccion": "alto",
   "nueva": true,
   "tambien": []
  }
